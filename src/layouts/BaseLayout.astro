@@ -1,6 +1,7 @@
 ---
-import '@/styles/fonts.css';
+import '@/styles/fonts-critical.css';
 import '@/styles/starwind.css';
+import fontsDeferredUrl from '@/styles/fonts-deferred.css?url';
 import { t } from '../i18n';
 import {
   RSS_FEED_PATH,
@@ -67,6 +68,15 @@ const robotsContent = noindex
     {CRITICAL_FONT_PRELOADS.map((font) => (
       <link rel="preload" href={font.href} as="font" type={font.type} crossorigin />
     ))}
+    <link
+      rel="stylesheet"
+      href={fontsDeferredUrl}
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href={fontsDeferredUrl} />
+    </noscript>
     <script is:inline>
       (function () {
         try {

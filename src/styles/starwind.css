@@ -75,7 +75,7 @@
 
 :root {
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Rajdhani", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Rajdhani", var(--font-heading-fallback, ui-sans-serif, system-ui, sans-serif);
   --background: color-mix(in oklch, var(--color-white) 97%, #5b21b6 3%);
   --foreground: var(--color-neutral-950);
   --card: var(--color-white);

@@ -74,7 +74,7 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
                     alt={img.alt}
                     width={960}
                     height={540}
-                    widths={isHero && i > 0 ? ([512] as const) : imageWidths}
+                    widths={isHero && i > 0 ? ([320, 400, 512] as const) : imageWidths}
                     loading={i === 0 ? 'eager' : 'lazy'}
                     fetchPriority={i === 0 ? 'high' : undefined}
                     sizes={imageSizes}

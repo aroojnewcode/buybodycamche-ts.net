@@ -5,7 +5,7 @@ export const CARD_IMAGE_WIDTHS = [400, 640] as const;
 export const CARD_IMAGE_SIZES = '(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw';
 /** 512w matches hero slider display (~487px at 1x); 640/960 for larger viewports and retina. */
 /** 400w matches typical mobile hero slot (~calc(100vw - 2.5rem)) without pulling 512/960. */
-export const HERO_IMAGE_WIDTHS = [400, 512, 640, 960] as const;
+export const HERO_IMAGE_WIDTHS = [320, 400, 512, 640, 960] as const;
 /** Mobile slider is ~1col within padding — avoid selecting 960w on typical phone viewports. */
 export const HERO_IMAGE_SIZES = '(min-width: 1024px) 490px, calc(100vw - 2.5rem)';
 /** Thumbs ~148px CSS; 320w covers 2x DPR without pulling 640/960. */

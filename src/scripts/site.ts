@@ -11,8 +11,14 @@ function initFonts() {
     return;
   }
 
-  document.fonts.ready.then(markReady).catch(markReady);
-  requestAnimationFrame(markReady);
+  void Promise.race([
+    document.fonts.ready,
+    new Promise<void>((resolve) => {
+      window.setTimeout(resolve, 3500);
+    }),
+  ])
+    .then(markReady)
+    .catch(markReady);
 }
 
 function initNavHighlight() {

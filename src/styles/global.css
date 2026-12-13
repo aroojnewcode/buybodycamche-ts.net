@@ -147,17 +147,11 @@ html.fonts-pending body {
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-/* Below-fold homepage sections: skip layout/paint until near viewport (no visual change). */
-@media (max-width: 1023px) {
-  #features,
-  #quick-start,
-  #products,
-  #why-us,
-  #blog,
-  #faq {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 720px;
-  }
+html.fonts-pending h1,
+html.fonts-pending h2,
+html.fonts-pending h3,
+html.fonts-pending h4 {
+  font-family: var(--font-heading-fallback, ui-sans-serif, system-ui, sans-serif);
 }
 
 /* Lucide icons via Icon.astro — white in dark mode; muted + primary accents in light */
@@ -965,6 +959,9 @@ html:not(.dark) .deployment-cta-secondary:hover {
   border-radius: var(--radius-lg);
   touch-action: pan-x pinch-zoom;
   cursor: grab;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  contain: layout style paint;
 }
 
 [data-hero-embla-wrap] [data-slot='carousel-content']:active,
@@ -985,30 +982,31 @@ html:not(.dark) .deployment-cta-secondary:hover {
   padding-top: 0 !important;
 }
 
-/* Mobile hero: CSS scroll-snap instead of Embla (saves ~75ms+ main-thread on lab mobile). */
+/* Mobile hero: CSS scroll-snap instead of Embla (layout stable before JS). */
 @media (max-width: 767px) {
-  [data-hero-embla-wrap][data-hero-scroll-only] [data-sw-carousel-viewport] {
+  [data-hero-embla-wrap] [data-sw-carousel-viewport] {
     overflow-x: auto;
     overflow-y: hidden;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
+    cursor: default;
   }
 
-  [data-hero-embla-wrap][data-hero-scroll-only] [data-sw-carousel-container] {
+  [data-hero-embla-wrap] [data-sw-carousel-container] {
     display: flex;
     width: max-content;
   }
 
-  [data-hero-embla-wrap][data-hero-scroll-only] [data-sw-carousel-item] {
+  [data-hero-embla-wrap] [data-sw-carousel-item] {
     scroll-snap-align: start;
     flex: 0 0 100%;
     width: 100%;
     max-width: 100%;
   }
 
-  [data-hero-embla-wrap][data-hero-scroll-only] [data-hero-embla-dots],
-  [data-hero-embla-wrap][data-hero-scroll-only] .hero-carousel-arrow {
+  [data-hero-embla-wrap] [data-hero-embla-dots],
+  [data-hero-embla-wrap] .hero-carousel-arrow {
     display: none;
   }
 }
@@ -1064,8 +1062,9 @@ html.mobile-nav-open {
   position: relative;
   aspect-ratio: 16 / 9;
   width: 100%;
+  height: 100%;
+  min-height: 0;
   margin: 0;
-  contain-intrinsic-size: auto calc((100vw - 2.5rem) * 9 / 16);
 }
 
 [data-hero-embla-wrap] .hero-slide-frame picture {
@@ -1089,6 +1088,13 @@ html.mobile-nav-open {
 /* Homepage hero — prev/next fade in when pointer is over the carousel */
 [data-hero-embla-wrap] {
   --hero-nav-size: 2.5rem;
+  /* Reserve carousel slot before images/fonts settle (border/p-2 unchanged visually). */
+  contain: layout style;
+}
+
+[data-hero-embla-wrap] [data-sw-carousel-item] {
+  flex: 0 0 100%;
+  min-width: 100%;
 }
 
 [data-hero-embla-wrap] .hero-carousel-arrow {

@@ -54,8 +54,8 @@ export default defineConfig({
     },
   },
   build: {
-    /** Small CSS inlined; large bundles (incl. @font-face) stay external to cut main-thread parse cost. */
-    inlineStylesheets: 'auto',
+    /** Inline CSS to cut render-blocking stylesheet requests on mobile PSI. */
+    inlineStylesheets: 'always',
     assets: '_astro',
   },
 });
