@@ -1,4 +1,4 @@
-# buymarathoncheats.com
+# buym-rathoncheats.com
 
 Marathon Cheats storefront — ESP, soft aim, utilities, and guides for **Marathon** on PC (Steam).
 
