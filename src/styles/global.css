@@ -961,7 +961,12 @@ html:not(.dark) .deployment-cta-secondary:hover {
   cursor: grab;
   aspect-ratio: 16 / 9;
   width: 100%;
-  contain: layout style paint;
+}
+
+@media (min-width: 768px) {
+  [data-hero-embla-wrap] [data-sw-carousel-viewport] {
+    contain: layout style;
+  }
 }
 
 [data-hero-embla-wrap] [data-slot='carousel-content']:active,
@@ -991,23 +996,49 @@ html:not(.dark) .deployment-cta-secondary:hover {
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
     cursor: default;
+    /* Definite slide width for flex % (each slide = full viewport width). */
+    container-type: inline-size;
+    scrollbar-width: none;
+  }
+
+  [data-hero-embla-wrap] [data-sw-carousel-viewport]::-webkit-scrollbar {
+    display: none;
   }
 
   [data-hero-embla-wrap] [data-sw-carousel-container] {
     display: flex;
-    width: max-content;
+    width: auto;
   }
 
   [data-hero-embla-wrap] [data-sw-carousel-item] {
     scroll-snap-align: start;
-    flex: 0 0 100%;
-    width: 100%;
-    max-width: 100%;
+    box-sizing: border-box;
+    flex: 0 0 100cqw;
+    width: 100cqw;
+    max-width: 100cqw;
+    min-width: 0;
   }
 
-  [data-hero-embla-wrap] [data-hero-embla-dots],
+  @supports not (width: 100cqw) {
+    [data-hero-embla-wrap] [data-sw-carousel-viewport] {
+      scroll-padding-inline: 0;
+    }
+
+    [data-hero-embla-wrap] [data-sw-carousel-item] {
+      flex: 0 0 var(--hero-slide-width, 100%);
+      width: var(--hero-slide-width, 100%);
+      max-width: var(--hero-slide-width, 100%);
+    }
+  }
+
   [data-hero-embla-wrap] .hero-carousel-arrow {
-    display: none;
+    opacity: 0.92;
+    pointer-events: auto;
+    transform: translateY(-50%) scale(1);
+  }
+
+  [data-hero-embla-wrap][data-hero-scroll-only] [data-hero-embla-dots] {
+    pointer-events: auto;
   }
 }
 
@@ -1092,9 +1123,11 @@ html.mobile-nav-open {
   contain: layout style;
 }
 
-[data-hero-embla-wrap] [data-sw-carousel-item] {
-  flex: 0 0 100%;
-  min-width: 100%;
+@media (min-width: 768px) {
+  [data-hero-embla-wrap] [data-sw-carousel-item] {
+    flex: 0 0 100%;
+    min-width: 0;
+  }
 }
 
 [data-hero-embla-wrap] .hero-carousel-arrow {

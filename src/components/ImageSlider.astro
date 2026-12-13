@@ -184,26 +184,16 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
 
 {isHero && (
   <script>
-    function bootHeroEmbla() {
+    function bootHeroCarousel() {
       import('../scripts/hero-embla.ts').then((m) => m.setupHeroEmbla());
     }
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const mobile = window.matchMedia('(max-width: 767px)').matches;
-    const enableEmbla = !mobile && !prefersReduced;
-    if (!enableEmbla) {
-      document.querySelectorAll('[data-hero-embla-wrap]').forEach((wrap) => {
-        wrap.setAttribute('data-hero-scroll-only', 'true');
-      });
-    } else {
-      const idleTimeout = 2800;
-      const run = () => {
-        if ('requestIdleCallback' in window) {
-          requestIdleCallback(bootHeroEmbla, { timeout: idleTimeout });
-        } else {
-          setTimeout(bootHeroEmbla, 400);
-        }
-      };
-      run();
-    }
+    const start = () => {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bootHeroCarousel, { once: true });
+      } else {
+        requestAnimationFrame(() => bootHeroCarousel());
+      }
+    };
+    start();
   </script>
 )}
