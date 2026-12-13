@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { loadDotEnv } from './load-env.mjs';
 
 loadDotEnv();
-const target = process.argv[2] ?? 'https://buybf6cheats.net/';
+const target = process.argv[2] ?? 'https://buymarathoncheats.com/';
 const strategy = process.argv[3] ?? 'mobile';
 const key = process.env.PAGESPEED_API_KEY?.trim();
 
@@ -71,6 +71,7 @@ const summary = {
   lab: {
     fcp: loading['first-contentful-paint']?.displayValue,
     lcp: loading['largest-contentful-paint']?.displayValue,
+    si: loading['speed-index']?.displayValue,
     cls: loading['cumulative-layout-shift']?.displayValue,
     tbt: loading['total-blocking-time']?.displayValue,
   },

@@ -9,7 +9,7 @@ import SplitPageTitle from '../components/SplitPageTitle.astro';
 import { reviews, getReviewStats, getRatingBreakdown, getReviewProducts } from '../data/reviews';
 
 const seo = resolvePageSeo('/reviews/');
-const pageH1 = getPageH1('/reviews/') ?? 'BF6 Cheats Reviews';
+const pageH1 = getPageH1('/reviews/') ?? 'Marathon Cheats Reviews';
 const pageH2 = getPageH2('/reviews/') ?? 'Verified Buyer Ratings';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -26,7 +26,7 @@ const initials = (name: string) =>
     .slice(0, 2)
     .toUpperCase();
 const productLabel = (product: string) =>
-  product.replace(/^Battlefield 6 /, 'WF ').replace('Skin Unlock', 'Skin Changer');
+  product.replace(/^Marathon /, 'WF ').replace('Skin Unlock', 'Skin Changer');
 const reviewTag = (product: string) => {
   const p = product.toLowerCase();
   if (p.includes('spoofer')) return 'HWID';

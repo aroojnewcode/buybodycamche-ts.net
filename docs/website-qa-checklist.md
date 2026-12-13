@@ -16,5 +16,5 @@ Always verify these before shipping site changes. Automated checks: `npm run bui
 
 | CTA | URL |
 |-----|-----|
-| Buy / Get access (cheats) | Partner checkout → Battlefield 6 product |
+| Buy / Get access (cheats) | Partner checkout → Marathon product |
 | HWID Spoofer | Partner checkout → HWID Spoofer product |

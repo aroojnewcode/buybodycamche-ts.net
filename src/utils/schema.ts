@@ -24,11 +24,11 @@ export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'BF6 Cheats',
+    name: 'Marathon Cheats',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Shop Battlefield 6 hacks for Windows—player ESP, radar overlay, soft aim, aim assist and stream-proof overlays. Always check the live status banner after Battlefield 6 patches at buybf6cheats.net.',
+      'Shop Marathon hacks for Windows—player ESP, radar overlay, soft aim, aim assist and stream-proof overlays. Always check the live status banner after Marathon patches at buymarathoncheats.com.',
   };
 }
 
@@ -38,9 +38,9 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'BF6 Cheats',
+    name: 'Marathon Cheats',
     url: `${SITE_ORIGIN}/`,
-    logo: `${SITE_ORIGIN}/images/bf6-mark-transparent.png`,
+    logo: `${SITE_ORIGIN}/images/marathon-mark-transparent.png`,
     email: SUPPORT_EMAIL,
     publishingPrinciples: canonicalUrl('/about/#editorial-standards'),
     ...(sameAs.length > 0 ? { sameAs } : {}),
@@ -67,7 +67,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -83,7 +83,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -150,11 +150,11 @@ export function discussionForumPostingSchema(input: {
     url: canonicalUrl(input.url),
     author: {
       '@type': 'Organization',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
     },
     isPartOf: {
       '@type': 'CollectionPage',
-      name: 'BF6 Cheats Community Forum',
+      name: 'Marathon Cheats Community Forum',
       url: canonicalUrl('/forum/'),
     },
   };
@@ -162,12 +162,12 @@ export function discussionForumPostingSchema(input: {
 
 /** Offer landing URL — prefer on-domain product paths for Product rich results. */
 function offerUrl(path: string): string {
-  if (path.startsWith('https://buybf6cheats.net/') || path.startsWith('/')) {
+  if (path.startsWith('https://buymarathoncheats.com/') || path.startsWith('/')) {
     return path.startsWith('http') ? path : canonicalUrl(path);
   }
   // Never emit off-domain checkout hosts inside Product.offers.url
   if (path.startsWith('http://') || path.startsWith('https://')) {
-    return canonicalUrl('/products/bf6-cheats/');
+    return canonicalUrl('/products/marathon-cheats/');
   }
   return canonicalUrl(path);
 }
@@ -206,7 +206,7 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     // Only emit Offer when we have a real price — priceless Offers fail Product rich-result eligibility.
@@ -220,7 +220,7 @@ export function productSchema(input: {
             availability: 'https://schema.org/InStock',
             seller: {
               '@type': 'Organization',
-              name: 'BF6 Cheats',
+              name: 'Marathon Cheats',
             },
           },
         }
@@ -267,7 +267,7 @@ export function articleSchema(input: {
   /** On-site author profile path (e.g. /about/#editorial-standards). */
   authorProfilePath?: string;
 }) {
-  const authorName = input.authorName?.trim() || 'BF6 Cheats Editorial';
+  const authorName = input.authorName?.trim() || 'Marathon Cheats Editorial';
   const authorProfile = canonicalUrl(input.authorProfilePath ?? '/about/#editorial-standards');
   return {
     '@context': 'https://schema.org',
@@ -285,17 +285,17 @@ export function articleSchema(input: {
       url: authorProfile,
       worksFor: {
         '@type': 'Organization',
-        name: 'BF6 Cheats',
+        name: 'Marathon Cheats',
         url: `${SITE_ORIGIN}/`,
       },
     },
     publisher: {
       '@type': 'Organization',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
       url: `${SITE_ORIGIN}/`,
       logo: {
         '@type': 'ImageObject',
-        url: `${SITE_ORIGIN}/images/bf6-mark-transparent.png`,
+        url: `${SITE_ORIGIN}/images/marathon-mark-transparent.png`,
       },
     },
     mainEntityOfPage: {
@@ -334,7 +334,7 @@ export function productReviewsSchema(input: {
     url: canonicalUrl(input.url),
     brand: {
       '@type': 'Brand',
-      name: 'BF6 Cheats',
+      name: 'Marathon Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     aggregateRating: {

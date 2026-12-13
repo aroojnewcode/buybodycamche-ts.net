@@ -120,20 +120,7 @@ export function bootSite() {
 }
 
 export function scheduleSiteBoot() {
-  const mobile = window.matchMedia('(max-width: 767px)').matches;
-  if (!mobile) {
-    bootSite();
-    return;
-  }
-
-  const start = () => runWhenIdle(() => bootSite(), 3800);
-
-  if (document.readyState === 'complete') {
-    start();
-    return;
-  }
-
-  window.addEventListener('load', start, { once: true });
+  bootSite();
 }
 
 scheduleSiteBoot();

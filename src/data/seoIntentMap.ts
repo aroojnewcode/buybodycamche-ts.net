@@ -12,12 +12,12 @@ export interface SeoIntentRow {
 
 export const SEO_INTENT_MAP: SeoIntentRow[] = [
   {
-    intent: 'Buy / transactional Battlefield 6 hacks',
-    primaryPath: '/products/bf6-cheats/',
+    intent: 'Buy / transactional Marathon hacks',
+    primaryPath: '/products/marathon-cheats/',
     primaryLabel: 'Products hub',
     secondary: [
-      { path: '/products/bf6-cheats/pro/', label: 'Pro soft aim' },
-      { path: '/products/bf6-cheats/lite/', label: 'Lite ESP' },
+      { path: '/products/marathon-cheats/pro/', label: 'Pro soft aim' },
+      { path: '/products/marathon-cheats/lite/', label: 'Lite ESP' },
       { path: '/blog/buy-guide/', label: 'Subscription worth it?' },
       { path: '/status/', label: 'Loader status' },
     ],
@@ -25,8 +25,8 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
   },
   {
     intent: 'Safe / status / ban risk',
-    primaryPath: '/blog/are-bf6-cheats-safe/',
-    primaryLabel: 'Are Battlefield 6 hacks safe?',
+    primaryPath: '/blog/are-marathon-cheats-safe/',
+    primaryLabel: 'Are Marathon hacks safe?',
     secondary: [
       { path: '/status/', label: 'Live status' },
       { path: '/blog/patch-day/', label: 'Patch day' },
@@ -35,19 +35,19 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
   },
   {
     intent: 'HWID / hardware ban recovery',
-    primaryPath: '/products/bf6-cheats/hwid-spoofer/',
+    primaryPath: '/products/marathon-cheats/hwid-spoofer/',
     primaryLabel: 'HWID Spoofer product',
     secondary: [
       { path: '/blog/hwid/', label: 'HWID setup guide' },
-      { path: '/products/bf6-cheats/utilities/', label: 'Utilities hub' },
+      { path: '/products/marathon-cheats/utilities/', label: 'Utilities hub' },
     ],
     rule: 'Commercial HWID queries → product; how-to → blog.',
   },
   {
     intent: 'Account / UGC recovery',
-    primaryPath: '/products/bf6-cheats/ugc/',
+    primaryPath: '/products/marathon-cheats/ugc/',
     primaryLabel: 'UGC product',
-    secondary: [{ path: '/products/bf6-cheats/utilities/', label: 'Utilities hub' }],
+    secondary: [{ path: '/products/marathon-cheats/utilities/', label: 'Utilities hub' }],
     rule: 'UGC buy intent stays on UGC.',
   },
   {
@@ -57,7 +57,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     secondary: [
       { path: '/blog/bones/', label: 'Bone priority' },
       { path: '/blog/fov/', label: 'FOV tuning' },
-      { path: '/products/bf6-cheats/pro/', label: 'Pro tier' },
+      { path: '/products/marathon-cheats/pro/', label: 'Pro tier' },
     ],
     rule: 'Silent/magic bullet post is indexable for myth queries; deep tuning stays on /blog/aimbot/.',
   },
@@ -68,7 +68,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     secondary: [
       { path: '/blog/loot/', label: 'Loot ESP' },
       { path: '/blog/map-overlay/', label: 'Map overlay' },
-      { path: '/products/bf6-cheats/lite/', label: 'Lite tier' },
+      { path: '/products/marathon-cheats/lite/', label: 'Lite tier' },
     ],
     rule: 'Wallhack / ranked ESP post is indexable; setup depth stays on /blog/esp/.',
   },
@@ -77,7 +77,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryPath: '/blog/lite-vs-pro/',
     primaryLabel: 'Lite vs Pro',
     secondary: [
-      { path: '/products/bf6-cheats/', label: 'Products hub' },
+      { path: '/products/marathon-cheats/', label: 'Products hub' },
       { path: '/blog/buy-guide/', label: 'Lite vs Pro renewals' },
     ],
     rule: 'Legacy /elite/ URL redirects or noindexes here.',
@@ -101,10 +101,10 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
   },
   {
     intent: 'Buy aimbot / Ranked cheats',
-    primaryPath: '/blog/buy-bf6-aimbot-ranked/',
+    primaryPath: '/blog/buy-marathon-aimbot-ranked/',
     primaryLabel: 'Buy Ranked aimbot',
     secondary: [
-      { path: '/blog/bf6-aimbot-esp-explained/', label: 'Hitscan & projectile tuning' },
+      { path: '/blog/marathon-aimbot-esp-explained/', label: 'Hitscan & projectile tuning' },
       { path: '/blog/loot/', label: 'Product guide' },
     ],
     rule: 'High-intent buyers → Ranked checkout guide; tune on aimbot article.',
@@ -114,7 +114,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryPath: '/blog/free/',
     primaryLabel: 'Free cheats risks',
     secondary: [
-      { path: '/blog/are-bf6-cheats-safe/', label: 'Safety guide' },
+      { path: '/blog/are-marathon-cheats-safe/', label: 'Safety guide' },
       { path: '/blog/buy-guide/', label: 'When to renew' },
     ],
     rule: 'Free-download intent → risk education, then safe checkout path.',

@@ -10,10 +10,7 @@ import {
 
 function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPosts)[number] {
   const image = resolveBlogGuideCover(post.slug, post.image);
-  const imageAlt =
-    post.imageAlt ??
-    altForBlogCoverPath(image, post.title) ??
-    defaultBlogCoverAlt(post.title);
+  const imageAlt = altForBlogCoverPath(image, post.title) || defaultBlogCoverAlt(post.title);
   const body = post.body.filter((block) => block.type !== 'image');
   return { ...post, image, imageAlt, body };
 }

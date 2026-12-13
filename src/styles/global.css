@@ -143,6 +143,18 @@ html:not(.dark) #hero .hero-glow {
   }
 }
 
+/* Homepage: defer paint for below-fold sections (mobile-first; hero stays eager). */
+@media (max-width: 1023px) {
+  #features,
+  #quick-start,
+  #products,
+  #why-us,
+  #blog {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 720px;
+  }
+}
+
 html.fonts-pending body {
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -264,7 +276,7 @@ html.dark #why-us .why-compare-other-card :hover .icon-app {
   top: 1rem;
 }
 
-/* Navbar brand: icon → expands to “BF6 Cheats” on hover */
+/* Navbar brand: icon → expands to “Marathon Cheats” on hover */
 .nav-brand {
   display: inline-flex;
   min-width: 0;

@@ -1,5 +1,5 @@
 /**
- * Regenerate navbar + favicon assets from Battlefield 6 brand masters in /assets.
+ * Regenerate navbar + favicon assets from Marathon brand masters in /assets.
  * Used by: npm run brand:logos
  */
 import fs from 'node:fs';
@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const assets = path.join(root, 'assets');
 const markSrc =
-  [path.join(assets, 'bf6-round-logo.png'), path.join(assets, 'bf6-brand-logo.png')].find((p) =>
+  [path.join(assets, 'marathon-round-logo.png'), path.join(assets, 'bf6-brand-logo.png')].find((p) =>
     fs.existsSync(p),
   ) ?? path.join(assets, 'bf6-brand-logo.png');
 const navSrc =
@@ -42,7 +42,7 @@ async function processMark() {
     const b = data[i + 2];
     if (isCheckerBg(r, g, b) || isBlackBg(r, g, b)) data[i + 3] = 0;
   }
-  const transparent = path.join(pub, 'images', 'bf6-mark-transparent.png');
+  const transparent = path.join(pub, 'images', 'marathon-mark-transparent.png');
   fs.mkdirSync(path.dirname(transparent), { recursive: true });
   await sharp(data, { raw: { width, height, channels: 4 } })
     .resize(256, 256, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -66,7 +66,7 @@ async function processMark() {
   await sharp(transparent)
     .resize(32, 32, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
     .toFile(path.join(pub, 'favicon.ico'));
-  console.log('Wrote favicon + touch icons from Battlefield 6 mark.');
+  console.log('Wrote favicon + touch icons from Marathon mark.');
 }
 
 async function processNav() {
@@ -77,7 +77,7 @@ async function processNav() {
     const b = data[i + 2];
     if (isBlackBg(r, g, b)) data[i + 3] = 0;
   }
-  const out = path.join(pub, 'images', 'nav-bf6-brand.webp');
+  const out = path.join(pub, 'images', 'nav-marathon-brand.webp');
   await sharp(data, { raw: { width, height, channels: 4 } })
     .webp({ quality: 88, alphaQuality: 100 })
     .toFile(out);
@@ -85,7 +85,7 @@ async function processNav() {
 }
 
 if (!fs.existsSync(markSrc) || !fs.existsSync(navSrc)) {
-  console.error('Missing Battlefield 6 logo masters in assets/ (bf6-brand-logo.png or round/compass).');
+  console.error('Missing Marathon logo masters in assets/ (bf6-brand-logo.png or round/compass).');
   process.exit(1);
 }
 

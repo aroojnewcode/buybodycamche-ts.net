@@ -7,12 +7,10 @@ import { breadcrumbSchema, webPageSchema } from '../../utils/schema';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/icons/Icon.astro';
 import {
-  getStatusBuildStamp,
   LIVE_STATUS_HEADLINE,
   LIVE_STATUS_OVERALL,
   LIVE_STATUS_PRODUCTS,
   STATUS_LABEL,
-  STATUS_VERIFIED_ISO,
 } from '../../config/status';
 import { ROUTES } from '../../utils/path';
 import { Button } from '@/components/starwind/button';
@@ -24,12 +22,6 @@ const breadcrumbs = [
   { name: 'Live status', path: '/status/' },
 ];
 const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
-const buildStamp = getStatusBuildStamp();
-const verifiedStamp = new Date(STATUS_VERIFIED_ISO).toLocaleDateString('en-US', {
-  month: 'short',
-  day: 'numeric',
-  year: 'numeric',
-});
 ---
 
 <BaseLayout
@@ -54,9 +46,7 @@ const verifiedStamp = new Date(STATUS_VERIFIED_ISO).toLocaleDateString('en-US', 
           </div>
           <h1 class="section-header__title">{pageH1}</h1>
           <p class="section-header__subtitle">{LIVE_STATUS_HEADLINE}</p>
-          <p class="live-status-checked text-sm text-muted-foreground">
-            Checked just now · build {buildStamp} · guides last verified {verifiedStamp}
-          </p>
+          <p class="live-status-checked text-sm text-muted-foreground">Checked just now</p>
           <p class="text-sm text-muted-foreground">
             Buyer feedback: <a href="/reviews/" class="font-medium text-primary hover:underline">25 verified reviews</a> on Lite, Pro, and utilities.
           </p>
@@ -80,7 +70,7 @@ const verifiedStamp = new Date(STATUS_VERIFIED_ISO).toLocaleDateString('en-US', 
         </div>
 
         <p class="mt-8 text-sm leading-relaxed text-muted-foreground">
-          Online means the loader matched a recent Battlefield 6 Steam, Epic, or official launcher build — not risk-free play. After a DICE patch,
+          Online means the loader matched a recent Marathon Steam on Windows PC build — not risk-free play. After a Bungie patch,
           wait here or in Discord #status before you queue ranked. Updating means operators are rebuilding;
           Offline means do not inject.
         </p>

@@ -1,99 +1,91 @@
 /**
- * Hero carousel vs blog/product imagery (Supabase seo-media-library/bf6).
+ * Hero carousel vs blog/product imagery (Supabase seo-media-library/marathon).
  */
 export const heroMediaLibrary = [
   {
-    id: 'bf6-hero-1',
+    id: 'marathon-hero-1',
     hero: true,
-    src: '/images/blog/bf6-hero-1.webp',
-    alt: 'Battlefield 6 urban firefight with player ESP boxes and squad HUD overlays',
-    caption: 'Urban ESP',
-    captionDesc: 'Enemy boxes and distance readouts in city combat',
+    src: '/images/blog/marathon-hero-1.webp',
+    alt: 'Marathon gameplay screenshot with ESP overlay on PC',
+    caption: 'In-run ESP',
+    captionDesc: 'See contacts and loot before you commit to a fight',
   },
   {
-    id: 'bf6-hero-2',
+    id: 'marathon-hero-2',
     hero: true,
-    src: '/images/blog/bf6-hero-2.webp',
-    alt: 'Battlefield 6 squad assault with minimap overlay and soft aim FOV',
-    caption: 'Squad push',
-    captionDesc: 'Map awareness before you commit to the objective',
+    src: '/images/blog/marathon-hero-2.webp',
+    alt: 'Marathon firefight with cheat HUD and player markers',
+    caption: 'Mid-raid clarity',
+    captionDesc: 'Markers and distance readouts when it gets chaotic',
   },
   {
-    id: 'bf6-hero-3',
+    id: 'marathon-hero-3',
     hero: true,
-    src: '/images/blog/bf6-hero-3.webp',
-    alt: 'Battlefield 6 objective fight with wallhack-style soldier outlines',
-    caption: 'Objective control',
-    captionDesc: 'See defenders through smoke and cover',
+    src: '/images/blog/marathon-hero-3.webp',
+    alt: 'Marathon on-foot combat with overlay and squad positioning',
+    caption: 'Push or peel',
+    captionDesc: 'Enough info to rotate without playing blind',
   },
   {
-    id: 'bf6-hero-4',
+    id: 'marathon-hero-4',
     hero: true,
-    src: '/images/blog/bf6-hero-4.webp',
-    alt: 'Battlefield 6 long-range engagement with ESP and aim assist tuning',
-    caption: 'Range duels',
-    captionDesc: 'Soft aim and FOV tuned for DMR fights',
-  },
-  {
-    id: 'bf6-hero-5',
-    hero: true,
-    src: '/images/blog/bf6-hero-5.webp',
-    alt: 'Battlefield 6 tactical alleyway assault with cheat HUD overlays on PC',
-    caption: 'Alley CQC',
-    captionDesc: 'Close-quarters ESP and overlay HUD in tight lanes',
+    src: '/images/blog/marathon-hero-4.webp',
+    alt: 'Marathon PvP moment with wallhack-style outlines',
+    caption: 'PvP reads',
+    captionDesc: 'Spot angles early instead of guessing',
   },
 ] as const;
 
-/** Blog / product galleries — matches Supabase Arcane BF6 library */
+/** Blog / product galleries — first four match hero masters */
 export const blogMediaLibrary = [
   {
-    id: 'bf6-shot-1',
-    src: '/images/blog/bf6-shot-1.webp',
-    alt: 'Battlefield 6 urban firefight with player ESP boxes and squad HUD overlays',
-    caption: 'Urban combat',
-    captionDesc: 'ESP and markers in a city firefight',
+    id: 'marathon-shot-1',
+    src: '/images/blog/marathon-shot-1.webp',
+    alt: 'Marathon gameplay screenshot with ESP overlay on PC',
+    caption: 'Run overview',
+    captionDesc: 'ESP layer during a live extraction',
   },
   {
-    id: 'bf6-shot-2',
-    src: '/images/blog/bf6-shot-2.webp',
-    alt: 'Battlefield 6 squad assault with minimap overlay and soft aim FOV',
-    caption: 'Squad assault',
-    captionDesc: 'Map overlay during a coordinated push',
+    id: 'marathon-shot-2',
+    src: '/images/blog/marathon-shot-2.webp',
+    alt: 'Marathon firefight with cheat HUD and player markers',
+    caption: 'Contact',
+    captionDesc: 'HUD markers in a heated exchange',
   },
   {
-    id: 'bf6-shot-3',
-    src: '/images/blog/bf6-shot-3.webp',
-    alt: 'Battlefield 6 objective fight with wallhack-style soldier outlines',
-    caption: 'Flag fight',
-    captionDesc: 'Soldier outlines on Conquest objectives',
+    id: 'marathon-shot-3',
+    src: '/images/blog/marathon-shot-3.webp',
+    alt: 'Marathon on-foot combat with overlay and squad positioning',
+    caption: 'Rotations',
+    captionDesc: 'Positioning info when the lobby gets loud',
   },
   {
-    id: 'bf6-shot-4',
-    src: '/images/blog/bf6-shot-4.webp',
-    alt: 'Battlefield 6 long-range engagement with ESP and aim assist tuning',
-    caption: 'Long range',
-    captionDesc: 'DMR duels with soft aim helpers',
+    id: 'marathon-shot-4',
+    src: '/images/blog/marathon-shot-4.webp',
+    alt: 'Marathon PvP moment with wallhack-style outlines',
+    caption: 'PvP',
+    captionDesc: 'Outlines before you swing a corner',
   },
   {
-    id: 'bf6-shot-5',
-    src: '/images/blog/bf6-shot-5.webp',
-    alt: 'Battlefield 6 tactical alleyway assault with cheat HUD overlays on PC',
-    caption: 'Alley assault',
-    captionDesc: 'Tight lane CQC with HUD overlays',
+    id: 'marathon-shot-5',
+    src: '/images/blog/marathon-shot-1.webp',
+    alt: 'Marathon gameplay screenshot with ESP overlay on PC',
+    caption: 'Map read',
+    captionDesc: 'Overlay view during a contract run',
   },
   {
-    id: 'bf6-shot-6',
-    src: '/images/blog/bf6-shot-6.webp',
-    alt: 'Battlefield 6 close-quarters combat with ESP health bars and aim assist',
-    caption: 'CQC ESP',
-    captionDesc: 'Health bars and aim assist in close fights',
+    id: 'marathon-shot-6',
+    src: '/images/blog/marathon-shot-2.webp',
+    alt: 'Marathon firefight with cheat HUD and player markers',
+    caption: 'CQC',
+    captionDesc: 'Close fight with ESP and aim tuning',
   },
   {
-    id: 'bf6-shot-7',
-    src: '/images/blog/bf6-shot-7.webp',
-    alt: 'Battlefield 6 Conquest flag fight with enemy soldier markers',
-    caption: 'Conquest',
-    captionDesc: 'Enemy markers on capture points',
+    id: 'marathon-shot-7',
+    src: '/images/blog/marathon-shot-3.webp',
+    alt: 'Marathon on-foot combat with overlay and squad positioning',
+    caption: 'Extract push',
+    captionDesc: 'Lane info on the way out',
   },
 ] as const;
 
@@ -117,8 +109,4 @@ export function blogMediaById(id: string): BlogMediaAsset {
   const hit = blogMediaLibrary.find((m) => m.id === id);
   if (!hit) throw new Error(`Unknown blog media id: ${id}`);
   return hit;
-}
-
-export function getMediaById(id: string): MediaAsset {
-  return mediaById(id);
 }

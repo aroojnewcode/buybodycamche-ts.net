@@ -5,18 +5,19 @@ const root = process.cwd();
 const widths = [320, 400, 512, 640, 960];
 const dirs = ['public/images/blog'];
 
+const WIDTH_SUFFIX = /-(320|400|512|640|960|og)\.webp$/i;
+
 function mastersToOptimize(relativeDir) {
   const dir = path.join(root, relativeDir);
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
-    .filter(
-      (file) =>
-        /\.(png|webp)$/i.test(file) &&
-        !/-\d+\.webp$/i.test(file) &&
-        !/-og\.webp$/i.test(file) &&
-        !/^bf6-/.test(file),
-    );
+    .filter((file) => {
+      if (!/\.(png|webp)$/i.test(file)) return false;
+      if (/^bf6-/.test(file)) return false;
+      if (WIDTH_SUFFIX.test(file)) return false;
+      return true;
+    });
 }
 
 const queue = [];

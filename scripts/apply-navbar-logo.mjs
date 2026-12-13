@@ -70,13 +70,13 @@ await trimmed
   .clone()
   .resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .webp({ quality: 92, alphaQuality: 100 })
-  .toFile(path.join(root, 'public', 'images', 'nav-bf6-brand.webp'));
+  .toFile(path.join(root, 'public', 'images', 'nav-marathon-brand.webp'));
 
 await trimmed
   .clone()
   .resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
-  .toFile(path.join(root, 'public', 'images', 'nav-bf6-brand.png'));
+  .toFile(path.join(root, 'public', 'images', 'nav-marathon-brand.png'));
 
 const sizes = [
   ['favicon-16.png', 16],
@@ -120,7 +120,7 @@ fs.writeFileSync(path.join(root, 'public/favicon.ico'), pngToIco([p16, p32, p48]
 
 const mark128 = await (await resizeLogo(trimmed, 128)).png().toBuffer();
 const png64 = mark128.toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BF6 Cheats">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Marathon Cheats">
   <image href="data:image/png;base64,${png64}" width="128" height="128"/>
 </svg>
 `;

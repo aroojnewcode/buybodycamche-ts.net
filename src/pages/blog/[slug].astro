@@ -73,10 +73,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:buybf6cheats\.net|www\.buybf6cheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?buybf6cheats\.net/, '');
+    .replace(/(https:\/\/(?:buymarathoncheats\.net|www\.buymarathoncheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?buymarathoncheats\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://buybf6cheats.net${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://buymarathoncheats.com${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -151,7 +151,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `${post.title} — BF6 Cheats ESP and soft aim gameplay screenshot`}
+              alt={post.imageAlt ?? `${post.title} — Marathon Cheats ESP and soft aim gameplay screenshot`}
               width={960}
               height={540}
               loading="eager"
@@ -160,7 +160,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `Battlefield 6 hacks gameplay screenshot for ${post.title}. Shop Lite or Pro at buybf6cheats.net.`}
+              {post.imageAlt ?? `Marathon hacks gameplay screenshot for ${post.title}. Shop Lite or Pro at buymarathoncheats.com.`}
             </figcaption>
           </figure>
 
@@ -184,7 +184,6 @@ const jsonLd = [
                 {authorProfile.name}
               </a>
               <span class="text-muted-foreground"> · {authorProfile.role}</span>
-              <span class="text-muted-foreground"> · Last verified {STATUS_VERIFIED_ISO}</span>
             </p>
           </header>
 
@@ -247,7 +246,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('bf6')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('marathon')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

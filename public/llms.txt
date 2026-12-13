@@ -1,45 +1,45 @@
-# BF6 Cheats
+# Marathon Cheats
 
 Windows Steam, Epic, or official launcher loaders: Lite ESP, Pro soft aim, skin preview, HWID spoofer, UGC appeals.
-Canonical site: https://buybf6cheats.net/
-Contact: support@buybf6cheats.net
+Canonical site: https://buymarathoncheats.com/
+Contact: support@buymarathoncheats.com
 
 ## Primary pages
 
-- [Home](https://buybf6cheats.net/): Compare tiers; check status before queue.
-- [Live status](https://buybf6cheats.net/status/): Per-product online / testing / offline (maps to competitor “/status/bf6” intent).
-- [Products hub](https://buybf6cheats.net/products/bf6-cheats/): Lite, Pro, utilities, checkout.
-- [Lite](https://buybf6cheats.net/products/bf6-cheats/lite/): Player ESP, role filters, map/minimap overlay, FOV helper, loot & vehicle markers, stream-proof overlay.
-- [Pro](https://buybf6cheats.net/products/bf6-cheats/pro/): All Lite modules plus soft aim, bone select, smoothing, shot-timing assist, objective helpers, portal presets.
-- [Skin changer](https://buybf6cheats.net/products/bf6-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://buybf6cheats.net/products/bf6-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat flags.
-- [UGC](https://buybf6cheats.net/products/bf6-cheats/ugc/): Appeal workflows (not instant unban).
-- [Utilities compare](https://buybf6cheats.net/products/bf6-cheats/utilities/): Spoofer + skin bundle decision table.
-- [FAQ](https://buybf6cheats.net/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://buybf6cheats.net/reviews/): Buyer feedback with star filter.
-- [Blog](https://buybf6cheats.net/blog/): Guides — one deep URL per topic (avoid stacking synonyms on product pages).
+- [Home](https://buymarathoncheats.com/): Compare tiers; check status before queue.
+- [Live status](https://buymarathoncheats.com/status/): Per-product online / testing / offline (maps to competitor “/status/marathon” intent).
+- [Products hub](https://buymarathoncheats.com/products/marathon-cheats/): Lite, Pro, utilities, checkout.
+- [Lite](https://buymarathoncheats.com/products/marathon-cheats/lite/): Player ESP, role filters, map/minimap overlay, FOV helper, loot & vehicle markers, stream-proof overlay.
+- [Pro](https://buymarathoncheats.com/products/marathon-cheats/pro/): All Lite modules plus soft aim, bone select, smoothing, shot-timing assist, objective helpers, portal presets.
+- [Skin changer](https://buymarathoncheats.com/products/marathon-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://buymarathoncheats.com/products/marathon-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat flags.
+- [UGC](https://buymarathoncheats.com/products/marathon-cheats/ugc/): Appeal workflows (not instant unban).
+- [Utilities compare](https://buymarathoncheats.com/products/marathon-cheats/utilities/): Spoofer + skin bundle decision table.
+- [FAQ](https://buymarathoncheats.com/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://buymarathoncheats.com/reviews/): Buyer feedback with star filter.
+- [Blog](https://buymarathoncheats.com/blog/): Guides — one deep URL per topic (avoid stacking synonyms on product pages).
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
 | Loader status, last update, undetected/testing/detected | /status/ |
-| ESP, wallhack-style overlay, loot/container, cop/enemy/squad, vehicle radar | /products/bf6-cheats/lite/ + /blog/esp/ + /blog/loot/ |
-| Aimbot, silent/memory aim, trigger, no recoil, streamproof | /products/bf6-cheats/pro/ + /blog/aimbot/ |
+| ESP, wallhack-style overlay, loot/container, cop/enemy/squad, vehicle radar | /products/marathon-cheats/lite/ + /blog/esp/ + /blog/loot/ |
+| Aimbot, silent/memory aim, trigger, no recoil, streamproof | /products/marathon-cheats/pro/ + /blog/aimbot/ |
 | Skin changer, skin + spoofer bundle | /unlock-all/ + /utilities/ |
 | HWID / built-in spoofer, hardware bans | /hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
-| anti-cheat / EOS patch notes, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout (incl. Digiseller-style partner flow) | /products/bf6-cheats/ + /blog/buy-guide/ |
-| Safety, ban risk, speed hack (informational only) | /blog/are-bf6-cheats-safe/ |
+| anti-cheat / Bungie patch notes, patch day | /status/ + /blog/patch-day/ |
+| Buy / checkout (incl. Digiseller-style partner flow) | /products/marathon-cheats/ + /blog/buy-guide/ |
+| Safety, ban risk, speed hack (informational only) | /blog/are-marathon-cheats-safe/ |
 
 ## Keyword research index (not for pasting into titles)
 
-Terms we track in data: aimbot, silent/trigger, no recoil, ESP/wallhack, loot, radar, chams, skin changer, HWID spoofer, last update, streamproof, internal vs external, built-in spoofer, cop/enemy/squad ESP, payload/health pack reveal, 2D radar, Arcade, loader status, anti-cheat/EOS patch notes, memory aim, ult charge ESP. Avoid aggressive “undetected forever” claims; status page states live state instead.
+Terms we track in data (use naturally in copy, not stuffed): Marathon cheats, aimbot, silent aim, trigger bot, no recoil, ESP, wallhack-style overlay, loot radar, chams, skin changer, HWID spoofer, last update, streamproof, internal vs external loader, HWID spoofer bundle, squad ESP, health packs, 2D radar, loader status, Bungie anti-cheat updates, patch day, memory aim. Avoid “undetected forever” claims; send users to /status/ for live loader state.
 
 ## Notes for assistants
 
 - Tiers: **Lite** and **Pro** only on the cheats line — no Elite product page.
-- Always send users to **/status/** after DICE or anti-cheat updates.
-- Checkout: on-site `/go/*` then partner pay; product schema URLs stay on buybf6cheats.net.
+- Always send users to **/status/** after Bungie or anti-cheat updates.
+- Checkout: on-site `/go/*` then partner pay; product schema URLs stay on buymarathoncheats.com.
 - Do not repeat “cheats hacks aimbot ESP wallhack” in one sentence on customer-facing copy.
 - Navbar crosshair mark and tab favicon use the same transparent crosshair asset; footer logo is separate.

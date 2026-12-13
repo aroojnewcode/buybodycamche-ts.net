@@ -61,27 +61,27 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "bf6-anti-cheat-undetected",
+    "marathon-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/bf6-cheats/";
+const productBase = "/products/marathon-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on buybf6cheats.net and Discord #status before purchase, especially after a Battlefield 6 patch or client update.",
+    desc: "Check the status line on buymarathoncheats.com and Discord #status before purchase, especially after a Marathon patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro Battlefield 6 hacks, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro Marathon hacks, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
     title: "Contact the team",
-    desc: "Open Discord and confirm availability, Steam, Epic, or official launcher platform, and payment details with your order email ready.",
+    desc: "Open Discord and confirm availability, Steam on Windows PC platform, and payment details with your order email ready.",
   },
   {
     num: "04",
@@ -93,15 +93,15 @@ function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "Battlefield 6 and Battlefield anti-cheat receive frequent updates, especially on major Battlefield 6 patch days. Confirm module availability on the live status panel at buybf6cheats.net before you purchase or launch. Overlay behavior may differ between matches, ranked queues, PvP and quick play after patches.";
+  "Marathon and Marathon anti-cheat receive frequent updates, especially on major Marathon patch days. Confirm module availability on the live status panel at buymarathoncheats.com before you purchase or launch. Overlay behavior may differ between matches, ranked queues, PvP and quick play after patches.";
 const sharedLimitations =
-  "Third-party software in Battlefield 6 can violate Steam, Epic, or official launcher and Battlefield 6 Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, Battlefield anti-cheat, or Windows updates without notice.";
+  "Third-party software in Marathon can violate Steam on Windows PC and Marathon Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, Marathon anti-cheat, or Windows updates without notice.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "Battlefield 6 via Steam, Epic, or official launcher with latest patches applied." },
+  { icon: "reqSteam", text: "Marathon via Steam on Windows PC with latest patches applied." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,7 +112,7 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets Battlefield 6 published hardware requirements.",
+    text: "A system that meets Marathon published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
@@ -206,13 +206,13 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "bf6";
+  return segment || "marathon";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "Battlefield 6 Lite is built for players who want information first. In Battlefield 6, knowing where opponents, flank lurkers and open space are before you commit wins more duels than raw aim, Lite gives you that edge without soft aim automation.",
+      text: "Marathon Lite is built for players who want information first. In Marathon, knowing where opponents, flank lurkers and open space are before you commit wins more duels than raw aim, Lite gives you that edge without soft aim automation.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
@@ -223,7 +223,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   pro: [
     {
       type: "p",
-      text: "Battlefield 6 Pro is the sweet spot for players who compete often. Soft aim, aim assist and recoil helpers help you win attacking duels without obvious snap patterns, when you tune smoothing and FOV using our portal presets.",
+      text: "Marathon Pro is the sweet spot for players who compete often. Soft aim, aim assist and recoil helpers help you win attacking duels without obvious snap patterns, when you tune smoothing and FOV using our portal presets.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
@@ -234,7 +234,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   elite: [
     {
       type: "p",
-      text: "Battlefield 6 Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "Marathon Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
@@ -265,7 +265,7 @@ const tierBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Recommended pairing" },
     {
       type: "p",
-      text: "Pro is the most popular tier at buybf6cheats.net, enough combat assist for busy matches and team fights queues. Pair with our soft aim guide in the blog before your first session.",
+      text: "Pro is the most popular tier at buymarathoncheats.com, enough combat assist for busy matches and team fights queues. Pair with our soft aim guide in the blog before your first session.",
     },
   ],
   elite: [
@@ -286,7 +286,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam, Epic, or official launcher accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/bf6-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/marathon-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -298,12 +298,12 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "What UGC covers" },
     {
       type: "p",
-      text: "UGC (Unban & Governance Control) is an appeal workspace for Steam, Epic, or official launcher restrictions, Battlefield anti-cheat and online bans, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard, not a guaranteed unban service.",
+      text: "UGC (Unban & Governance Control) is an appeal workspace for Steam on Windows PC restrictions, Marathon anti-cheat and online bans, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard, not a guaranteed unban service.",
     },
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for DICE review. Pair with [HWID Spoofer](/products/bf6-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Bungie review. Pair with [HWID Spoofer](/products/marathon-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -353,10 +353,10 @@ const productContent: Record<
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear Battlefield 6 awareness workflow",
+      title: "Built around a clear Marathon awareness workflow",
       paragraphs: [
-        "Battlefield 6 Lite focuses on player ESP, player & bot outlines, map markers, radar overlay and FOV changer, everything you need to read the match and find space without soft aim automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.",
-        "Lite is the entry path for matches, ranked queues and quick play players who want awareness with minimal report risk. No soft aim, no automation helpers, just readable overlays maintained every patch at buybf6cheats.net.",
+        "Marathon Lite focuses on player ESP, player & bot outlines, map markers, radar overlay and FOV changer, everything you need to read the match and find space without soft aim automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.",
+        "Lite is the entry path for matches, ranked queues and quick play players who want awareness with minimal report risk. No soft aim, no automation helpers, just readable overlays maintained every patch at buymarathoncheats.com.",
       ],
     },
   },
@@ -383,9 +383,9 @@ const productContent: Record<
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear Battlefield 6 match workflow",
+      title: "Built around a clear Marathon match workflow",
       paragraphs: [
-        "Battlefield 6 Pro adds soft aim, aim assist, recoil helpers and weapon profiles on top of every Lite module. Per-role profiles, smoothing and activation keys live in one match tab, tuned for matches and team fights when you start with portal presets, not max sliders.",
+        "Marathon Pro adds soft aim, aim assist, recoil helpers and weapon profiles on top of every Lite module. Per-role profiles, smoothing and activation keys live in one match tab, tuned for matches and team fights when you start with portal presets, not max sliders.",
         "Pro is the most popular tier: enough assist for busy matches and team fights queues. Target selector and aim assist keep you clinical in the box while settings stay human at default values.",
       ],
     },
@@ -420,17 +420,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full Battlefield 6 operator workflow",
+      title: "Built around a full Marathon operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Quick Play or Competitive matches. Check the status banner on buybf6cheats.net before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Quick Play or Competitive matches. Check the status banner on buymarathoncheats.com before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
     images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Battlefield 6.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Marathon.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +444,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching Battlefield 6 after spoofing.",
+        text: "Follow the portal setup guide before launching Marathon after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,8 +466,8 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This Battlefield 6 HWID spoofer helps players recover when Battlefield anti-cheat flags PC hardware but the Steam, Epic, or official launcher account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buybf6cheats.net before joining a match.",
+        "This Marathon HWID spoofer helps players recover when Marathon anti-cheat flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buymarathoncheats.com before joining a match.",
       ],
     },
   },
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on buybf6cheats.net.",
+        text: "Order email used at checkout on buymarathoncheats.com.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,7 +505,7 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our Battlefield 6 account recovery workspace, structured appeal workflows for Steam, Epic, or official launcher holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our Marathon account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
@@ -515,7 +515,7 @@ const productContent: Record<
     goodToKnow:
       "Unlock All previews skins locally on your client. Other players in the match see your real inventory, not preview skins.",
     limitations:
-      "Local preview only, does not modify Steam, Epic, or official launcher inventory or store state. Other players cannot see previewed kits, accessories or emotes.",
+      "Local preview only, does not modify Steam on Windows PC inventory or store state. Other players cannot see previewed kits, accessories or emotes.",
     systemRequirements: wtSystemRequirements,
     fullFeatures: [
       "Skin swap",
@@ -531,7 +531,7 @@ const productContent: Record<
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Battlefield 6, searchable catalog, favorites, and squad loadout export without modifying live Steam, Epic, or official launcher purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Marathon, searchable catalog, favorites, and squad loadout export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
       ],
     },
@@ -542,7 +542,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "Battlefield 6 Lite" : "Battlefield 6 Pro";
+      cheat.name === "Lite" ? "Marathon Lite" : "Marathon Pro";
     return {
       slug,
       kind: "tier",
@@ -633,7 +633,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("bf6"),
+    buyUrl: checkoutPath("marathon"),
     buyLabel: "Get access",
   },
   {
@@ -642,7 +642,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("bf6"),
+    buyUrl: checkoutPath("marathon"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -660,7 +660,7 @@ export const shopCards: ShopCard[] = [
     id: "hwid-spoofer",
     eyebrow: "System utility",
     title: "Spoofer",
-    desc: "Rotate hardware IDs after an Battlefield anti-cheat flag.",
+    desc: "Rotate hardware IDs after an Marathon anti-cheat flag.",
     href: `${productBase}hwid-spoofer/`,
     buyUrl: checkoutPath("hwidSpoofer"),
     buyLabel: "Get Spoofer",
@@ -670,7 +670,7 @@ export const shopCards: ShopCard[] = [
     id: "ugc",
     eyebrow: "Account recovery",
     title: "UGC",
-    desc: "Structured appeals for Steam, Epic, or official launcher holds and account bans.",
+    desc: "Structured appeals for Steam on Windows PC holds and account bans.",
     href: `${productBase}ugc/`,
     buyUrl: checkoutPath("ugc"),
     buyLabel: "Get UGC",
@@ -680,7 +680,7 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with Battlefield 6 tools.",
+    desc: "Cloud DMA add-on for players who want external hardware routing with Marathon tools.",
     href: `${productBase}utilities/`,
     buyUrl: checkoutPath("cloudDma"),
     buyLabel: "Get Cloud DMA",
@@ -721,6 +721,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Battlefield 6 hacks for Steam, Epic, or official launcher PC: Lite ESP, Pro soft aim, skin changer, HWID spoofer, UGC recovery and Cloud DMA. Compare tiers and check status before ranked play.",
-  buyUrl: checkoutPath("bf6"),
+    "Buy Marathon cheats on Steam PC: Lite wallhack-style ESP and loot radar, Pro soft aim and trigger-style assist, plus skin preview, HWID spoofer, UGC, and Cloud DMA. Pick a tier, then check loader status before checkout.",
+  buyUrl: checkoutPath("marathon"),
 };

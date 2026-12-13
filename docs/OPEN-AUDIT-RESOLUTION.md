@@ -19,7 +19,7 @@
 
 | Item | Blocker | What you do |
 |------|---------|-------------|
-| Live HTTP / deploy confirm | `buybf6cheats.net` → **ERR_NAME_NOT_RESOLVED** from this agent (DNS/network) | From your machine: `npm run audit:post-deploy` or open the site in a browser. |
+| Live HTTP / deploy confirm | `buymarathoncheats.com` → **ERR_NAME_NOT_RESOLVED** from this agent (DNS/network) | From your machine: `npm run audit:post-deploy` or open the site in a browser. |
 | Latest build on production | Cannot compare live HTML to fingerprint until DNS works | `npm run deploy` (or your CI), then `npm run audit:deploy` — all checks must **PASS**. |
 | PageSpeed / field CWV | PSI API **HTTP 429** without API key; browser PSI not automated here | Add `PAGESPEED_API_KEY` to `.env`, run `npm run audit:psi`, or use [PageSpeed Insights](https://pagespeed.web.dev/). |
 | IndexNow ping | **`INDEXNOW_KEY` not set** locally or in CI | Generate key → Cloudflare/GitHub **secret** → rebuild/deploy so `/{key}.txt` is live; build logs `IndexNow: submitted …`. |

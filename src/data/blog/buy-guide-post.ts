@@ -2,20 +2,20 @@ import type { BlogPostFull } from './types';
 
 export const buyGuidePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Is a Battlefield 6 Cheat Subscription Worth It?',
+  title: 'Is a Marathon Cheat Subscription Worth It?',
   slug: 'buy-guide',
-  seoTitle: 'Is a Battlefield 6 Cheat Subscription Worth It? | Lite vs Pro',
-  image: '/images/blog/bf6-shot-4.webp',
-  imageAlt: 'Battlefield 6 squad mission with loot ESP and overlay tools on PC',
-  desc: 'Battlefield 6 cheat subscriptions vs one-time keys: what Lite and Pro actually include, when renewal makes sense, and how to avoid paying for dead loaders after patches.',
+  seoTitle: 'Is a Marathon Cheat Subscription Worth It? | Lite vs Pro',
+  image: '/images/blog/marathon-shot-4.webp',
+  imageAlt: 'Marathon squad mission with loot ESP and overlay tools on PC',
+  desc: 'Marathon cheat subscriptions vs one-time keys: what Lite and Pro actually include, when renewal makes sense, and how to avoid paying for dead loaders after patches.',
   date: 'Dec 12, 2026',
   readTime: '6 min read',
   author: 'Jamie Cole',
   featured: true,
   faqs: [
     {
-      q: 'Is a Battlefield 6 hack subscription better than a one-time key?',
-      a: 'Subscriptions (or time-key renewals) only make sense when the loader is actively maintained. Battlefield 6 patches often; a cheap lifetime key from a random shop usually dies after one update. Pay for access while status is Online and you plan to play that month.',
+      q: 'Is a Marathon hack subscription better than a one-time key?',
+      a: 'Subscriptions (or time-key renewals) only make sense when the loader is actively maintained. Marathon patches often; a cheap lifetime key from a random shop usually dies after one update. Pay for access while status is Online and you plan to play that month.',
     },
     {
       q: 'Should I start on Lite or Pro?',
@@ -29,7 +29,7 @@ export const buyGuidePost: BlogPostFull = {
   body: [
     {
       type: 'p',
-      text: 'A Battlefield 6 cheat subscription is worth it when three things line up: you play enough hours each month  the loader is Online on [buybf6cheats.net](/status/)  and you pick a tier that matches how you actually grind open missions  Steel Path  arbitration farms  or hybrid solo-clan nights. If you only log in once a season  a month of access may cost more than the value you get. If you farm nightly  a maintained loader with patch-day updates is usually cheaper than buying throwaway keys every hotfix.',
+      text: 'A Marathon cheat subscription is worth it when three things line up: you play enough hours each month  the loader is Online on [buymarathoncheats.com](/status/)  and you pick a tier that matches how you actually grind open missions  Steel Path  arbitration farms  or hybrid solo-clan nights. If you only log in once a season  a month of access may cost more than the value you get. If you farm nightly  a maintained loader with patch-day updates is usually cheaper than buying throwaway keys every hotfix.',
     },
     {
       type: 'h2',
@@ -38,7 +38,7 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Maintained external loader that tracks DICE client builds—not a frozen DLL from 2024.',
+        'Maintained external loader that tracks Bungie client builds—not a frozen DLL from 2024.',
         'Portal delivery, HWID-locked license, and cloud presets so reinstalls do not wipe your configs.',
         'Status labels (Online / Updating / Offline) so you know when **not** to inject after a patch.',
         'Discord support for portal login, preset tuning, and recovery tools when something breaks.',
@@ -59,7 +59,7 @@ export const buyGuidePost: BlogPostFull = {
         ],
         [
           '“Lifetime” bargain keys',
-          'Never—Battlefield anti-cheat and offsets move too often',
+          'Never—Marathon anti-cheat and offsets move too often',
           'First major update after purchase (most common)',
         ],
         [
@@ -108,8 +108,8 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Ban risk: no vendor can sell “risk-free.” Read [are Battlefield 6 hacks safe?](/blog/are-bf6-cheats-safe/) first.',
-        'HWID flags need [HWID Spoofer](/products/bf6-cheats/hwid-spoofer/)—not included in Lite/Pro.',
+        'Ban risk: no vendor can sell “risk-free.” Read [are Marathon hacks safe?](/blog/are-marathon-cheats-safe/) first.',
+        'HWID flags need [HWID Spoofer](/products/marathon-cheats/hwid-spoofer/)—not included in Lite/Pro.',
         'Downtime after patches: budget nights where status is Updating; follow the [patch-day checklist](/blog/patch-day/).',
         'Time to learn presets: first week is tuning, not instant god mode.',
       ],
@@ -122,8 +122,8 @@ export const buyGuidePost: BlogPostFull = {
       type: 'ul',
       items: [
         'Open [live status](/status/) and Discord #status—confirm Online.',
-        'Pick Lite or Pro on the [products hub](/products/bf6-cheats/); utilities are separate.',
-        'Checkout through the on-site Get access button ([secure hop](/go/bf6/)), not DM links.',
+        'Pick Lite or Pro on the [products hub](/products/marathon-cheats/); utilities are separate.',
+        'Checkout through the on-site Get access button ([secure hop](/go/marathon/)), not DM links.',
         'Portal login → download loader → load conservative preset → test in solo or low-pressure mission.',
         'Save configs; re-download after hotfixes instead of trusting old attachments.',
       ],
@@ -134,13 +134,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'A Battlefield 6 cheat subscription is worth it if you treat it like a maintained service: you pay while you play  you pause when status is red  and you use Lite or Pro for a clear job (farm info vs combat assist). It is not worth it if you want a forever-unbannable silver bullet or you will not check updates after DICE ships a build.',
+      text: 'A Marathon cheat subscription is worth it if you treat it like a maintained service: you pay while you play  you pause when status is red  and you use Lite or Pro for a clear job (farm info vs combat assist). It is not worth it if you want a forever-unbannable silver bullet or you will not check updates after Bungie ships a build.',
     },
     {
       type: 'cta',
       title: 'Compare tiers while status is green',
       text: 'Lite ESP or Pro combat modules checkout when Online  skip sessions when Updating.',
-      href: '/go/bf6/',
+      href: '/go/marathon/',
     },
     {
       type: 'p',

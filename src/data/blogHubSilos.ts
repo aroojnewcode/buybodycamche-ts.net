@@ -12,7 +12,7 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/buy-guide/', label: 'Subscription worth it?' },
       { href: '/blog/lite-vs-pro/', label: 'Lite vs Pro' },
-      { href: '/products/bf6-cheats/', label: 'Products hub' },
+      { href: '/products/marathon-cheats/', label: 'Products hub' },
       { href: '/status/', label: 'Loader status' },
       { href: '/blog/use-codes/', label: 'After checkout setup' },
     ],
@@ -23,17 +23,17 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/esp/', label: 'ESP guide' },
       { href: '/blog/aimbot/', label: 'Soft aim' },
-      { href: '/blog/bf6-aimbot-esp-explained/', label: 'Aim + ESP overview' },
+      { href: '/blog/marathon-aimbot-esp-explained/', label: 'Aim + ESP overview' },
       { href: '/blog/map-overlay/', label: 'Map overlay' },
-      { href: '/products/bf6-cheats/lite/', label: 'Buy Lite ESP' },
-      { href: '/products/bf6-cheats/pro/', label: 'Buy Pro' },
+      { href: '/products/marathon-cheats/lite/', label: 'Buy Lite ESP' },
+      { href: '/products/marathon-cheats/pro/', label: 'Buy Pro' },
     ],
   },
   {
     id: 'safety',
     title: 'Safety & anti-cheat',
     links: [
-      { href: '/blog/are-bf6-cheats-safe/', label: 'Ban risk before buy' },
+      { href: '/blog/are-marathon-cheats-safe/', label: 'Ban risk before buy' },
       { href: '/status/', label: 'Live status' },
       { href: '/blog/patch-day/', label: 'Patch day' },
       { href: '/blog/eac-error/', label: 'anti-cheat errors' },
@@ -44,9 +44,9 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'HWID & accounts',
     links: [
       { href: '/blog/hwid/', label: 'HWID guide' },
-      { href: '/products/bf6-cheats/hwid-spoofer/', label: 'HWID spoofer' },
-      { href: '/products/bf6-cheats/ugc/', label: 'UGC appeals' },
-      { href: '/blog/bf6-accounts/', label: 'Accounts after ban' },
+      { href: '/products/marathon-cheats/hwid-spoofer/', label: 'HWID spoofer' },
+      { href: '/products/marathon-cheats/ugc/', label: 'UGC appeals' },
+      { href: '/blog/marathon-accounts/', label: 'Accounts after ban' },
     ],
   },
 ];

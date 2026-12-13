@@ -1,6 +1,6 @@
 # PageSpeed Insights — live field data
 
-**Target URL:** https://buybf6cheats.net/
+**Target URL:** https://buymarathoncheats.com/
 
 ## Attempts (2026-12-12)
 
@@ -11,12 +11,12 @@
 
 ## What to run after deploy
 
-1. Open [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fbuybf6cheats.net%2F) and run **Mobile** and **Desktop**.
+1. Open [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fbuymarathoncheats.com%2F) and run **Mobile** and **Desktop**.
 2. Record **Origin** and **URL** CrUX (field) when available, plus lab LCP/FCP/INP/CLS.
 3. Optional API (with key):
 
 ```bash
-curl.exe "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https://buybf6cheats.net/&strategy=mobile&key=YOUR_KEY"
+curl.exe "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https://buymarathoncheats.com/&strategy=mobile&key=YOUR_KEY"
 ```
 
 ## Local lab (not production)

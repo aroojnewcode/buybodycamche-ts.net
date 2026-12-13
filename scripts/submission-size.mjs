@@ -15,7 +15,9 @@ const SKIP_DIRS = new Set([
   'site',
   'temp-source',
   '_agentic-seo-skill',
+  '.agentic-seo-skill',
   'w-rframehacks.org-main',
+  'temp_clone',
   'assets',
 ]);
 

@@ -30,7 +30,8 @@ const {
   class: className,
 } = Astro.props;
 
-const checkoutHref = buyUrl.startsWith('/go/') ? withTrailingSlash(buyUrl) : buyUrl;
+const checkoutHref =
+  buyUrl.startsWith('/go/') ? withTrailingSlash(buyUrl) : buyUrl;
 const buyLink = externalLinkProps(checkoutHref);
 const detailsPath = href.startsWith('/go/')
   ? ROUTES.products

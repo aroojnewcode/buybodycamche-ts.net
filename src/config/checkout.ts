@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  bf6: 'bf6',
+  marathon: 'marathon',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -18,29 +18,37 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
   Object.entries(CHECKOUT_SLUGS).map(([product, slug]) => [slug, product as CheckoutProduct]),
 ) as Record<string, CheckoutProduct>;
 
-/** On-site /go/* path for visible “Get access” / buy CTAs (302 to affiliate via middleware). */
-export function checkoutPath(product: CheckoutProduct | string = 'bf6'): string {
-  const slug =
-    product in CHECKOUT_SLUGS
-      ? CHECKOUT_SLUGS[product as CheckoutProduct]
-      : Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)
-        ? product
-        : CHECKOUT_SLUGS.bf6;
+function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProduct {
+  if (product in CHECKOUT_SLUGS) return product as CheckoutProduct;
+  if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
+    return CHECKOUT_SLUG_TO_PRODUCT[product];
+  }
+  return 'marathon';
+}
+
+/** Direct Zadeyo URL for Get access / Buy buttons. */
+export function checkoutPath(product: CheckoutProduct | string = 'marathon'): string {
+  return CHECKOUT[resolveCheckoutProduct(product)];
+}
+
+/** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
+export function checkoutHopPath(product: CheckoutProduct | string = 'marathon'): string {
+  const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
-/** Alias — same as checkoutPath (kept for call sites that want the redirect name). */
-export function checkoutRedirectPath(product: CheckoutProduct = 'bf6'): string {
-  return checkoutPath(product);
+/** Alias — same as checkoutHopPath. */
+export function checkoutRedirectPath(product: CheckoutProduct = 'marathon'): string {
+  return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'bf6'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'marathon'): string {
   return CHECKOUT[product];
 }
 
-/** Default product checkout hop (on-site /go/bf6/). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('bf6');
+/** Default marathon tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('marathon');
 
 /** Map internal product slugs to on-site checkout hops. */
 export function checkoutForSlug(slug: string): string {
@@ -56,7 +64,7 @@ export function checkoutForSlug(slug: string): string {
     case 'pro':
     case 'elite':
     default:
-      return checkoutPath('bf6');
+      return checkoutPath('marathon');
   }
 }
 
@@ -68,7 +76,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'bf6') return checkoutPath('bf6');
+    if (slug === 'marathon') return checkoutPath('marathon');
   }
 
   if (!href.startsWith('http')) {
@@ -94,12 +102,11 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('bf6-cheats') ||
-    href.includes('%2Fproducts%2Fbf6') ||
-    href.includes('/products/bf6') ||
-    href.includes('%2Fproducts%2Fbf6')
+    href.includes('marathon-cheats') ||
+    href.includes('%2Fproducts%2Fmarathon') ||
+    href.includes('/products/marathon')
   ) {
-    return checkoutPath('bf6');
+    return checkoutPath('marathon');
   }
 
   return href;

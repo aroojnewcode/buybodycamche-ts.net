@@ -31,7 +31,7 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://buybf6cheats.net/sitemap-index.xml
+Sitemap: https://buymarathoncheats.com/sitemap-index.xml
 
-# LLM site map: https://buybf6cheats.net/llms.txt
-# RSS: https://buybf6cheats.net/rss.xml
+# LLM site map: https://buymarathoncheats.com/llms.txt
+# RSS: https://buymarathoncheats.com/rss.xml

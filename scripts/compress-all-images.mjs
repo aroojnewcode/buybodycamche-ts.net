@@ -178,7 +178,7 @@ console.log('rewrote favicon.ico');
 
 const logoPng = fs.readFileSync(path.join(publicDir, 'logo.png'));
 const b64 = logoPng.toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BF6 Cheats">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Marathon Cheats">
   <image href="data:image/png;base64,${b64}" width="128" height="128"/>
 </svg>
 `;

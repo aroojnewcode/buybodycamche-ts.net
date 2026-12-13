@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const intentFile = path.join(root, 'src/data/bf6SeoIntents.ts');
+const intentFile = path.join(root, 'src/data/marathonSeoIntents.ts');
 const llms = path.join(root, 'public/llms.txt');
 
 if (!fs.existsSync(llms)) {

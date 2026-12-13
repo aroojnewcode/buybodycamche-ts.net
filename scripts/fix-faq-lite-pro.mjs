@@ -14,7 +14,7 @@ text = text
   .replace(/const elite =\s*\n\s*"Elite";\n/, '')
   .replace(/const elitePage = link\("[^"]+", productPath\("elite"\)\);\n/, '')
   .replace(/const guideElite = link\("[^"]+", blogPostPath\("elite"\)\);\n/, '')
-  .replace(/link\("Skin unlock in Elite", productPath\("elite"\)\)/, 'link("Battlefield 6 skin changer", "/go/skin-changer/")')
+  .replace(/link\("Skin unlock in Elite", productPath\("elite"\)\)/, 'link("Marathon skin changer", "/go/skin-changer/")')
   .replace(
     /link\(\s*\n\s*"Elite suite \(includes skin unlock\)",\s*\n\s*productPath\("elite"\),\s*\n\s*\)/,
     'link("Pro tier (combat modules)", productPath("pro"))',
@@ -39,8 +39,8 @@ text = text.replace(
 );
 
 text = text.replace(
-  /a: `Elite is a private build with direct dev support and priority patch delivery\. Slot caps keep patch cycles fast, especially on Battlefield 6 update and Battlefield 6 patch days\. Check the status banner before checkout, or read the \$\{guideLiteVsPro\}\.`/,
-  "a: `Slot caps keep patch delivery fast after Battlefield 6 or Battlefield anti-cheat updates. Check live status at /status/ before checkout, or read ${guideLiteVsPro}.`",
+  /a: `Elite is a private build with direct dev support and priority patch delivery\. Slot caps keep patch cycles fast, especially on Marathon update and Marathon patch days\. Check the status banner before checkout, or read the \$\{guideLiteVsPro\}\.`/,
+  "a: `Slot caps keep patch delivery fast after Marathon or Marathon anti-cheat updates. Check live status at /status/ before checkout, or read ${guideLiteVsPro}.`",
 );
 
 text = text.replace(

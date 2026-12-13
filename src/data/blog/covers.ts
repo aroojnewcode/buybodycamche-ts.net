@@ -1,12 +1,11 @@
-/** Blog covers — Supabase WF library (not used on homepage hero carousel). */
+/**
+ * Blog card covers — same three in-raid masters as product flip cards only.
+ * (Hero carousel and article bodies use marathon-shot / marathon-hero assets.)
+ */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  '/images/blog/bf6-shot-1.webp',
-  '/images/blog/bf6-shot-2.webp',
-  '/images/blog/bf6-shot-3.webp',
-  '/images/blog/bf6-shot-4.webp',
-  '/images/blog/bf6-shot-5.webp',
-  '/images/blog/bf6-shot-6.webp',
-  '/images/blog/bf6-shot-7.webp',
+  '/images/blog/marathon-gallery-1.webp',
+  '/images/blog/marathon-gallery-2.webp',
+  '/images/blog/marathon-gallery-3.webp',
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -23,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `${title} — Battlefield 6 hacks guide screenshot on Steam, Epic, or official launcher PC`;
+  return `${title} — Marathon cheat guide screenshot on Steam PC`;
 }
 
 export function resolveBlogOgImage(image: string): string {
@@ -34,13 +33,9 @@ export function resolveBlogOgImage(image: string): string {
 export function altForBlogCoverPath(imagePath: string, title: string): string {
   const base = imagePath.split('/').pop()?.replace(/\.webp$/i, '') ?? '';
   const alts: Record<string, string> = {
-    'bf6-shot-1': 'Battlefield 6 urban firefight with player ESP boxes and squad HUD overlays',
-    'bf6-shot-2': 'Battlefield 6 squad assault with minimap overlay and soft aim FOV',
-    'bf6-shot-3': 'Battlefield 6 objective fight with wallhack-style soldier outlines',
-    'bf6-shot-4': 'Battlefield 6 long-range engagement with ESP and aim assist tuning',
-    'bf6-shot-5': 'Battlefield 6 tactical alleyway assault with cheat HUD overlays on PC',
-    'bf6-shot-6': 'Battlefield 6 close-quarters combat with ESP health bars and aim assist',
-    'bf6-shot-7': 'Battlefield 6 Conquest flag fight with enemy soldier markers',
+    'marathon-gallery-1': 'Marathon aimbot gameplay with soft aim FOV circle and crosshair assist on PC',
+    'marathon-gallery-2': 'Marathon wallhack ESP with player boxes and distance through cover',
+    'marathon-gallery-3': 'Marathon down-sight aimbot with overlay HUD while aiming in',
   };
   return alts[base] ?? defaultBlogCoverAlt(title);
 }

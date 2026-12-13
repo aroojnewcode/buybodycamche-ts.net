@@ -76,6 +76,7 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
                     height={540}
                     widths={isHero && i > 0 ? ([320, 400, 512] as const) : imageWidths}
                     loading={i === 0 ? 'eager' : 'lazy'}
+                    decoding={i === 0 ? 'sync' : 'async'}
                     fetchPriority={i === 0 ? 'high' : undefined}
                     sizes={imageSizes}
                     desktopOnly={desktopOnly}
@@ -185,15 +186,22 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
 {isHero && (
   <script>
     function bootHeroCarousel() {
-      import('../scripts/hero-embla.ts').then((m) => m.setupHeroEmbla());
+      const mobile = window.matchMedia('(max-width: 767px)').matches;
+      if (mobile) {
+        void import('../scripts/hero-mobile-scroll.ts').then((m) => m.initMobileHeroCarousel());
+        return;
+      }
+      void import('../scripts/hero-embla-desktop.ts').then((m) => m.initDesktopHeroCarousel());
     }
-    const start = () => {
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', bootHeroCarousel, { once: true });
+    const schedule = () => {
+      const run = () => bootHeroCarousel();
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(run, { timeout: 3600 });
       } else {
-        requestAnimationFrame(() => bootHeroCarousel());
+        window.setTimeout(run, 400);
       }
     };
-    start();
+    if (document.readyState === 'complete') schedule();
+    else window.addEventListener('load', schedule, { once: true });
   </script>
 )}

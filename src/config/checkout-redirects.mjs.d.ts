@@ -1,5 +1,6 @@
 export declare const CHECKOUT_URLS: {
-  readonly bf6: string;
+  readonly marathon: string;
+  readonly cloudDma: string;
   readonly skinChanger: string;
   readonly hwidSpoofer: string;
   readonly ugc: string;

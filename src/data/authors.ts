@@ -8,7 +8,7 @@ export interface SiteAuthor {
 }
 
 export const EDITORIAL_TEAM: SiteAuthor = {
-  name: 'BF6 Cheats Editorial',
+  name: 'Marathon Cheats Editorial',
   role: 'Loader documentation, tier comparisons, and patch-day buyer guides',
   profilePath: '/about/#editorial-standards',
 };
@@ -17,7 +17,7 @@ export const JAMIE_COLE: SiteAuthor = {
   name: 'Jamie Cole',
   role: 'Patch-day procedures, loader status, and checkout guides',
   profilePath: '/about/#author-jamie-cole',
-  bio: 'Documents buyer-portal steps and pause rules after DICE and Javelin updates.',
+  bio: 'Documents buyer-portal steps and pause rules after Bungie and Javelin updates.',
 };
 
 export const RILEY_NGUYEN: SiteAuthor = {
@@ -38,15 +38,15 @@ export const ALEX_MERCER: SiteAuthor = {
 export const BLOG_POST_AUTHORS: Record<string, SiteAuthor> = {
   'buy-guide': JAMIE_COLE,
   'patch-day': JAMIE_COLE,
-  'bf6-patch-day-checklist': JAMIE_COLE,
-  'are-bf6-cheats-safe': ALEX_MERCER,
+  'marathon-patch-day-checklist': JAMIE_COLE,
+  'are-marathon-cheats-safe': ALEX_MERCER,
   hwid: ALEX_MERCER,
   external: RILEY_NGUYEN,
   'map-overlay': RILEY_NGUYEN,
   loot: RILEY_NGUYEN,
   cameras: RILEY_NGUYEN,
   recoil: RILEY_NGUYEN,
-  'bf6-loot-aim': RILEY_NGUYEN,
+  'marathon-loot-aim': RILEY_NGUYEN,
   features: RILEY_NGUYEN,
   esp: RILEY_NGUYEN,
   aimbot: RILEY_NGUYEN,

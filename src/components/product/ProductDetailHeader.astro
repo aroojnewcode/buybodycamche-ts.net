@@ -21,7 +21,7 @@ const seoH1 = getPageH1(pagePath);
 const displayName =
   seoH1 ??
   (product.kind === 'tier'
-    ? `Battlefield 6 ${product.name} Hacks`
+    ? `Marathon ${product.name} Hacks`
     : catalogCardTitle(product.slug, product.name));
 
 const badgePrimary =
@@ -29,7 +29,7 @@ const badgePrimary =
       ? 'HWID Spoofer'
       : product.slug === 'ugc'
         ? 'UGC recovery'
-        : product.badge || 'Battlefield 6';
+        : product.badge || 'Marathon';
 
 const badgeSecondary =
   product.category || product.tier || (product.kind === 'tier' ? 'Hacks' : 'Utility');
@@ -53,7 +53,7 @@ const lead = product.desc;
       <Icon name="arrowRight" size={16} />
     </Button>
     <div class="product-detail-header__links">
-      <a href="/products/bf6-cheats/details/">Product details</a>
+      <a href="/products/marathon-cheats/details/">Product details</a>
       <a href={productHub.path}>All products</a>
     </div>
     <p class="product-detail-header__note">Windows PC · Partner checkout · Instant portal access</p>

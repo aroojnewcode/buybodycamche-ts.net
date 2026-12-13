@@ -8,7 +8,7 @@ const src =
   process.argv[2] ||
   'C:/Users/Admin/.cursor/projects/c-Users-Admin-Downloads-che-tsbf6-com-main/assets/image-67e3cc9d-17ac-41f5-a388-10af017be8b7.png';
 const pub = path.join(root, 'public');
-const roundPng = path.join(pub, 'images/bf6-round-logo.png');
+const roundPng = path.join(pub, 'images/marathon-round-logo.png');
 
 await sharp(src)
   .resize(512, 512, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 1 } })

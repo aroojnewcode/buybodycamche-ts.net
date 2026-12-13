@@ -1,4 +1,4 @@
-# Project layout & cleanup (Battlefield 6-only)
+# Project layout & cleanup (Marathon-only)
 
 ## Structure
 
@@ -12,12 +12,12 @@ Do not use a nested `site/` copy — that folder is legacy and listed in `.gitig
 - `assets/` — local branding scratch only (regenerate via `scripts/apply-user-brand-logos.mjs` if needed).
 - Rebrand/migration scripts (`rebrand-to-bf6.mjs`, `fix-ow-leftovers.mjs`, `humanize-reviews.mjs`).
 - Large Lighthouse JSON dumps (kept `docs/lighthouse-*-summary.json` and `lighthouse-local-summary.json`).
-- Unused `public/images/nav-brand.*` (site uses `nav-bf6-brand.webp`).
+- Unused `public/images/nav-brand.*` (site uses `nav-marathon-brand.webp`).
 
-## Kept on purpose (Battlefield 6 SEO)
+## Kept on purpose (Marathon SEO)
 
-- Legacy **domain** redirects in `src/worker.ts` and `path-redirects.mjs` (old affiliate hosts → `buybf6cheats.net`).
-- `/go/bf6/` → `/go/bf6/` in `_redirects` (old bookmarked checkout paths).
+- Legacy **domain** redirects in `src/worker.ts` and `path-redirects.mjs` (old affiliate hosts → `buymarathoncheats.com`).
+- `/go/marathon/` → `/go/marathon/` in `_redirects` (old bookmarked checkout paths).
 
 ## Submission (&lt; 100 MB)
 

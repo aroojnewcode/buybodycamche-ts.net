@@ -13,125 +13,125 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Buy BF6 Cheats 2026 | ESP, Soft Aim & Loader',
+    title: 'Buy Marathon Cheats 2026 | Lite, Pro & ESP',
     description:
-      'Buy Battlefield 6 cheats on Windows PC—ESP, soft aim & utilities. Check loader status after patch day; checkout when your build shows online.',
-    h1: 'Battlefield 6 Cheats',
-    h2: 'Undetected ESP for Windows PC',
+      'Buy undetected Marathon cheats on Steam PC—Lite ESP, Pro soft aim, spoofer & utilities. Check loader status after patches, checkout when online.',
+    h1: 'Marathon Cheats',
+    h2: 'Aimbot, ESP & Wallhack',
   },
-  '/products/bf6-cheats/': {
-    title: 'Buy Battlefield 6 Cheats | Lite ESP & Pro Aimbot',
+  '/products/marathon-cheats/': {
+    title: 'Buy Marathon Cheats | Lite, Pro & Utilities',
     description:
-      'Private BF6 cheats in one place—Lite ESP wallhack vs Pro smoothing aimbot. Compare cheat subscription tiers & loader status before checkout.',
-    h1: 'Buy Battlefield 6 Cheats',
+      'Shop Marathon cheats Lite & Pro plus HWID spoofer, skin preview, UGC & Cloud DMA. Compare tiers, live status, secure checkout on Steam PC.',
+    h1: 'Buy Marathon Cheats',
     h2: 'ESP, Aimbot & HWID Spoofer',
   },
-  '/products/bf6-cheats/lite/': {
-    title: 'Battlefield 6 ESP Cheat | Box & Skeleton Wallhack',
+  '/products/marathon-cheats/lite/': {
+    title: 'Marathon Lite Cheats | ESP Wallhack 2026',
     description:
-      'Battlefield 6 ESP cheat on Lite—box ESP, skeleton ESP, loot radar & stream-proof overlay. Wallhack awareness without soft aim; check status first.',
-    h1: 'Battlefield 6 ESP Cheat — Wallhack & Radar',
+      'Marathon Lite ESP wallhack—player boxes, loot & extraction markers, map overlay. No aimbot; ideal awareness for runs. Check loader status first.',
+    h1: 'Marathon ESP Cheat — Wallhack & Radar',
   },
-  '/products/bf6-cheats/pro/': {
-    title: 'Battlefield 6 Aimbot Cheats | Pro Soft Aim 2026',
+  '/products/marathon-cheats/pro/': {
+    title: 'Buy Marathon Pro Cheats | Soft Aim 2026',
     description:
-      'Pro Battlefield 6 aimbot hack—external soft aim, FOV settings, trigger aim & full Lite ESP. See undetected loader status before you launch.',
-    h1: 'Battlefield 6 Aimbot Cheats — Soft Aim & ESP',
+      'Marathon Pro adds soft aim & aimbot to full Lite ESP. Tune FOV & smoothing for PvP extracts—verify undetected loader status, then buy access.',
+    h1: 'Marathon Aimbot Cheats — Soft Aim & ESP',
   },
-  '/products/bf6-cheats/unlock-all/': {
-    title: 'Battlefield 6 Skin Changer | Local Preview 2026',
+  '/products/marathon-cheats/unlock-all/': {
+    title: 'Marathon Skin Changer | Cosmetic Preview',
     description:
-      'Battlefield 6 skin changer for local cosmetic preview—clips & loadouts on your PC. Standalone checkout; not a live unlock for online play.',
-    h1: 'Battlefield 6 Skin Changer Hack — Unlock Skins',
+      'Marathon skin changer for local cosmetic preview on your PC. Browse skins & loadouts client-side; separate utility checkout from combat tiers.',
+    h1: 'Marathon Skin Changer Hack — Unlock Skins',
   },
-  '/products/bf6-cheats/hwid-spoofer/': {
-    title: 'Battlefield 6 HWID Spoofer | Hardware Ban Fix',
+  '/products/marathon-cheats/hwid-spoofer/': {
+    title: 'Marathon HWID Spoofer | Hardware Ban Reset',
     description:
-      'Battlefield 6 HWID spoofer after hardware bans—disk & NIC rotation plus setup guide. No guaranteed unban; read our HWID banned fix guide first.',
-    h1: 'Battlefield 6 HWID Spoofer — Bypass Hardware Ban',
+      'Marathon HWID spoofer after hardware flags—disk, MAC & GPU rotation with portal steps. Read the guide; not a fix for account-only bans.',
+    h1: 'Marathon HWID Spoofer — Bypass Hardware Ban',
   },
-  '/products/bf6-cheats/ugc/': {
-    title: 'Battlefield 6 UGC | Appeals & Account Recovery',
+  '/products/marathon-cheats/ugc/': {
+    title: 'Marathon UGC Tools | Ban Appeal Workspace',
     description:
-      'Battlefield 6 UGC tools for ban appeals & account recovery—notes, documents & follow-ups. Outcomes not guaranteed; pair with honest ban-risk guides.',
-    h1: 'Battlefield 6 Ban Appeal & Account Recovery Tools',
+      'Marathon UGC for structured Steam ban appeals & account holds—case notes, docs & tracking. Organizes recovery; does not guarantee unban.',
+    h1: 'Marathon Ban Appeal & Account Recovery Tools',
   },
-  '/products/bf6-cheats/utilities/': {
-    title: 'BF6 Utilities | HWID Spoofer, UGC & Cloud DMA',
+  '/products/marathon-cheats/utilities/': {
+    title: 'Marathon Utilities | Spoofer, UGC & DMA',
     description:
-      'Compare Battlefield 6 HWID spoofer, UGC recovery & cloud DMA—hardware-ban fixes vs appeals in one utilities hub with clear checkout paths.',
-    h1: 'BF6 Cheats Utilities — Spoofer & Recovery',
+      'Compare Marathon HWID spoofer, UGC recovery & Cloud DMA in one hub. Pick the utility that matches hardware vs account issues before checkout.',
+    h1: 'Marathon Cheats Utilities — Spoofer & Recovery',
   },
-  '/products/bf6-cheats/details/': {
-    title: 'Battlefield 6 Cheats Price | How to Buy 2026',
+  '/products/marathon-cheats/details/': {
+    title: 'Marathon Cheats Price | Buy & Delivery 2026',
     description:
-      'Battlefield 6 cheats price & buy guide—Lite vs Pro, cheat subscription value, status checks & checkout steps for hacks on Steam or EA App PC.',
-    h1: 'Battlefield 6 Cheats Price & Checkout',
+      'Marathon cheats pricing—what Lite vs Pro includes, loader delivery, status checks & checkout flow for Steam PC buyers before first launch.',
+    h1: 'Marathon Cheats Price & Checkout',
     h2: 'Included features & secure delivery',
   },
   '/blog/': {
-    title: 'BF6 Hacks Guides 2026 | ESP, Aimbot & Patch Day',
+    title: 'Marathon Cheat Guides | ESP, Aimbot & Patches',
     description:
-      'Battlefield 6 buy guide, ESP wallhack tuning, Javelin patch-day tips, HWID help & ban risk—guides for cheats on Windows PC.',
-    h1: 'Battlefield 6 hacks guides',
+      'Marathon hacks guides—buy tips, ESP wallhack setup, patch day, HWID help, BattlEye basics & ban risk. Read before you buy cheats on Steam.',
+    h1: 'Marathon hacks guides',
     h2: 'Aimbot, ESP wallhack & loader setup',
   },
   '/forum/': {
-    title: 'Battlefield 6 Cheats Forum | Loader & ESP Q&A',
+    title: 'Marathon Cheats Forum | Loader & ESP Help',
     description:
-      'BF6 cheats forum—Lite vs Pro, loader status, HWID bans & ESP setup threads with links to full guides on buybf6cheats.net.',
-    h1: 'Battlefield 6 Cheats Forum',
+      'Community Q&A on Marathon cheats—tiers, loader errors, ESP tuning & spoofer choice. Links to full guides on buymarathoncheats.com.',
+    h1: 'Marathon Cheats Forum',
     h2: 'ESP, loader & patch talk',
   },
   '/reviews/': {
-    title: 'Battlefield 6 Cheats Reviews | Buyer Ratings 2026',
+    title: 'Marathon Cheats Reviews | Buyer Feedback',
     description:
-      'Battlefield 6 cheats 2026 reviews—Lite, Pro, spoofer & utilities: setup time, loader updates, support speed & honest buyer notes.',
-    h1: 'Battlefield 6 Cheats Reviews',
+      'Real Marathon cheats reviews—Lite, Pro, spoofer & utilities after checkout. Setup speed, loader updates & support notes from buyers.',
+    h1: 'Marathon Cheats Reviews',
     h2: 'Verified Buyer Ratings',
   },
   '/faq/': {
-    title: 'BF6 Cheats FAQ | Loader, Bans & Checkout',
+    title: 'Marathon Cheats FAQ | Buy, Bans & Loader',
     description:
-      'FAQ on Battlefield 6 loader status, cheat subscription, external loader delivery, HWID tools, ban risk & refunds—read before you buy cheats.',
-    h1: 'BF6 Cheats FAQ',
+      'Answers on Marathon cheat tiers, loader status, Steam PC setup, HWID spoofer vs UGC, ban risk & what you get in the portal after pay.',
+    h1: 'Marathon Cheats FAQ',
     h2: 'Setup, Loader & Tiers',
   },
   '/terms/': {
-    title: 'Terms of Sale | BF6 Cheats Store',
+    title: 'Terms of Sale | Marathon Cheats Store',
     description:
-      'Terms for Battlefield 6 cheat purchases—personal license, delivery, refunds, ban disclaimer & site rules on buybf6cheats.net.',
+      'Terms for buying Marathon cheats—license use, delivery, refunds, ban disclaimer & acceptable use on buymarathoncheats.com.',
     h1: 'Terms of Sale',
   },
   '/about/': {
-    title: 'About buybf6cheats.net | BF6 External Loaders',
+    title: 'About Marathon Cheats | buymarathoncheats.com',
     description:
-      'Tiered Battlefield 6 external hacks & utilities—loader rebuilds after DICE patches, portal updates & Discord support when builds break.',
-    h1: 'About BF6 Cheats',
+      'Who runs buymarathoncheats.com—Marathon ESP & soft aim tiers, patch-day loader updates, honest risk notes & Discord buyer support.',
+    h1: 'About Marathon Cheats',
   },
   '/status/': {
-    title: 'Battlefield 6 Loader Status | BF6 Hacks Online',
+    title: 'Marathon Loader Status | Live Online Check',
     description:
-      'Live Battlefield 6 loader status—online, testing or offline flags for Lite, Pro, spoofer & utilities. Check last update after every patch.',
-    h1: 'BF6 Cheats Loader Status — Live Online Check',
+      'Live Marathon loader status for Lite, Pro, spoofer & utilities—online, updating or offline. Check here before you buy or launch cheats.',
+    h1: 'Marathon Cheats Loader Status — Live Online Check',
   },
   '/support/': {
-    title: 'BF6 Cheats Support | Loader & Checkout Help',
+    title: 'Marathon Support | Loader & Checkout Help',
     description:
-      'Support for Battlefield 6 loader errors, Javelin anti-cheat startup issues, spoofer setup & checkout—open Discord with your order ID ready.',
-    h1: 'Battlefield 6 Cheats Support',
+      'Get help with Marathon loader install, checkout access, HWID spoofer setup & errors. Open Discord with order ID & screenshots ready.',
+    h1: 'Marathon Cheats Support',
     h2: 'Loader & Checkout Help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | buybf6cheats.net',
+    title: 'Privacy Policy | Marathon Cheats Site',
     description:
-      'How buybf6cheats.net handles cookies, analytics, Discord tickets & checkout partners—what we store when you browse or buy BF6 cheats.',
+      'Privacy for buymarathoncheats.com—cookies, analytics, Discord tickets & checkout partners when you browse or buy Marathon cheats.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | BF6 Cheats',
+    title: 'Page Not Found | Marathon Cheats',
     description:
-      'Page missing—return to Battlefield 6 cheats, guides, loader status or support on buybf6cheats.net.',
+      'That page is missing. Head back to Marathon cheats, guides, loader status or support on buymarathoncheats.com.',
     h1: 'Page not found',
   },
 };

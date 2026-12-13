@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://buybf6cheats.net';
+const ORIGIN = 'https://buymarathoncheats.com';
 const failures = [];
 const passes = [];
 
@@ -94,14 +94,14 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/buybf6cheats\.net\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://buybf6cheats.net/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (.net)');
+if (!/Sitemap:\s*https:\/\/buymarathoncheats\.com\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://buymarathoncheats.com/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (.com)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
-if (!/buybf6cheats\.net/.test(llms) || /buybf6cheats\.org/.test(llms)) {
-  fail('llms.txt', 'must use buybf6cheats.net only');
-} else if (/\/products\/bf6-cheats\/elite\//.test(llms)) {
+if (!/buymarathoncheats\.com/.test(llms) || /buymarathoncheats\.(net|org)/.test(llms)) {
+  fail('llms.txt', 'must use buymarathoncheats.com only');
+} else if (/\/products\/marathon-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
 

@@ -18,7 +18,7 @@ const checkoutRedirects = Object.fromEntries(
 // trailingSlash is ignored so middleware can 301 unsashed legacy URLs
 // instead of Astro hard-404ing them under trailingSlash:'always'.
 export default defineConfig({
-  site: 'https://buybf6cheats.net',
+  site: 'https://buymarathoncheats.com',
   server: {
     host: true,
     port: 4321,
@@ -42,7 +42,8 @@ export default defineConfig({
       cssMinify: true,
       minify: 'esbuild',
       target: 'es2022',
-      cssCodeSplit: true,
+      /** One CSS file per page — fewer render-blocking round trips than many small chunks. */
+      cssCodeSplit: false,
       /** Keep WOFF2 as separate files — inlining base64 fonts in CSS blows up HTML parse / TBT. */
       assetsInlineLimit: 0,
       modulePreload: { polyfill: false },
@@ -54,8 +55,11 @@ export default defineConfig({
     },
   },
   build: {
-    /** Inline CSS to cut render-blocking stylesheet requests on mobile PSI. */
-    inlineStylesheets: 'always',
+    /**
+     * Never inline full route CSS into HTML (~485KB on home — kills live PSI FCP/LCP).
+     * Small sheets still inline via auto; main bundle stays external + compressible.
+     */
+    inlineStylesheets: 'auto',
     assets: '_astro',
   },
 });

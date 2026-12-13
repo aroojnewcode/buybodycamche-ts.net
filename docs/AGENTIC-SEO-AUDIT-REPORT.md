@@ -1,4 +1,4 @@
-# Agentic SEO Audit — buybf6cheats.net
+# Agentic SEO Audit — buymarathoncheats.com
 
 Generated: 2026-12-13
 

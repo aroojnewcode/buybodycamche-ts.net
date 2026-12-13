@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buybf6cheats.net,
+ * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buymarathoncheats.com,
  * 302 /go/* checkout hops, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
@@ -9,7 +9,7 @@ export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'buybf6cheats.net';
+const CANONICAL_HOST = 'buymarathoncheats.com';
 /** Alternate domains → 301 to CANONICAL_HOST (do not list the canonical host itself). */
 const LEGACY_HOSTS = new Set([
   'getrobruncheats.net',
@@ -48,8 +48,14 @@ export default {
       return Response.redirect(checkoutTarget, 302);
     }
 
-    const response = await env.ASSETS.fetch(request);
-    if (response.status !== 200 || response.headers.get('content-encoding')) {
+    let response: Response;
+    try {
+      response = await env.ASSETS.fetch(request);
+    } catch {
+      return new Response('Static asset unavailable', { status: 503 });
+    }
+
+    if (response.status < 200 || response.status >= 400 || response.headers.get('content-encoding')) {
       return response;
     }
 
@@ -70,7 +76,7 @@ export default {
     } else if (/\.(webp|png|jpg|jpeg|svg|ico|woff2)$/i.test(pathname)) {
       headers.set('Cache-Control', 'public, max-age=31536000, immutable');
     } else if (pathname.endsWith('.html') || pathname.endsWith('/')) {
-      headers.set('Cache-Control', 'public, max-age=3600, must-revalidate');
+      headers.set('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400, must-revalidate');
     }
 
     return new Response(response.body, { status: response.status, headers });

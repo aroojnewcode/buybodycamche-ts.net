@@ -3,11 +3,11 @@
 # Full maps (incl. non-slash sources): path-redirects.mjs + checkout-redirects.mjs.
 
 # Path redirects (301 → final URL)
-/bf6-accounts/ /blog/bf6-accounts/ 301
+/blog/bf6-aimbot-esp-explained/ /blog/marathon-aimbot-esp-explained/ 301
 /blog/bf6-esp-setup/ /blog/esp/ 301
 /blog/bf6-fov-guide/ /blog/fov/ 301
-/blog/bf6-map-bell-tower-ranked/ /blog/bf6-patch-day-checklist/ 301
-/blog/bf6-map-districts-pvp/ /blog/bf6-patch-day-checklist/ 301
+/blog/bf6-map-bell-tower-ranked/ /blog/marathon-patch-day-checklist/ 301
+/blog/bf6-map-districts-pvp/ /blog/marathon-patch-day-checklist/ 301
 /blog/bf6-map-hack-setup/ /blog/esp/ 301
 /blog/bf6-skin-changer-guide/ /blog/skins/ 301
 /blog/bf6-zoom-hack-guide/ /blog/fov/ 301
@@ -16,18 +16,18 @@
 /blog/eac-patch/ /blog/patch-day/ 301
 /blog/elite/ /blog/lite-vs-pro/ 301
 /blog/gaijin-patch/ /blog/patch-day/ 301
-/blog/money/ /blog/buy-bf6-aimbot-ranked/ 301
+/blog/money/ /blog/buy-marathon-aimbot-ranked/ 301
 /blog/radar/ /blog/map-overlay/ 301
 /blog/valve-error/ /blog/eac-error/ 301
-/cheats/ /products/bf6-cheats/ 301
+/cheats/ /products/marathon-cheats/ 301
 /cheats/compare/ /blog/lite-vs-pro/ 301
-/cheats/elite/ /products/bf6-cheats/ 301
-/cheats/lite/ /products/bf6-cheats/lite/ 301
-/cheats/pro/ /products/bf6-cheats/pro/ 301
-/compare/ /products/bf6-cheats/ 301
-/compare/cheats-vs-utilities/ /products/bf6-cheats/utilities/ 301
-/compare/hwid-vs-new-account/ /products/bf6-cheats/hwid-spoofer/ 301
-/compare/safe-setup-checklist/ /blog/are-bf6-cheats-safe/ 301
+/cheats/elite/ /products/marathon-cheats/ 301
+/cheats/lite/ /products/marathon-cheats/lite/ 301
+/cheats/pro/ /products/marathon-cheats/pro/ 301
+/compare/ /products/marathon-cheats/ 301
+/compare/cheats-vs-utilities/ /products/marathon-cheats/utilities/ 301
+/compare/hwid-vs-new-account/ /products/marathon-cheats/hwid-spoofer/ 301
+/compare/safe-setup-checklist/ /blog/are-marathon-cheats-safe/ 301
 /contact/ /support/ 301
 /forum/can-admin-commands-be-used-on-official-servers/ /blog/cheat-codes/ 301
 /forum/f1-console/ /forum/practice-console/ 301
@@ -49,21 +49,22 @@
 /forum/what-to-check-before-installing-tools/ /blog/features/ 301
 /forum/what-to-do-after-hwid-change/ /blog/hwid/ 301
 /forum/what-to-know-about-skin-changer/ /blog/skins/ 301
-/products/bf6-cheat/ /products/bf6-cheats/ 301
-/products/bf6-cheat/account-recovery/ /products/bf6-cheats/ugc/ 301
-/products/bf6-cheat/elite/ /products/bf6-cheats/ 301
-/products/bf6-cheat/hwid-spoofer/ /products/bf6-cheats/hwid-spoofer/ 301
-/products/bf6-cheat/lite/ /products/bf6-cheats/lite/ 301
-/products/bf6-cheat/pro/ /products/bf6-cheats/pro/ 301
-/products/bf6-cheat/ugc/ /products/bf6-cheats/ugc/ 301
-/products/bf6-cheat/unlock-all/ /products/bf6-cheats/unlock-all/ 301
-/products/bf6-cheat/utilities/ /products/bf6-cheats/utilities/ 301
-/products/bf6-cheats/account-recovery/ /products/bf6-cheats/ugc/ 301
-/products/bf6-cheats/elite/ /products/bf6-cheats/ 301
+/marathon-accounts/ /blog/marathon-accounts/ 301
+/products/bf6-cheat/ /products/marathon-cheats/ 301
+/products/bf6-cheat/account-recovery/ /products/marathon-cheats/ugc/ 301
+/products/bf6-cheat/elite/ /products/marathon-cheats/ 301
+/products/bf6-cheat/hwid-spoofer/ /products/marathon-cheats/hwid-spoofer/ 301
+/products/bf6-cheat/lite/ /products/marathon-cheats/lite/ 301
+/products/bf6-cheat/pro/ /products/marathon-cheats/pro/ 301
+/products/bf6-cheat/ugc/ /products/marathon-cheats/ugc/ 301
+/products/bf6-cheat/unlock-all/ /products/marathon-cheats/unlock-all/ 301
+/products/bf6-cheat/utilities/ /products/marathon-cheats/utilities/ 301
+/products/marathon-cheats/account-recovery/ /products/marathon-cheats/ugc/ 301
+/products/marathon-cheats/elite/ /products/marathon-cheats/ 301
 
 # Checkout hops (302 → partner)
-/go/bf6/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbf6&sf=zadeyo 302
 /go/cloud-dma/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo 302
 /go/hwid-spoofer/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo 302
+/go/marathon/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fmarathon&sf=zadeyo 302
 /go/skin-changer/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo 302
 /go/ugc/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo 302

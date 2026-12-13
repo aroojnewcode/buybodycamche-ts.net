@@ -12,6 +12,7 @@ interface Props {
   width: number;
   height: number;
   loading?: 'lazy' | 'eager';
+  decoding?: 'sync' | 'async' | 'auto';
   fetchPriority?: 'high' | 'low' | 'auto';
   sizes?: string;
   widths?: readonly number[];
@@ -26,6 +27,7 @@ const {
   width,
   height,
   loading = 'lazy',
+  decoding = 'async',
   fetchPriority,
   sizes = '(min-width: 1024px) 640px, 100vw',
   widths = DEFAULT_IMAGE_WIDTHS,
@@ -33,8 +35,6 @@ const {
   desktopOnly = false,
   draggable = false,
 } = Astro.props;
-
-const decoding = 'async';
 
 const isRaster = isLocalRaster(src);
 const srcSet = responsiveSrcSet(src, widths);

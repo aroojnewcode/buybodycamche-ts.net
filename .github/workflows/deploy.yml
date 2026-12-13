@@ -20,7 +20,7 @@ jobs:
       - name: Build (IndexNow when INDEXNOW_KEY secret is set)
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-          INDEXNOW_HOST: buybf6cheats.net
+          INDEXNOW_HOST: buymarathoncheats.com
         run: npm run build
       - name: Deploy Worker
         if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
@@ -43,4 +43,4 @@ jobs:
         if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
         env:
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
-        run: node scripts/audit-post-deploy.mjs https://buybf6cheats.net
+        run: node scripts/audit-post-deploy.mjs https://buymarathoncheats.com

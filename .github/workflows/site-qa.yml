@@ -20,7 +20,7 @@ jobs:
       - name: Full SEO + indexation QA
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-          INDEXNOW_HOST: buybf6cheats.net
+          INDEXNOW_HOST: buymarathoncheats.com
           FORCE_OW2_FETCH: '0'
         run: npm run qa:full
       - name: Verify IndexNow artifacts (when secret set)

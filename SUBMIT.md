@@ -5,12 +5,13 @@ Zip **source only**—do not include:
 - `node_modules/` (reinstall with `npm install`)
 - `dist/` (rebuild with `npm run build`)
 - `.astro/`
-- `site/`, `temp-source/`, `_agentic-seo-skill/` (leftover / vendor clones)
+- `site/`, `temp-source/`, `temp_clone/`, `.agentic-seo-skill/` (leftover / vendor clones)
+- `docs/lighthouse-*.json` except `docs/lighthouse-*-summary.json` (huge LH reports)
 
 Verify before upload:
 
 ```powershell
-cd "c:\Users\Admin\Downloads\buybf6che-ts.net-main"
+cd "c:\Users\Admin\Downloads\buym-rathoncheats.com-main"
 npm run submission:check
 ```
 

@@ -65,8 +65,16 @@ const robotsContent = noindex
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <slot name="head" />
     {CRITICAL_FONT_PRELOADS.map((font) => (
-      <link rel="preload" href={font.href} as="font" type={font.type} crossorigin />
+      <link
+        rel="preload"
+        href={font.href}
+        as="font"
+        type={font.type}
+        crossorigin
+        {...('media' in font && font.media ? { media: font.media } : {})}
+      />
     ))}
     <link
       rel="stylesheet"
@@ -151,7 +159,6 @@ const robotsContent = noindex
       <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     )}
     {jsonLd && <JsonLd data={jsonLd} />}
-    <slot name="head" />
 
   </head>
   <body class="min-h-screen bg-background text-foreground">
@@ -164,8 +171,8 @@ const robotsContent = noindex
       </div>
     </main>
     <Footer />
-    <script type="module" defer>
-      import '../scripts/site.ts';
+    <script type="module">
+      import '../scripts/site-loader.ts';
     </script>
     {
       GA_MEASUREMENT_ID && (

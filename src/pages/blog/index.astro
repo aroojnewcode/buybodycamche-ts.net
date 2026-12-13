@@ -20,7 +20,6 @@ import { blogTagIcons } from '../../data/sectionIcons';
 import type { IconName } from '../../components/icons/types';
 import { Button } from '@/components/starwind/button';
 import SeoRelatedLinks from '../../components/SeoRelatedLinks.astro';
-import BlogHubSilos from '../../components/BlogHubSilos.astro';
 import PageIntro from '../../components/PageIntro.astro';
 import { ROUTES } from '../../utils/path';
 
@@ -40,7 +39,7 @@ const tagIcon = (tag: string): IconName => blogTagIcons[tag] ?? 'tag';
 
 const heroDescription = `${t.blog.subtitle}`;
 const heroDescriptionLine2 =
-  'Pick a tier, walk through payment and portal delivery, then tune ESP or soft aim with the checklist that matches how you queue on Steam, Epic, or official launcher PC.';
+  'Pick a tier, walk through payment and portal delivery, then tune ESP or soft aim with the checklist that matches how you queue on Steam.';
 ---
 
 <BaseLayout
@@ -88,7 +87,7 @@ const heroDescriptionLine2 =
     <div class="mx-auto max-w-6xl px-5">
       <header class="mx-auto max-w-3xl text-center">
         <h2 id="blog-grid-title" class="blog-hub-grid-title">
-          Battlefield 6 cheat guides
+          Marathon cheat guides
         </h2>
         <p class="blog-hub-grid-lead">{t.blog.latestSubtitle}</p>
       </header>
@@ -149,9 +148,8 @@ const heroDescriptionLine2 =
         </Button>
       </div>
 
-      <div class="mt-12 space-y-12">
-        <BlogHubSilos />
-        <SeoRelatedLinks title="Shop tiers and related Battlefield 6 pages" />
+      <div class="mt-12">
+        <SeoRelatedLinks title="Shop tiers and related Marathon pages" />
       </div>
     </div>
   </section>

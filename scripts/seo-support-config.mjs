@@ -3,11 +3,11 @@
  * Used by audit-seo-duplicates.mjs and audit-indexation.mjs after build.
  */
 export const BLOG_SUPPORT_OF = [
-  { slug: 'undetected-bf6-cheats', canonical: '/blog/are-bf6-cheats-safe/' },
-  { slug: 'bf6-aimbot-silent-magic-bullet', canonical: '/blog/aimbot/' },
-  { slug: 'bf6-loot-aim', canonical: '/blog/loot/' },
-  { slug: 'bf6-esp-wallhack', canonical: '/blog/esp/' },
-  { slug: 'bf6-anti-cheat-undetected', canonical: '/blog/are-bf6-cheats-safe/' },
+  { slug: 'undetected-marathon-cheats', canonical: '/blog/are-marathon-cheats-safe/' },
+  { slug: 'marathon-aimbot-silent-magic-bullet', canonical: '/blog/aimbot/' },
+  { slug: 'marathon-loot-aim', canonical: '/blog/loot/' },
+  { slug: 'marathon-esp-wallhack', canonical: '/blog/esp/' },
+  { slug: 'marathon-anti-cheat-undetected', canonical: '/blog/are-marathon-cheats-safe/' },
 ];
 
 /** `/blog/elite/` is a meta-refresh duplicate of lite-vs-pro — not a supporting article. */

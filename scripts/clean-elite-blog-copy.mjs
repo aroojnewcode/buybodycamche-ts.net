@@ -46,7 +46,7 @@ const rules = [
   [/headers: \["Module", "Lite", "Pro", "Elite"\]/g, 'headers: ["Module", "Lite", "Pro"]'],
   [/headers: \["Tier", "Lite", "Pro", "Elite"\]/g, 'headers: ["Tier", "Lite", "Pro"]'],
   [/headers: \["Feature", "Lite", "Pro", "Elite"\]/g, 'headers: ["Feature", "Lite", "Pro"]'],
-  [/\[Elite\]\(\/products\/bf6-cheats\/pro\/\)/g, '[Pro](/products/bf6-cheats/pro/)'],
+  [/\[Elite\]\(\/products\/marathon-cheats\/pro\/\)/g, '[Pro](/products/marathon-cheats/pro/)'],
   [/Pro and Elite/gi, 'Pro'],
   [/with Pro or Elite/gi, 'with Pro'],
   [/if you bought Pro or Elite/gi, 'if you bought Pro'],

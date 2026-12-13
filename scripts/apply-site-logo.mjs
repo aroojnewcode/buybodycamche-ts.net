@@ -1,6 +1,6 @@
 /**
- * Site-wide brand (NOT navbar): strip bg → bf6-mark-transparent, favicons, forum/logo assets.
- * Navbar keeps public/images/nav-bf6-brand.webp unchanged.
+ * Site-wide brand (NOT navbar): strip bg → marathon-mark-transparent, favicons, forum/logo assets.
+ * Navbar keeps public/images/nav-marathon-brand.webp unchanged.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -44,7 +44,7 @@ fs.mkdirSync(images, { recursive: true });
 
 const pipeline = sharp(data, { raw: { width, height, channels: 4 } }).trim({ threshold: 10 });
 
-const transparent = path.join(images, 'bf6-mark-transparent.png');
+const transparent = path.join(images, 'marathon-mark-transparent.png');
 await pipeline
   .clone()
   .resize(512, 512, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -55,13 +55,13 @@ await pipeline
   .clone()
   .resize(256, 256, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
-  .toFile(path.join(images, 'bf6-logo.png'));
+  .toFile(path.join(images, 'marathon-logo.png'));
 
 await pipeline
   .clone()
   .resize(192, 192, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
-  .toFile(path.join(images, 'bf6-round-logo.png'));
+  .toFile(path.join(images, 'marathon-round-logo.png'));
 
 const iconSizes = [
   [16, 'favicon-16.png'],
@@ -87,8 +87,8 @@ const mark128 = await sharp(transparent)
   .resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
   .toBuffer();
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BF6 Cheats">
-  <image href="/images/bf6-mark-transparent.png" width="128" height="128"/>
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Marathon Cheats">
+  <image href="/images/marathon-mark-transparent.png" width="128" height="128"/>
 </svg>
 `;
 fs.writeFileSync(path.join(pub, 'favicon.svg'), svg);

@@ -7,44 +7,45 @@ export interface ProductGalleryCard {
   points: string[];
 }
 
+/** In-raid flip cards on the products hub — marathon-gallery masters only. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'stronghold-wallhack',
-    title: 'Concrete stronghold wallhack',
-    image: '/images/blog/bf6-gallery-1.webp',
-    imageAlt: 'Battlefield 6 wallhack ESP boxes on soldiers inside a concrete stronghold',
-    tag: 'Wallhack',
-    points: [
-      'Soldier boxes through walls and barricades in multi-floor strongholds',
-      'Team and distance tags so you know who holds each stairwell',
-      'Health and kit readouts before you breach a defended room',
-      'Lite tier—ESP and map overlay without aim modules',
-    ],
-  },
-  {
-    id: 'urban-aimbot-hud',
-    title: 'Urban battlefront aimbot HUD',
-    image: '/images/blog/bf6-gallery-2.webp',
-    imageAlt: 'Battlefield 6 urban firefight with aimbot HUD, soft aim FOV and overlay menu',
+    id: 'marathon-aimbot',
+    title: 'Marathon Pro — soft aim & ADS lock',
+    image: '/images/blog/marathon-gallery-1.webp',
+    imageAlt: 'Marathon aimbot gameplay with soft aim FOV circle and crosshair assist on PC',
     tag: 'Aimbot',
     points: [
-      'Soft aim and FOV circle tuned for street-level rifle fights',
-      'Bone select and smoothing presets visible in the live HUD',
-      'Visibility checks so locks drop behind rubble and cover',
-      'Pro tier—full aim stack on top of Lite ESP',
+      'Bone select: head, chest, or closest runner in your FOV ring',
+      'Smoothing and ADS-aware pull so flicks still look like you',
+      'Snaplines and visibility checks before the assist commits',
+      'Ships on Pro — stacks with every Lite ESP module',
     ],
   },
   {
-    id: 'alley-sniper-sightline',
-    title: 'Alley sniper sightline ESP',
-    image: '/images/blog/bf6-gallery-3.webp',
-    imageAlt: 'Battlefield 6 dusty alley sniper lane with long-range ESP sightline and distance markers',
-    tag: 'Sniper ESP',
+    id: 'marathon-wallhack',
+    title: 'Marathon Lite — player wallhack ESP',
+    image: '/images/blog/marathon-gallery-2.webp',
+    imageAlt: 'Marathon wallhack ESP with player boxes and distance through cover',
+    tag: 'Wallhack',
     points: [
-      'Long sightlines down alleyways with distance and name tags',
-      'Spot scope glints and lane campers before you cross open ground',
-      'Snapline and skeleton options for DMR and sniper loadouts',
-      'Stack with soft aim on Pro for hold-angle duels',
+      'Runner boxes, names, and distance through doors and vertical play',
+      'Health and shield readouts before you swing a corner',
+      'Team filters so you do not paint friendlies in a squad extract',
+      'Lite tier — ESP and map overlay without aim automation',
+    ],
+  },
+  {
+    id: 'marathon-ads-aim',
+    title: 'Marathon Pro — down-sight aim assist',
+    image: '/images/blog/marathon-gallery-3.webp',
+    imageAlt: 'Marathon down-sight aimbot with overlay HUD while aiming in',
+    tag: 'Soft aim ADS',
+    points: [
+      'Assist tightens when you ADS — tuned for rifle and DMR fights',
+      'Separate strength for hip-fire vs sighted fire in the portal',
+      'FOV cone limits how far off-center the pull can start',
+      'Pair with wallhack ESP on Pro for entry and exit duels',
     ],
   },
 ];

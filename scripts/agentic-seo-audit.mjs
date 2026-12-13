@@ -48,7 +48,7 @@ const llms = fs.existsSync(path.join(dist, 'llms.txt')) ? fs.readFileSync(path.j
 robots.trim() && /Sitemap:\s*https:\/\//i.test(robots)
   ? pass('robots', 'robots.txt + sitemap URL')
   : fail('robots', 'robots.txt + sitemap URL');
-llms.includes('buybf6cheats.net') ? pass('llms', 'llms.txt on-domain') : fail('llms', 'llms.txt on-domain');
+llms.includes('buymarathoncheats.com') ? pass('llms', 'llms.txt on-domain') : fail('llms', 'llms.txt on-domain');
 
 home.includes('rel="canonical"') && home.includes('hreflang')
   ? pass('canonical', 'Canonical + hreflang on homepage')
@@ -76,7 +76,7 @@ home.includes('application/ld+json')
 
 const broken = checks.filter((c) => !c.ok);
 const md = [
-  '# Agentic SEO Audit — buybf6cheats.net',
+  '# Agentic SEO Audit — buymarathoncheats.com',
   '',
   `Generated: ${new Date().toISOString().slice(0, 10)}`,
   '',

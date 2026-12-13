@@ -1,4 +1,4 @@
-# Deploy buybf6cheats.net (Cloudflare Worker)
+# Deploy buymarathoncheats.com (Cloudflare Worker)
 
 ## Cloudflare Workers build (Git)
 
@@ -10,12 +10,12 @@ The production build must **not** use Node 24 with a broken `sharp` native bind�
 
 ## Environment variables (Production)
 
-Set in **Cloudflare dashboard → Workers & Pages → buybf6cheats-net → Settings → Variables and secrets**:
+Set in **Cloudflare dashboard → Workers & Pages → buymarathoncheats-net → Settings → Variables and secrets**:
 
 | Name | Type | Purpose |
 |------|------|---------|
 | `INDEXNOW_KEY` | **Secret** | 8–128 char IndexNow key; build writes `public/{key}.txt` and pings Bing/Yandex after deploy |
-| `INDEXNOW_HOST` | Plain | `buybf6cheats.net` (optional; default in scripts) |
+| `INDEXNOW_HOST` | Plain | `buymarathoncheats.com` (optional; default in scripts) |
 
 For **GitHub Actions** deploy (`.github/workflows/deploy.yml`), add repository secrets:
 
@@ -23,7 +23,7 @@ For **GitHub Actions** deploy (`.github/workflows/deploy.yml`), add repository s
 - `CLOUDFLARE_API_TOKEN` (Workers deploy)
 - `CLOUDFLARE_ACCOUNT_ID`
 
-Generate a key: `openssl rand -hex 16` (or any unique string). Submit the same value to [IndexNow](https://www.indexnow.org/documentation) hosts; the file `https://buybf6cheats.net/{INDEXNOW_KEY}.txt` must return the key as plain text (created at build time).
+Generate a key: `openssl rand -hex 16` (or any unique string). Submit the same value to [IndexNow](https://www.indexnow.org/documentation) hosts; the file `https://buymarathoncheats.com/{INDEXNOW_KEY}.txt` must return the key as plain text (created at build time).
 
 After deploy, run live audits:
 
@@ -34,7 +34,7 @@ npm run audit:post-deploy
 
 Security headers (HSTS, Referrer-Policy, X-Frame-Options, Permissions-Policy, `nosniff`) are set in `src/worker.ts` on HTML/asset responses.
 
-**If the live site returns HTTP 500:** redeploy after fixing `src/worker.ts` — the canonical host must **not** be listed in `LEGACY_HOSTS` (that caused a redirect loop on `buybf6cheats.net`).
+**If the live site returns HTTP 500:** redeploy after fixing `src/worker.ts` — the canonical host must **not** be listed in `LEGACY_HOSTS` (that caused a redirect loop on `buymarathoncheats.com`).
 
 ## Deploy
 

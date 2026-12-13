@@ -35,7 +35,7 @@ const trimmed = sharp(data, { raw: { width: info.width, height: info.height, cha
 });
 
 const pub = path.join(root, 'public');
-const navOut = path.join(pub, 'images', 'nav-bf6-brand.webp');
+const navOut = path.join(pub, 'images', 'nav-marathon-brand.webp');
 await trimmed
   .clone()
   .resize(160, 96, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -98,7 +98,7 @@ const mark32 = await squarePng(32);
 const b64 = mark32.toString('base64');
 fs.writeFileSync(
   path.join(pub, 'favicon.svg'),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="BF6 Cheats">
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Marathon Cheats">
   <image href="data:image/png;base64,${b64}" width="32" height="32"/>
 </svg>
 `,

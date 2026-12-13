@@ -23,50 +23,50 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Loader and portal are online for the current Steam, Epic, or official launcher Battlefield 6 build.';
+  'Loader and portal are online for the current Steam on Windows PC Marathon build.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'Battlefield 6 Lite',
+    name: 'Marathon Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/bf6-cheats/lite/',
+    href: '/products/marathon-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'Battlefield 6 Pro',
+    name: 'Marathon Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/bf6-cheats/pro/',
+    href: '/products/marathon-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/bf6-cheats/unlock-all/',
+    href: '/products/marathon-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/bf6-cheats/hwid-spoofer/',
+    href: '/products/marathon-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/bf6-cheats/ugc/',
+    href: '/products/marathon-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/bf6-cheats/utilities/',
+    href: '/products/marathon-cheats/utilities/',
   },
 ];
 

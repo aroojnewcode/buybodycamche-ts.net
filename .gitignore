@@ -2,7 +2,11 @@
 site/
 temp-source/
 _agentic-seo-skill/
+.agentic-seo-skill/
 w-rframehacks.org-main/
+temp_clone/
+docs/lighthouse-*.json
+!docs/lighthouse-*-summary.json
 
 # build output
 dist/
