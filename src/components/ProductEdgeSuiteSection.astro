@@ -1,0 +1,231 @@
+---
+import '../styles/product-edge-suite.css';
+import Icon from './icons/Icon.astro';
+---
+
+<section id="features" class="product-edge py-14 md:py-20" aria-labelledby="edge-suite-title">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="product-edge__top-glow" aria-hidden="true"></div>
+    <p class="product-edge__eyebrow mb-3">Features</p>
+    <h2 id="edge-suite-title" class="product-edge__title">
+      Every edge, <span class="product-edge__title-accent">engineered.</span>
+    </h2>
+    <p class="product-edge__subtitle mt-3">
+      ESP, aimbot, radar, and protection in one loader. Each module turns on or off on its own — crank
+      everything up or keep it subtle, up to you.
+    </p>
+
+    <div class="product-edge__grid-hero">
+      <article class="edge-card edge-card--hero">
+        <div class="edge-card__head">
+          <span><span class="edge-status-dot" aria-hidden="true"></span> ESP ON</span>
+          <span class="edge-card__pill">3 TARGETS</span>
+        </div>
+        <div class="edge-card__viz edge-card__viz--tall" aria-hidden="true">
+          <div class="edge-esp__floor"></div>
+          <figure class="edge-esp__actor edge-esp__actor--far-left">
+            <svg viewBox="0 0 32 64" class="edge-esp__svg" role="presentation">
+              <path d="M16 4v8M16 12l-6 10h12M10 22v18M22 22v18M10 40l-6 14M22 40l6 14" fill="none" stroke="currentColor" stroke-width="1.2"></path>
+            </svg>
+            <span class="edge-esp__range">204m</span>
+          </figure>
+          <figure class="edge-esp__actor edge-esp__actor--center">
+            <span class="edge-esp__bracket" aria-hidden="true"></span>
+            <svg viewBox="0 0 32 64" class="edge-esp__svg edge-esp__svg--hot" role="presentation">
+              <path d="M16 4v8M16 12l-6 10h12M10 22v18M22 22v18M10 40l-6 14M22 40l6 14" fill="none" stroke="currentColor" stroke-width="1.4"></path>
+            </svg>
+            <span class="edge-esp__tag">ENEMY · 76 HP</span>
+            <span class="edge-esp__range edge-esp__range--hot">38m</span>
+          </figure>
+          <figure class="edge-esp__actor edge-esp__actor--far-right edge-esp__actor--occluded">
+            <svg viewBox="0 0 32 64" class="edge-esp__svg" role="presentation">
+              <path d="M16 4v8M16 12l-6 10h12M10 22v18M22 22v18M10 40l-6 14M22 40l6 14" fill="none" stroke="currentColor" stroke-width="1.2"></path>
+            </svg>
+            <span class="edge-esp__range">112m</span>
+          </figure>
+          <div class="edge-esp__loot">
+            <span class="edge-esp__loot-icon"></span>
+            <span>MEDKIT</span>
+          </div>
+        </div>
+        <div class="edge-card__title-row">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="featureEsp" size={18} />
+          </span>
+          <h3 class="edge-card__h3">ESP that reads the whole map</h3>
+        </div>
+        <p class="edge-card__p">
+          Boxes, skeletons, health, and distance — set the look and how far out they draw. Colors flip
+          the second someone steps out, and loot filters keep meds and gear from drowning the screen.
+        </p>
+      </article>
+
+      <article class="edge-card edge-card--hero">
+        <div class="edge-card__head">
+          <span><span class="edge-status-dot" aria-hidden="true"></span> AIM — HUMANIZED</span>
+          <span class="edge-card__pill">SMOOTH 8.5</span>
+        </div>
+        <div class="edge-card__viz edge-card__viz--tall edge-aimbot__stage" aria-hidden="true">
+          <div class="edge-aimbot__fov"></div>
+          <div class="edge-aimbot__sweep"></div>
+          <div class="edge-aimbot__reticle"></div>
+          <div class="edge-aimbot__orbit">
+            <span class="edge-aimbot__beam"></span>
+            <span class="edge-aimbot__head"></span>
+            <span class="edge-aimbot__label">BONE · HEAD</span>
+          </div>
+          <div class="edge-aimbot__rcs">
+            <span class="edge-aimbot__rcs-title">RCS</span>
+            <span class="edge-aimbot__rcs-track"></span>
+            <span class="edge-aimbot__rcs-toggle edge-aimbot__rcs-toggle--on">ON</span>
+          </div>
+        </div>
+        <div class="edge-card__title-row">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="featureAimbot" size={18} />
+          </span>
+          <h3 class="edge-card__h3">Aimbot that moves like a human</h3>
+        </div>
+        <p class="edge-card__p">
+          Smoothing that still looks like you playing, plus FOV, bone pick, prediction, and recoil
+          control when you want the extra help.
+        </p>
+      </article>
+    </div>
+
+    <div class="product-edge__grid-trio">
+      <article class="edge-card edge-card--compact">
+        <div class="edge-card__title-row edge-card__title-row--top">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="target" size={18} />
+          </span>
+          <span class="edge-index">03 · RADAR</span>
+        </div>
+        <h3 class="edge-card__h3 edge-card__h3--compact">2D radar &amp; second-screen web radar</h3>
+        <p class="edge-card__p edge-card__p--compact">
+          Enemy dots on a simple 2D map. Throw it on a phone or second monitor so your main display stays
+          clean.
+        </p>
+        <div class="edge-card__viz edge-card__viz--radar" aria-hidden="true">
+          <div class="edge-radar__disc"></div>
+          <div class="edge-radar__sweep"></div>
+          <span class="edge-radar__blip edge-radar__blip--a"></span>
+          <span class="edge-radar__blip edge-radar__blip--b"></span>
+          <span class="edge-radar__blip edge-radar__blip--c"></span>
+        </div>
+        <div class="edge-card__tag-row">
+          <span class="edge-tag-pill">IN-GAME 2D</span>
+          <span class="edge-tag-pill">PHONE · 2ND SCREEN</span>
+        </div>
+      </article>
+
+      <article class="edge-card edge-card--compact">
+        <div class="edge-card__title-row edge-card__title-row--top">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="streamProof" size={18} />
+          </span>
+          <span class="edge-index">04 · STEALTH</span>
+        </div>
+        <h3 class="edge-card__h3 edge-card__h3--compact">Stream-proof by design</h3>
+        <p class="edge-card__p edge-card__p--compact">
+          The overlay doesn&apos;t show in OBS, Discord share, or screenshots. Stream and clip like you
+          normally would.
+        </p>
+        <div class="edge-card__viz edge-card__viz--stealth p-0" aria-hidden="true">
+          <div class="edge-stealth__split">
+            <div class="edge-stealth__pane">
+              <span>YOUR SCREEN</span>
+              <div class="edge-stealth__figure-wrap">
+                <span class="edge-stealth__bracket" aria-hidden="true"></span>
+                <div class="edge-stealth__figure"></div>
+                <span class="edge-stealth__dist">24m</span>
+              </div>
+            </div>
+            <div class="edge-stealth__pane edge-stealth__pane--clean">
+              <span>WHAT VIEWERS SEE</span>
+              <div class="edge-stealth__figure edge-stealth__figure--plain"></div>
+            </div>
+          </div>
+        </div>
+        <div class="edge-card__tag-row">
+          <span class="edge-tag-pill">OBS</span>
+          <span class="edge-tag-pill">DISCORD</span>
+          <span class="edge-tag-pill">SCREENSHOTS</span>
+        </div>
+      </article>
+
+      <article class="edge-card edge-card--compact">
+        <div class="edge-card__title-row edge-card__title-row--top">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="cpu" size={18} />
+          </span>
+          <span class="edge-index">05 · HWID</span>
+        </div>
+        <h3 class="edge-card__h3 edge-card__h3--compact">HWID Guard</h3>
+        <p class="edge-card__p edge-card__p--compact">
+          Built-in spoofer refreshes disk, NIC, and board serials in one click, then cleans up leftover
+          traces.
+        </p>
+        <div class="edge-card__viz edge-card__viz--hwid" aria-hidden="true">
+          <div class="edge-hwid__chip">
+            <span class="edge-hwid__check" aria-hidden="true">✓</span>
+          </div>
+          <div class="edge-hwid__rows">
+            <div><span>DISK</span> a4f2…9c1 <span class="edge-hwid__ok">Protected</span></div>
+            <div><span>NIC</span> 8b44…e0a <span class="edge-hwid__ok">Protected</span></div>
+            <div><span>BOARD</span> d91c…72f <span class="edge-hwid__ok">Protected</span></div>
+          </div>
+        </div>
+        <div class="edge-card__tag-row">
+          <span class="edge-tag-pill">SPOOFER INCLUDED</span>
+          <span class="edge-tag-pill">TRACE CLEANER</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="product-edge__grid-duo mt-4">
+      <article class="edge-card edge-card--compact flex flex-col justify-center">
+        <div class="edge-card__title-row edge-card__title-row--top">
+          <span class="edge-card__icon" aria-hidden="true">
+            <Icon name="refresh" size={18} />
+          </span>
+          <span class="edge-index">CLOUD CONFIGS</span>
+        </div>
+        <h3 class="edge-card__h3 edge-card__h3--compact">Cloud configs &amp; a self-updating loader</h3>
+        <p class="edge-card__p edge-card__p--compact">
+          Legit, rage, and sniper presets stay synced in the cloud. One loader grabs fresh builds after
+          patches — no reinstall circus.
+        </p>
+        <div class="edge-card__tag-row">
+          <span class="edge-tag-pill">ONE LOADER</span>
+          <span class="edge-tag-pill">CLOUD SYNC</span>
+          <span class="edge-tag-pill">PATCHED IN HOURS</span>
+        </div>
+      </article>
+
+      <article class="edge-card edge-card--compact">
+        <div class="edge-loader__window">
+          <div class="edge-loader__title">BF6 Cheat Loader</div>
+          <div class="edge-loader__timeline" aria-hidden="true">
+            <span>Minor patch T+0</span>
+            <span>Build ready T+2h</span>
+            <span class="edge-loader__live">Auto-pushed T+3h</span>
+          </div>
+          <div class="edge-loader__track">
+            <div class="edge-loader__fill"></div>
+            <span class="edge-loader__glow" aria-hidden="true"></span>
+          </div>
+          <div class="edge-loader__meta">
+            <span>Build v4.12.4</span>
+            <span>100%</span>
+          </div>
+          <ul class="edge-loader__list" aria-hidden="true">
+            <li>legit.cfg — <span class="edge-loader__sync">SYNCED</span></li>
+            <li>rage.cfg — <span class="edge-loader__sync">SYNCED</span></li>
+            <li>sniper.cfg — <span class="edge-loader__sync">SYNCED</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+# Static Astro site → Cloudflare Worker + assets.
+# Dashboard (buybf6cheats.net): Speed → Optimization — enable Brotli, Auto Minify (JS/CSS/HTML), and Polish.
+# Worker 301s legacy/www/http to https://buybf6cheats.net; assets serve dist/.
+# run_worker_first is required so host redirects run before index.html is served.
+name = "w-rframehacks-org"
+main = "src/worker.ts"
+compatibility_date = "2026-10-26"
+
+# Build-time (Cloudflare dashboard or GitHub Actions): set secret INDEXNOW_KEY so
+# `npm run build` publishes /{key}.txt and runs IndexNow. See docs/DEPLOY.md.
+[vars]
+INDEXNOW_HOST = "buybf6cheats.net"
+
+# Build is run in CI before `wrangler deploy` — avoid double-build here (faster, clearer logs).
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "404-page"
+html_handling = "force-trailing-slash"
+run_worker_first = true
