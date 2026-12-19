@@ -1,0 +1,167 @@
+---
+import '../../../styles/product-details-checkout.css';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import SiteFaqSection from '../../../components/SiteFaqSection.astro';
+import Icon from '../../../components/icons/Icon.astro';
+import { Button } from '@/components/starwind/button';
+import { resolvePageSeo } from '../../../config/seo';
+import { getPageH1, getPageH2 } from '../../../config/pageSeo';
+import { breadcrumbSchema, faqPageSchema, webPageSchema } from '../../../utils/schema';
+import { checkoutPath } from '../../../config/checkout';
+import { externalLinkProps } from '../../../utils/externalLink';
+import { productHub } from '../../../data/products';
+import { getProductFaqs } from '../../../data/faq';
+import {
+  isleCheckoutDeliverySteps,
+  isleCheckoutIncludedFeatures,
+} from '../../../data/isleCheckoutDetails';
+import { LIVE_STATUS_OVERALL, STATUS_LABEL } from '../../../config/status';
+import { t } from '../../../i18n';
+
+const pagePath = `${productHub.path}details/`;
+const seo = resolvePageSeo(pagePath);
+const pageH1 = getPageH1(pagePath) ?? 'The Isle Cheats Price & Checkout';
+const pageH2 = getPageH2(pagePath) ?? 'Features, status & delivery';
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Product details', path: pagePath },
+];
+const buyUrl = checkoutPath('isle');
+const buyLink = externalLinkProps(buyUrl);
+const faqs = getProductFaqs('pro', 'tier');
+const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
+---
+
+<BaseLayout
+  title={seo.title}
+  description={seo.description}
+  jsonLd={[
+    webPageSchema({ name: seo.title, description: seo.description, url: pagePath }),
+    breadcrumbSchema(breadcrumbs),
+    faqPageSchema(faqs),
+  ]}
+>
+  <article class="product-details-checkout border-b border-border py-8 md:py-12">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} />
+
+      <div class="product-details-checkout__layout mt-8 md:mt-10">
+        <div class="product-details-checkout__main">
+          <div class="product-details-checkout__badges">
+            <span class="product-details-checkout__badge product-details-checkout__badge--accent">
+              Undetected
+            </span>
+            <span class="product-details-checkout__badge">The Isle · Windows PC</span>
+            <span class="product-details-checkout__badge">cheats-isle.net</span>
+          </div>
+
+          <h1 class="text-3xl font-bold tracking-tight md:text-4xl">{pageH1}</h1>
+          <p class="text-xl font-semibold text-primary md:text-2xl">{pageH2}</p>
+          <p class="product-details-checkout__lead">
+            {t.hero.subtitle}
+          </p>
+
+          <section class="product-details-checkout__section" aria-labelledby="included-features-title">
+            <h2 id="included-features-title">Included features</h2>
+            <ul class="product-details-checkout__features">
+              {
+                isleCheckoutIncludedFeatures.map((row) => (
+                  <li class="product-details-checkout__feature">
+                    <span class="product-details-checkout__check" aria-hidden="true">
+                      <Icon name="check" size={14} />
+                    </span>
+                    <div>
+                      <h3>{row.title}</h3>
+                      <p>{row.description}</p>
+                    </div>
+                  </li>
+                ))
+              }
+            </ul>
+          </section>
+
+          <section class="product-details-checkout__section" aria-labelledby="isle-status-title">
+            <h2 id="isle-status-title">The Isle patches &amp; loader status</h2>
+            <p>
+              The Isle team ships hotfixes often—offsets move and stale loaders get flagged. We mirror that rhythm on
+              the status page: when the banner says Updating or Offline, do not inject. Renew or launch only when Lite or
+              Pro shows Online and Discord #status confirms a verified build, so you are not paying for a dead loader after
+              a patch.
+            </p>
+            <p>
+              <a href="/status/" class="text-primary hover:underline">Open live status ({statusLabel})</a>
+              {' '}
+              before every session.
+            </p>
+          </section>
+
+          <section class="product-details-checkout__section" aria-labelledby="checkout-delivery-title">
+            <h2 id="checkout-delivery-title">Checkout and delivery</h2>
+            <ol class="product-details-checkout__steps">
+              {isleCheckoutDeliverySteps.map((step) => (
+                <li>{step}</li>
+              ))}
+            </ol>
+            <p>
+              Player ESP, Bite assist, Map Overlay, and Radar share the same Lite/Pro checkout. HWID Spoofer, UGC, Skin
+              Changer, and Cloud DMA are separate products—each with its own purchase flow on the{' '}
+              <a href={productHub.path} class="text-primary hover:underline">products hub</a>.
+            </p>
+          </section>
+        </div>
+
+        <aside class="product-details-checkout__aside" aria-label="Purchase card">
+          <div class="product-details-checkout__sticky">
+            <div class="product-details-checkout__card">
+              <img
+                class="product-details-checkout__card-img"
+                src="/images/blog/isle-shot-4.webp"
+                alt="The Isle mission with ESP overlay on PC"
+                width={640}
+                height={400}
+                loading="eager"
+                decoding="async"
+              />
+              <div class="product-details-checkout__card-body">
+                <div class="product-details-checkout__card-head">
+                  <img
+                    class="product-details-checkout__card-logo"
+                    src="/images/isle-mark-transparent.png"
+                    alt=""
+                    width={44}
+                    height={44}
+                    loading="lazy"
+                    decoding="async"
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <p class="product-details-checkout__card-title">The Isle Cheats</p>
+                    <p class="product-details-checkout__card-meta">
+                      Undetected · Lite &amp; Pro · Status {statusLabel}
+                    </p>
+                  </div>
+                </div>
+                <Button
+                  as="a"
+                  href={buyUrl}
+                  variant="primary"
+                  class="product-details-checkout__buy"
+                  {...buyLink}
+                >
+                  Buy The Isle Cheats
+                  <Icon name="arrowRight" size={17} />
+                </Button>
+                <p class="product-details-checkout__card-foot">
+                  Instant delivery · Check loader status first
+                </p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </article>
+
+  <SiteFaqSection id="faq" items={faqs} titleId="product-details-faq" class="border-t border-border bg-background" />
+</BaseLayout>

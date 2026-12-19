@@ -13,6 +13,7 @@ import {
 } from '../../data/blog';
 import { pageTitle } from '../../config/seo';
 import { getBlogPostMeta } from '../../config/blogPostMeta';
+import { getBlogCanonicalPolicy } from '../../config/blogSeoIndex';
 import {
   articleSchema,
   breadcrumbSchema,
@@ -49,8 +50,9 @@ if (!post) {
   return Astro.redirect('/blog/');
 }
 
-/** Legacy tier redirect page — thin duplicate of lite-vs-pro; keep crawlable link but out of index. */
-const thinBlogDuplicate = post.slug === 'elite';
+/** Supporting / duplicate guides — crawlable for users, canonical to primary URL, out of index. */
+const blogCanonicalTo = getBlogCanonicalPolicy(post.slug, post.supportOf);
+const thinBlogDuplicate = Boolean(blogCanonicalTo);
 
 const authorProfile = resolveBlogAuthor(post.author, post.slug);
 
@@ -73,10 +75,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:buymarathoncheats\.net|www\.buymarathoncheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?buymarathoncheats\.net/, '');
+    .replace(/(https:\/\/(?:che-ts-isle\.net|www\.che-ts-isle\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?che-ts-isle\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://buymarathoncheats.com${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://cheats-isle.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -131,7 +133,7 @@ const jsonLd = [
   articleModifiedTime={modified}
   jsonLd={jsonLd}
   noindex={thinBlogDuplicate}
-  canonicalPath={thinBlogDuplicate ? '/blog/lite-vs-pro/' : undefined}
+  canonicalPath={blogCanonicalTo}
 >
   <article class="py-8 md:py-12">
     <div class="mx-auto max-w-6xl px-5">
@@ -151,7 +153,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `${post.title} — Marathon Cheats ESP and soft aim gameplay screenshot`}
+              alt={post.imageAlt ?? `${post.title} — The Isle Cheats ESP and bite assist gameplay screenshot`}
               width={960}
               height={540}
               loading="eager"
@@ -160,7 +162,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `Marathon hacks gameplay screenshot for ${post.title}. Shop Lite or Pro at buymarathoncheats.com.`}
+              {post.imageAlt ?? `The Isle cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at cheats-isle.net.`}
             </figcaption>
           </figure>
 
@@ -246,7 +248,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('marathon')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('isle')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

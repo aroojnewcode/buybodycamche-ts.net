@@ -19,54 +19,54 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
   offline: 'Offline',
 };
 
-/** Overall store health shown on /status/ and the hero pill when online. */
+/** Overall store health shown on /status/ and the dino pill when online. */
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Loader and portal are online for the current Steam on Windows PC Marathon build.';
+  'Loader and portal are online for the current Steam on Windows PC The Isle build.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'Marathon Lite',
+    name: 'Isle Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/marathon-cheats/lite/',
+    href: '/products/the-isle-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'Marathon Pro',
+    name: 'Isle Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/marathon-cheats/pro/',
+    href: '/products/the-isle-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/marathon-cheats/unlock-all/',
+    href: '/products/the-isle-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/marathon-cheats/hwid-spoofer/',
+    href: '/products/the-isle-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/marathon-cheats/ugc/',
+    href: '/products/the-isle-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/marathon-cheats/utilities/',
+    href: '/products/the-isle-cheats/utilities/',
   },
 ];
 

@@ -24,11 +24,11 @@ export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Marathon Cheats',
+    name: 'The Isle Cheats',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Shop Marathon hacks for Windows—player ESP, radar overlay, soft aim, aim assist and stream-proof overlays. Always check the live status banner after Marathon patches at buymarathoncheats.com.',
+      'Shop The Isle cheats for Windows—player ESP, radar overlay, bite assist, aim assist and stream-proof overlays. Always check the live status banner after The Isle patches at cheats-isle.net.',
   };
 }
 
@@ -38,9 +38,9 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'Marathon Cheats',
+    name: 'The Isle Cheats',
     url: `${SITE_ORIGIN}/`,
-    logo: `${SITE_ORIGIN}/images/marathon-mark-transparent.png`,
+    logo: `${SITE_ORIGIN}/images/isle-mark-transparent.png`,
     email: SUPPORT_EMAIL,
     publishingPrinciples: canonicalUrl('/about/#editorial-standards'),
     ...(sameAs.length > 0 ? { sameAs } : {}),
@@ -67,7 +67,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -83,7 +83,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -102,7 +102,7 @@ function plainTextAnswer(html: string): string {
     .trim();
 }
 
-/** Cap FAQ rich-result entities — Google recommends a focused set, not every UI FAQ. */
+/** Cap FAQ rich-resadult entities — Google recommends a focused set, not every UI FAQ. */
 export const FAQ_SCHEMA_LIMIT = 8;
 
 export function faqPageSchema(
@@ -150,11 +150,11 @@ export function discussionForumPostingSchema(input: {
     url: canonicalUrl(input.url),
     author: {
       '@type': 'Organization',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
     },
     isPartOf: {
       '@type': 'CollectionPage',
-      name: 'Marathon Cheats Community Forum',
+      name: 'The Isle Cheats Community Forum',
       url: canonicalUrl('/forum/'),
     },
   };
@@ -162,12 +162,12 @@ export function discussionForumPostingSchema(input: {
 
 /** Offer landing URL — prefer on-domain product paths for Product rich results. */
 function offerUrl(path: string): string {
-  if (path.startsWith('https://buymarathoncheats.com/') || path.startsWith('/')) {
+  if (path.startsWith('https://cheats-isle.net/') || path.startsWith('/')) {
     return path.startsWith('http') ? path : canonicalUrl(path);
   }
   // Never emit off-domain checkout hosts inside Product.offers.url
   if (path.startsWith('http://') || path.startsWith('https://')) {
-    return canonicalUrl('/products/marathon-cheats/');
+    return canonicalUrl('/products/the-isle-cheats/');
   }
   return canonicalUrl(path);
 }
@@ -206,10 +206,10 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
-    // Only emit Offer when we have a real price — priceless Offers fail Product rich-result eligibility.
+    // Only emit Offer when we have a real price — priceless Offers fail Product rich-resadult eligibility.
     ...(hasPrice
       ? {
           offers: {
@@ -220,7 +220,7 @@ export function productSchema(input: {
             availability: 'https://schema.org/InStock',
             seller: {
               '@type': 'Organization',
-              name: 'Marathon Cheats',
+              name: 'The Isle Cheats',
             },
           },
         }
@@ -267,7 +267,7 @@ export function articleSchema(input: {
   /** On-site author profile path (e.g. /about/#editorial-standards). */
   authorProfilePath?: string;
 }) {
-  const authorName = input.authorName?.trim() || 'Marathon Cheats Editorial';
+  const authorName = input.authorName?.trim() || 'The Isle Cheats Editorial';
   const authorProfile = canonicalUrl(input.authorProfilePath ?? '/about/#editorial-standards');
   return {
     '@context': 'https://schema.org',
@@ -285,17 +285,17 @@ export function articleSchema(input: {
       url: authorProfile,
       worksFor: {
         '@type': 'Organization',
-        name: 'Marathon Cheats',
+        name: 'The Isle Cheats',
         url: `${SITE_ORIGIN}/`,
       },
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
       url: `${SITE_ORIGIN}/`,
       logo: {
         '@type': 'ImageObject',
-        url: `${SITE_ORIGIN}/images/marathon-mark-transparent.png`,
+        url: `${SITE_ORIGIN}/images/isle-mark-transparent.png`,
       },
     },
     mainEntityOfPage: {
@@ -334,7 +334,7 @@ export function productReviewsSchema(input: {
     url: canonicalUrl(input.url),
     brand: {
       '@type': 'Brand',
-      name: 'Marathon Cheats',
+      name: 'The Isle Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     aggregateRating: {

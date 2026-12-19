@@ -1,11 +1,11 @@
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use marathon-shot / marathon-hero assets.)
+ * (Hero carousel and article bodies use isle-shot / isle-dino assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  '/images/blog/marathon-gallery-1.webp',
-  '/images/blog/marathon-gallery-2.webp',
-  '/images/blog/marathon-gallery-3.webp',
+  '/images/blog/isle-gallery-1.webp',
+  '/images/blog/isle-gallery-2.webp',
+  '/images/blog/isle-gallery-3.webp',
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `${title} — Marathon cheat guide screenshot on Steam PC`;
+  return `${title} — The Isle cheat guide screenshot on Steam PC`;
 }
 
 export function resolveBlogOgImage(image: string): string {
@@ -33,9 +33,9 @@ export function resolveBlogOgImage(image: string): string {
 export function altForBlogCoverPath(imagePath: string, title: string): string {
   const base = imagePath.split('/').pop()?.replace(/\.webp$/i, '') ?? '';
   const alts: Record<string, string> = {
-    'marathon-gallery-1': 'Marathon aimbot gameplay with soft aim FOV circle and crosshair assist on PC',
-    'marathon-gallery-2': 'Marathon wallhack ESP with player boxes and distance through cover',
-    'marathon-gallery-3': 'Marathon down-sight aimbot with overlay HUD while aiming in',
+    'isle-gallery-1': 'The Isle in-raid screenshot with cheat overlay isle1',
+    'isle-gallery-2': 'The Isle in-raid gameplay with ESP markers isle2',
+    'isle-gallery-3': 'The Isle in-raid combat with overlay HUD isle3',
   };
   return alts[base] ?? defaultBlogCoverAlt(title);
 }

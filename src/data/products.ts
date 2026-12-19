@@ -61,22 +61,22 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "marathon-anti-cheat-undetected",
+    "isle-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/marathon-cheats/";
+const productBase = "/products/the-isle-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on buymarathoncheats.com and Discord #status before purchase, especially after a Marathon patch or client update.",
+    desc: "Check the status line on cheats-isle.net and Discord #status before purchase, especially after a The Isle patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro Marathon hacks, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro The Isle cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
@@ -86,22 +86,22 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "04",
     title: "Follow guided setup",
-    desc: "Use only the operator portal, patch loader, and setup guide. Test in quick play or a private session, load presets, then play matches, ranked queues or PvP.",
+    desc: "Use only the operator portal, patch loader, and setup guide. Test in community servers or a private session, load presets, then play matches, official servers or PvP.",
   },
 ];
 function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "Marathon and Marathon anti-cheat receive frequent updates, especially on major Marathon patch days. Confirm module availability on the live status panel at buymarathoncheats.com before you purchase or launch. Overlay behavior may differ between matches, ranked queues, PvP and quick play after patches.";
+  "The Isle and EAC receive frequent updates, especially on major The Isle patch days. Confirm module availability on the live status panel at cheats-isle.net before you purchase or launch. Overlay behavior may differ between matches, official servers, PvP and community servers after patches.";
 const sharedLimitations =
-  "Third-party software in Marathon can violate Steam on Windows PC and Marathon Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, Marathon anti-cheat, or Windows updates without notice.";
+  "Third-party software in The Isle can violate Steam on Windows PC and The Isle Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, EAC, or Windows updates without notice.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "Marathon via Steam on Windows PC with latest patches applied." },
+  { icon: "reqSteam", text: "The Isle on Steam on Windows PC with latest patches applied." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,7 +112,7 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets Marathon published hardware requirements.",
+    text: "A system that meets The Isle published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
@@ -177,7 +177,7 @@ const galleryRaw = {
     caption: gameplayImages.menuWorld.caption,
     captionDesc: gameplayImages.menuWorld.captionDesc,
   },
-  gpMenuAimbot: {
+  gpmenuAimbot: {
     src: gameplayImages.menuAimbot.src,
     alt: gameplayImages.menuAimbot.alt,
     caption: gameplayImages.menuAimbot.caption,
@@ -206,40 +206,40 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "marathon";
+  return segment || "isle";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "Marathon Lite is built for players who want information first. In Marathon, knowing where opponents, flank lurkers and open space are before you commit wins more duels than raw aim, Lite gives you that edge without soft aim automation.",
+      text: "Isle Lite is built for players who want information first. On The Isle, knowing where opponents, flank lurkers and open space are before you commit wins more fights than raw aim, Lite gives you that edge without bite assist automation.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
       type: "p",
-      text: "Lite skips soft aim and automation modules entirely. Your gameplay looks natural while player ESP, radar overlay and FOV changer keep you informed. Stream-proof mode hides overlays from OBS capture for content creators.",
+      text: "Lite skips bite assist and automation modules entirely. Your gameplay looks natural while player ESP, radar overlay and FOV changer keep you informed. Stream-proof mode hides overlays from OBS capture for content creators.",
     },
   ],
   pro: [
     {
       type: "p",
-      text: "Marathon Pro is the sweet spot for players who compete often. Soft aim, aim assist and recoil helpers help you win attacking duels without obvious snap patterns, when you tune smoothing and FOV using our portal presets.",
+      text: "Isle Pro is the sweet spot for players who compete often. Soft aim, aim assist and strike timing helpers help you win attacking fights without obvious snap patterns, when you tune smoothing and FOV using our portal presets.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
       type: "p",
-      text: "Pro inherits every Lite module and adds soft aim, target selector, shot timing and position-aware profiles. You read the play before it develops and finish with settings that stay human at default values.",
+      text: "Pro inherits every Lite module and adds bite assist, target selector, shot timing and position-aware profiles. You read the play before it develops and finish with settings that stay human at default values.",
     },
   ],
   elite: [
     {
       type: "p",
-      text: "Marathon Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "Isle Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
       type: "p",
-      text: "Elite power demands disciplined profiles. Test in quick play first, start with portal conservative presets, and scale up over days, not minutes. Staff in Discord help Elite users tune before their first matches, ranked queues or Competitive session.",
+      text: "Elite power demands disciplined profiles. Test in community servers first, start with portal conservative presets, and scale up over days, not minutes. Staff in Discord help Elite users tune before their first matches, official servers or Competitive session.",
     },
   ],
 };
@@ -248,7 +248,7 @@ const tierBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Included modules" },
     {
       type: "p",
-      text: "Player ESP with distance and name tags, opponent positioning and stamina markers, AI and pressing-trigger highlights, radar overlay, FOV changer, and stream-safe overlay hiding. Config presets for matches, ranked queues, PvP and quick play ship in the portal, load before you queue.",
+      text: "Player ESP with distance and name tags, opponent positioning and stamina markers, AI and pressing-trigger highlights, radar overlay, FOV changer, and stream-safe overlay hiding. Config presets for matches, official servers, PvP and community servers ship in the portal, load before you queue.",
     },
     { type: "h2", text: "Upgrade path" },
     {
@@ -260,19 +260,19 @@ const tierBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Soft aim and aim assist" },
     {
       type: "p",
-      text: "Soft aim, aim assist and shot prediction with curve and power helpers, target selector and per-weapon profiles for rifle, SMG, shotgun and pistol. Smoothing and FOV limits keep shots natural in matches and team fights. Start with portal presets, not max sliders.",
+      text: "Soft aim, aim assist and shot prediction with curve and power helpers, target selector and per-weapon profiles for rifle, mid-tier dino, carnivore bite and pistol. Smoothing and FOV limits keep shots natural in matches and team fights. Start with portal presets, not max sliders.",
     },
     { type: "h2", text: "Recommended pairing" },
     {
       type: "p",
-      text: "Pro is the most popular tier at buymarathoncheats.com, enough combat assist for busy matches and team fights queues. Pair with our soft aim guide in the blog before your first session.",
+      text: "Pro is the most popular tier at cheats-isle.net, enough combat assist for busy matches and team fights queues. Pair with our bite assist guide in the blog before your first session.",
     },
   ],
   elite: [
     { type: "h2", text: "Full assist and progression suite" },
     {
       type: "p",
-      text: "Objective helpers, combat assist, skin cosmetics and the full ESP suite with enemy and map alerts. Use quick play or a private session before live Quick Play or Competitive play, Elite power requires disciplined profiles, not rage settings.",
+      text: "Objective helpers, combat assist, skin cosmetics and the full ESP suite with enemy and map alerts. Use community servers or a private session before live Community servers or Competitive play, Elite power requires disciplined profiles, not rage settings.",
     },
     { type: "h2", text: "Availability" },
     {
@@ -286,7 +286,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/marathon-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/the-isle-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -298,12 +298,12 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "What UGC covers" },
     {
       type: "p",
-      text: "UGC (Unban & Governance Control) is an appeal workspace for Steam on Windows PC restrictions, Marathon anti-cheat and online bans, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard, not a guaranteed unban service.",
+      text: "UGC (Unban & Governance Control) is an appeal workspace for Steam on Windows PC restrictions, EAC and online bans, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard, not a guaranteed unban service.",
     },
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Bungie review. Pair with [HWID Spoofer](/products/marathon-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for The Isle team review. Pair with [HWID Spoofer](/products/the-isle-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -347,21 +347,21 @@ const productContent: Record<
       "Team color filter",
       "Opponent pressure alerts",
       "FOV changer",
-      "Quick Play / Competitive preset config",
-      "PvP / quick play preset config",
+      "Community servers / Competitive preset config",
+      "PvP / community servers preset config",
       "Cloud config backup",
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear Marathon awareness workflow",
+      title: "Built around a clear The Isle awareness workflow",
       paragraphs: [
-        "Marathon Lite focuses on player ESP, player & bot outlines, map markers, radar overlay and FOV changer, everything you need to read the match and find space without soft aim automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.",
-        "Lite is the entry path for matches, ranked queues and quick play players who want awareness with minimal report risk. No soft aim, no automation helpers, just readable overlays maintained every patch at buymarathoncheats.com.",
+        "Isle Lite focuses on player ESP, player & bot outlines, map markers, radar overlay and FOV changer, everything you need to read the match and find space without bite assist automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.",
+        "Lite is the entry path for matches, official servers and community servers players who want awareness with minimal report risk. No bite assist, no automation helpers, just readable overlays maintained every patch at cheats-isle.net.",
       ],
     },
   },
   pro: {
-    images: slide("gpMenuAimbot", "gpScripts", "gpAutoKill", "gpPlayerEsp"),
+    images: slide("gpmenuAimbot", "gpScripts", "gpAutoKill", "gpPlayerEsp"),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
     systemRequirements: wtSystemRequirements,
@@ -372,20 +372,20 @@ const productContent: Record<
       "Shot prediction & timing assist",
       "Target selector",
       "Position-specific profiles",
-      "Recoil control assist helper",
+      "Strike timing control assist helper",
       "FOV circle drawing",
       "Smoothing & delay tuning",
       "Silent-safe default presets",
       "Opponent press alerts",
-      "quick play test profile",
+      "community servers test profile",
       "Cloud config backup",
       "Patch auto-updater",
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear Marathon match workflow",
+      title: "Built around a clear The Isle match workflow",
       paragraphs: [
-        "Marathon Pro adds soft aim, aim assist, recoil helpers and weapon profiles on top of every Lite module. Per-role profiles, smoothing and activation keys live in one match tab, tuned for matches and team fights when you start with portal presets, not max sliders.",
+        "Isle Pro adds bite assist, aim assist, strike timing helpers and weapon profiles on top of every Lite module. Per-role profiles, smoothing and activation keys live in one match tab, tuned for matches and team fights when you start with portal presets, not max sliders.",
         "Pro is the most popular tier: enough assist for busy matches and team fights queues. Target selector and aim assist keep you clinical in the box while settings stay human at default values.",
       ],
     },
@@ -395,7 +395,7 @@ const productContent: Record<
       "gpAutoKill",
       "gpFarmBot",
       "gpMenuVisuals",
-      "gpMenuAimbot",
+      "gpmenuAimbot",
       "gpMenuMisc",
     ),
     goodToKnow: sharedGoodToKnow,
@@ -420,17 +420,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full Marathon operator workflow",
+      title: "Built around a full The Isle operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Quick Play or Competitive matches. Check the status banner on buymarathoncheats.com before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on cheats-isle.net before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
     images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Marathon.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching The Isle.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +444,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching Marathon after spoofing.",
+        text: "Follow the portal setup guide before launching The Isle after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,8 +466,8 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This Marathon HWID spoofer helps players recover when Marathon anti-cheat flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buymarathoncheats.com before joining a match.",
+        "This Isle HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from cheats-isle.net before joining a match.",
       ],
     },
   },
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on buymarathoncheats.com.",
+        text: "Order email used at checkout on cheats-isle.net.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,7 +505,7 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our Marathon account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our The Isle account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
@@ -519,20 +519,41 @@ const productContent: Record<
     systemRequirements: wtSystemRequirements,
     fullFeatures: [
       "Skin swap",
-      "Default & alternate skin preview",
+      "default & alternate skin preview",
       "Training dummy & preview skins",
       "Emote & accessory preview",
       "Map & HUD theme",
       "HUD & overlay theme",
       "Skin search & catalog",
       "Favorites list",
-      "Squad loadout export",
+      "Skin preset export",
     ],
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Marathon, searchable catalog, favorites, and squad loadout export without modifying live Steam on Windows PC purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in The Isle, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
+      ],
+    },
+  },
+  'cloud-dma': {
+    images: slide('gpMenuVisuals', 'gpGroundEsp', 'gpScripts'),
+    goodToKnow:
+      'Cloud DMA is a separate two-PC setup from Lite and Pro. Confirm hardware compatibility in Discord before checkout.',
+    limitations:
+      'Requires a second PC and compatible DMA hardware. Not a substitute for EAC appeals or HWID recovery on a single rig.',
+    systemRequirements: wtSystemRequirements,
+    fullFeatures: [
+      'Second-PC DMA path',
+      'Portal delivery & updates',
+      'Compatibility checklist',
+      'Discord setup support',
+    ],
+    overview: {
+      title: 'DMA path for advanced setups',
+      paragraphs: [
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for The Isle. It is sold separately from external Lite and Pro loaders on cheats-isle.net.',
+        'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },
   },
@@ -542,7 +563,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "Marathon Lite" : "Marathon Pro";
+      cheat.name === "Lite" ? "Isle Lite" : "Isle Pro";
     return {
       slug,
       kind: "tier",
@@ -633,7 +654,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("marathon"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get access",
   },
   {
@@ -642,7 +663,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("marathon"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -652,7 +673,7 @@ export const shopCards: ShopCard[] = [
     title: "Skin Changer",
     desc: "Preview skins, accessories and loadouts locally on your client.",
     href: skinHref,
-    buyUrl: checkoutPath("skinChanger"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get Skin Changer",
     accent: "utility",
   },
@@ -660,9 +681,9 @@ export const shopCards: ShopCard[] = [
     id: "hwid-spoofer",
     eyebrow: "System utility",
     title: "Spoofer",
-    desc: "Rotate hardware IDs after an Marathon anti-cheat flag.",
+    desc: "Rotate hardware IDs after an EAC flag.",
     href: `${productBase}hwid-spoofer/`,
-    buyUrl: checkoutPath("hwidSpoofer"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get Spoofer",
     accent: "utility",
   },
@@ -672,7 +693,7 @@ export const shopCards: ShopCard[] = [
     title: "UGC",
     desc: "Structured appeals for Steam on Windows PC holds and account bans.",
     href: `${productBase}ugc/`,
-    buyUrl: checkoutPath("ugc"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get UGC",
     accent: "utility",
   },
@@ -680,9 +701,9 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with Marathon tools.",
+    desc: "Cloud DMA add-on for players who want external hardware routing with The Isle tools.",
     href: `${productBase}utilities/`,
-    buyUrl: checkoutPath("cloudDma"),
+    buyUrl: checkoutPath("isle"),
     buyLabel: "Get Cloud DMA",
     accent: "utility",
   },
@@ -709,7 +730,7 @@ export function getAllCheatSlugs() {
 const cheatsHubSlides = slide("gpMenuVisuals", "gpScripts", "gpAutoKill");
 export const heroSlides = slide(
   "gpMenuVisuals",
-  "gpMenuAimbot",
+  "gpmenuAimbot",
   "gpScripts",
   "gpAutoKill",
   "gpPlayerEsp",
@@ -721,6 +742,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Buy Marathon cheats on Steam PC: Lite wallhack-style ESP and loot radar, Pro soft aim and trigger-style assist, plus skin preview, HWID spoofer, UGC, and Cloud DMA. Pick a tier, then check loader status before checkout.",
-  buyUrl: checkoutPath("marathon"),
+    "Buy The Isle cheats on Steam PC: Lite ESP-style ESP and loot radar, Pro bite assist and trigger-style assist, plus skin preview, HWID spoofer, UGC, and Cloud DMA. Pick a tier, then check loader status before checkout.",
+  buyUrl: checkoutPath("isle"),
 };

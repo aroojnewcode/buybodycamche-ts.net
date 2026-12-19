@@ -1,17 +1,27 @@
 /**
- * Supporting blog slugs (indexable, self-canonical) + thin forum mirrors (noindex → guide).
- * Used by audit-seo-duplicates.mjs and audit-indexation.mjs after build.
+ * Supporting blog slugs (noindex → primary canonical) + thin forum mirrors.
+ * Keep in sync with src/config/blogSeoIndex.ts
  */
-export const BLOG_SUPPORT_OF = [
-  { slug: 'undetected-marathon-cheats', canonical: '/blog/are-marathon-cheats-safe/' },
-  { slug: 'marathon-aimbot-silent-magic-bullet', canonical: '/blog/aimbot/' },
-  { slug: 'marathon-loot-aim', canonical: '/blog/loot/' },
-  { slug: 'marathon-esp-wallhack', canonical: '/blog/esp/' },
-  { slug: 'marathon-anti-cheat-undetected', canonical: '/blog/are-marathon-cheats-safe/' },
+export const BLOG_SUPPORT_CANONICAL = [
+  { slug: 'elite', canonical: '/blog/lite-vs-pro/' },
+  { slug: 'isle-patch-day-checklist', canonical: '/blog/patch-day/' },
+  { slug: 'buy-isle-combat-assist-ranked', canonical: '/blog/buy-guide/' },
+  { slug: 'undetected-the-isle-cheats', canonical: '/blog/are-the-isle-cheats-safe/' },
+  { slug: 'isle-combat-assist-silent-magic-bullet', canonical: '/blog/aimbot/' },
+  { slug: 'isle-resources-aim', canonical: '/blog/loot/' },
+  { slug: 'isle-esp-ESP', canonical: '/blog/esp/' },
+  { slug: 'isle-anti-cheat-undetected', canonical: '/blog/are-the-isle-cheats-safe/' },
+  { slug: 'dupe', canonical: '/blog/free/' },
+  { slug: 'roles', canonical: '/blog/esp/' },
+  { slug: 'vehicles', canonical: '/blog/esp/' },
+  { slug: 'cameras', canonical: '/blog/esp/' },
 ];
 
-/** `/blog/elite/` is a meta-refresh duplicate of lite-vs-pro — not a supporting article. */
-export const BLOG_REDIRECT_DUPLICATES = ['elite'];
+/** `@deprecated` use BLOG_SUPPORT_CANONICAL */
+export const BLOG_SUPPORT_OF = BLOG_SUPPORT_CANONICAL;
+
+/** Meta-refresh / noindex blog duplicates */
+export const BLOG_REDIRECT_DUPLICATES = BLOG_SUPPORT_CANONICAL.map((r) => r.slug);
 
 /** Thin forum stubs (`thinMirror` in forum data) — noindex, canonical to guide. */
 export const FORUM_MIRROR_THREADS = [

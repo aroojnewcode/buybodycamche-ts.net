@@ -7,7 +7,7 @@ const MAX_READ_MINUTES = 10;
 const FORCED_READ_MINUTES: Record<string, number> = {
   'buy-guide': 10,
   settings: 10,
-  'marathon-cheats-aimbot-esp': 6,
+  'isle-combat-assist-esp-explained': 6,
   features: 7,
   'lite-vs-pro': 7,
   esp: 8,
@@ -15,7 +15,7 @@ const FORCED_READ_MINUTES: Record<string, number> = {
   hwid: 8,
   'patch-day': 6,
   external: 5,
-  'what-are-marathon-cheats': 5,
+  'what-are-the-isle-cheats': 5,
 };
 const WORDS_PER_MINUTE = 200;
 

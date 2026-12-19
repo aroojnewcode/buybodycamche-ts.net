@@ -1,27 +1,16 @@
-# Search Console workflow (buymarathoncheats.com)
+# Search Console workflow (cheats-isle.net)
 
-Use this checklist after each content or SEO deploy.
+1. Add the **domain** property for `cheats-isle.net` in [Google Search Console](https://search.google.com/search-console).
+2. Under **Sitemaps**, submit: `https://cheats-isle.net/sitemap-index.xml`
+3. After deploy, use **URL inspection** on:
 
-## Property & sitemap
+| Intent | URL |
+|--------|-----|
+| Home / buy | `/` |
+| Products hub | `/products/the-isle-cheats/` |
+| Loader status | `/status/` |
+| Safety guide | `/blog/are-the-isle-cheats-safe/` |
+| ESP guide | `/blog/esp/` |
+| HWID spoofer | `/products/the-isle-cheats/hwid-spoofer/` |
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buymarathoncheats.com` if it is not already there.
-2. Under **Sitemaps**, submit: `https://buymarathoncheats.com/sitemap-index.xml`
-3. Confirm the sitemap reports success (no “couldn’t fetch” errors).
-
-## After deploy
-
-1. Use **URL Inspection** on the homepage and any changed product or blog URLs.
-2. Request indexing for pages whose title or meta description changed in `src/config/pageSeo.ts`.
-3. Recheck **Coverage** / **Pages** for soft 404s after route renames.
-
-## Query → page cheat sheet
-
-| Intent | Primary URL |
-|--------|-------------|
-| fc 27 cheats, fc 27 hacks | `/` |
-| elite suite | `/products/marathon-cheats/elite/` |
-| hwid, skin unlock | `/products/marathon-cheats/utilities/` |
-| setup / patch day | `/blog/` |
-| FAQ | `/faq/` |
-
-Edit titles and descriptions in `src/config/pageSeo.ts` once Search Console shows real impressions.
+Legacy BF6-era URLs 301 to Isle routes via `public/_redirects`; no Marathon product URLs are published.

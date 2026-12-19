@@ -1,7 +1,7 @@
 import type { IconName } from '../components/icons/types';
 
 export const featureIcons: Record<string, IconName> = {
-  'Aimbot / Soft Aim': 'featureAimbot',
+  'Combat assist / Bite assist': 'featureaimbot',
   'Player ESP': 'featureEsp',
   'Vehicle & player ESP': 'featureMapOverlay',
   'Aim Assist': 'stepCrosshair',
@@ -56,7 +56,7 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'mapOverlayOnline', label: 'Map Overlay Online' },
   { icon: 'seasonBuild', label: 'Season Build' },
   { icon: 'undetected', label: 'Online' },
-  { icon: 'softAim', label: 'Soft Aim Ready' },
+  { icon: 'softAim', label: 'Bite assist Ready' },
   { icon: 'noRecoil', label: 'Aim Assist' },
   { icon: 'streamProof', label: 'Stream Proof' },
   { icon: 'lootEsp', label: 'Loot ESP' },

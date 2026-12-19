@@ -1,6 +1,6 @@
 /**
  * Remove legacy BF6-era blog derivatives from public/ and dist/.
- * Keep current Marathon masters (marathon-*, gallery-*).
+ * Keep current The Isle masters (isle-*, gallery-*).
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,7 @@ const roots = [
   path.resolve('dist/images/blog'),
 ];
 
-const KEEP_PREFIXES = ['marathon-', 'gallery-'];
+const KEEP_PREFIXES = ['isle-', 'gallery-'];
 
 let removed = 0;
 for (const dir of roots) {
@@ -23,4 +23,4 @@ for (const dir of roots) {
   }
 }
 
-console.log(`Pruned ${removed} legacy blog image file(s) (kept marathon-* / gallery-*).`);
+console.log(`Pruned ${removed} legacy blog image file(s) (kept isle-* / gallery-*).`);

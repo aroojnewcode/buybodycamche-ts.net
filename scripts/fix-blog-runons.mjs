@@ -10,11 +10,11 @@ const targets = ['posts.ts', 'keyword-posts.ts', 'feature-guide-posts.ts'];
 
 const REPLACEMENTS = [
   ['not single-player trainer codes A private', 'not single-player trainer codes. A private'],
-  ['enemy soldier markers soft aim', 'enemy markers, soft aim'],
-  ['Marathon Spawn room at Arcade with squad', 'Marathon squad spawn with overlay markers'],
+  ['enemy soldier markers bite assist', 'enemy markers, bite assist'],
+  ['The Isle Spawn room at Arcade with squad', 'The Isle squad spawn with overlay markers'],
   ['in your favor That is', 'in your favor. That is'],
   ['honest answer But the', 'honest answer. But the'],
-  ['soft aim It plots', 'soft aim. It plots'],
+  ['bite assist It plots', 'bite assist. It plots'],
   ['through walls.', 'through walls.'],
   ['software not single-player', 'software, not single-player'],
   ['cosmetic helpers That is', 'cosmetic helpers. That is'],

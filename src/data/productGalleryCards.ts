@@ -7,45 +7,45 @@ export interface ProductGalleryCard {
   points: string[];
 }
 
-/** In-raid flip cards on the products hub — marathon-gallery masters only. */
+/** In-raid flip cards on the products hub — feature-focused copy only. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'marathon-aimbot',
-    title: 'Marathon Pro — soft aim & ADS lock',
-    image: '/images/blog/marathon-gallery-1.webp',
-    imageAlt: 'Marathon aimbot gameplay with soft aim FOV circle and crosshair assist on PC',
-    tag: 'Aimbot',
+    id: 'isle-combat-assist',
+    title: 'Bite assist and soft aim',
+    image: '/images/blog/isle-gallery-1.webp',
+    imageAlt: 'The Isle in-raid screenshot with cheat overlay isle1',
+    tag: 'Aim',
     points: [
-      'Bone select: head, chest, or closest runner in your FOV ring',
-      'Smoothing and ADS-aware pull so flicks still look like you',
-      'Snaplines and visibility checks before the assist commits',
-      'Ships on Pro — stacks with every Lite ESP module',
+      'Smoothing for carnivore bites and ambush fights, not snap-heavy pulls',
+      'FOV ring and bone pick so you choose head, body, or nearest threat',
+      'Visibility checks before the assist commits on Evrima and community servers',
+      'Tune strength in the portal and save profiles per dino you main',
     ],
   },
   {
-    id: 'marathon-wallhack',
-    title: 'Marathon Lite — player wallhack ESP',
-    image: '/images/blog/marathon-gallery-2.webp',
-    imageAlt: 'Marathon wallhack ESP with player boxes and distance through cover',
-    tag: 'Wallhack',
+    id: 'isle-esp',
+    title: 'Player and dino ESP',
+    image: '/images/blog/isle-gallery-2.webp',
+    imageAlt: 'The Isle in-raid gameplay with ESP markers isle2',
+    tag: 'Vision',
     points: [
-      'Runner boxes, names, and distance through doors and vertical play',
-      'Health and shield readouts before you swing a corner',
-      'Team filters so you do not paint friendlies in a squad extract',
-      'Lite tier — ESP and map overlay without aim automation',
+      'Boxes, names, distance, and growth readouts through brush and slopes',
+      'Stamina and bleed cues when you are deciding whether to commit to a fight',
+      'Filters for herd mates vs unknown subs so nesting nights stay readable',
+      'Map overlay and 2D radar when you want space without crowding the screen',
     ],
   },
   {
-    id: 'marathon-ads-aim',
-    title: 'Marathon Pro — down-sight aim assist',
-    image: '/images/blog/marathon-gallery-3.webp',
-    imageAlt: 'Marathon down-sight aimbot with overlay HUD while aiming in',
-    tag: 'Soft aim ADS',
+    id: 'isle-world-esp',
+    title: 'World calls and map read',
+    image: '/images/blog/isle-gallery-3.webp',
+    imageAlt: 'The Isle in-raid combat with overlay HUD isle3',
+    tag: 'Survival',
     points: [
-      'Assist tightens when you ADS — tuned for rifle and DMR fights',
-      'Separate strength for hip-fire vs sighted fire in the portal',
-      'FOV cone limits how far off-center the pull can start',
-      'Pair with wallhack ESP on Pro for entry and exit duels',
+      'Water, carcass, and plant markers when you are growing herb or carn paths',
+      'Distance rings on the overlay so you spot flanks before you leave cover',
+      'Optional web radar on a phone or second monitor for a clean main display',
+      'Stream-proof overlay so recordings stay normal if you clip or stream',
     ],
   },
 ];

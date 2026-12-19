@@ -64,7 +64,7 @@ export const colorPickerValueInputLayout = tv({
 });
 
 export const colorPickerArea = tv({
-  base: "group/color-picker-area border-outline relative h-(--sw-color-picker-area-height) min-h-32 w-full shrink-0 cursor-crosshair touch-none rounded-md border [&>[data-slot=color-picker-area-background]]:inset-0 [&>[data-slot=color-picker-area-background]]:size-full [&>[data-slot=color-picker-area-background]]:rounded-[7px]",
+  base: "group/color-picker-area border-outline relative h-(--sw-color-picker-area-height) min-h-32 w-full shrink-0 cursor-camera touch-none rounded-md border [&>[data-slot=color-picker-area-background]]:inset-0 [&>[data-slot=color-picker-area-background]]:size-full [&>[data-slot=color-picker-area-background]]:rounded-[7px]",
 });
 
 export const colorPickerAreaThumb = tv({

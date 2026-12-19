@@ -1,1 +1,1104 @@
-import type { Translations } from "./types"; import { PRIMARY_CHECKOUT_PATH } from "../config/checkout"; import { DISCORD_URL, PRODUCT_BASE, SUPPORT_EMAIL } from "../config/site"; const productBase = PRODUCT_BASE; export const en: Translations = { site: { name: "Marathon Cheats", domain: "buymarathoncheats.com", title: "Marathon Cheats | ESP Soft Aim & Spoofer", description: "Buy undetected Marathon cheats on Steam PC—Lite ESP, Pro soft aim, spoofer & utilities. Check loader status after patches, checkout when online.", discord: PRIMARY_CHECKOUT_PATH, }, nav: [ { href: `${productBase}`, label: "Products" }, { href: "/blog/", label: "Blog" }, { href: "/reviews/", label: "Reviews" }, { href: "/forum/", label: "Forum" }, { href: "/faq/", label: "FAQ" }, { href: "/support/", label: "Support" }, ], hero: { status: "Marathon on Steam · Windows PC", eyebrow: "Cheats & tools", title: "Marathon Cheats", heading: "Aimbot, ESP & Wallhack", subtitle: "Buy Windows undetected cheats featuring ESP, movement assistance, and soft aim. Explore additional products like HWID, UGC, and Skin Preview, with Cloud DMA and Spoofer available for separate purchase. Check the latest game status after every update and buy when your selected product is online.", ctaPrimary: "Get access", ctaPrimaryHref: PRIMARY_CHECKOUT_PATH, ctaDiscord: "Buy hacks", modesLabel: "Where people use it", modes: ["Extraction runs", "PvP zones", "Contracts", "Solo & squad"], metrics: [ { label: "Stream-safe", strong: "Yes" }, { label: "Patch speed", strong: "<24h" }, { label: "Products", strong: "Cheats · Spoofer · UGC" }, { label: "Discord support", strong: "24/7" }, ], }, features: { eyebrow: "Features", title: "What you get with Marathon cheats", subtitle: "ESP, soft aim, loot and extraction markers, farm helpers and utilities. Each product has its own price. You get access after checkout. We update after every major patch.", items: [ { title: "Soft Aim / Aim Assist", subtitle: "Aim help that still looks like you.", desc: "Soft aim and aim assist with target select, smoothing and FOV limits, tuned for matches, ranked queues and quick play on Windows PC.", bullets: [ "Aim assist with smoothing and FOV circle limits", "Soft aim that guides the shot without hard snaps", "Target select: nearest enemy, enemy soldier or open shot", "Profiles for head, chest and body shots by weapon type", "Humanized delay sliders and visibility checks", ], tags: ["Marathon aim assist", "soft aim", "target select"], bento: "sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1", }, { title: "Player ESP", subtitle: "Know who's in the fight.", desc: "Readable player ESP that stays clean in dense shootouts, ambushes and long-range duels.", bullets: [ "Boxes, names, team tags and distance", "Health, stamina and vehicle state", "Party and hostile filters", ], tags: ["Marathon esp", "player esp", "opponent markers"], bento: "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1", }, { title: "Radar overlay", subtitle: "Map info before you commit.", desc: "Track players, enemies and objectives so you commit with full map awareness in matches and team fights.", bullets: [ "Player and hostile positions on the minimap", "Flank routes and ambush markers", "Party and bounty alerts", ], tags: ["radar overlay", "map esp", "minimap"], bento: "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-2", }, { title: "Aim assist tuning", subtitle: "Clutch shots without panic flicks.", desc: "Timing and placement helpers with per-attack profiles, start conservative and tighten as you get comfortable in Competitive and Standard.", bullets: [ "Per-playstyle shot profiles", "Timing and placement sliders", "Mode-aware presets in the portal", ], tags: ["aim assist", "aim helper", "timing assist"], bento: "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-2", }, { title: "Utility Suite", subtitle: "Extras when things get messy.", desc: "Map overlay, skin cosmetics and quality-of-life tools beyond raw ESP and aim assist.", bullets: [ "Map overlay: compact player and opponent markers", "Skin unlock: Preview skins and accessories locally on your client", "Auto-play helpers: Suggested inputs when space opens up", "Stream Proof: Hide overlays from OBS capture", ], tags: ["map overlay", "skin cosmetics", "auto-play"], bento: "sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-3", }, { title: "Objective helpers", subtitle: "Farm smarter, not obvious.", desc: "Speed up quick play economy runs with helpers that stay humanized, so you farm cash and loot routes faster without obvious bot patterns.", bullets: [ "Loot farm route hints for Competitive and events", "Heist / objective farm reminders", "Safe stop when hostiles appear on ESP", "Event-day farm presets", ], tags: ["loot farm", "loot helper", "economy"], bento: "sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-3", }, { title: "Stream Proof", subtitle: "Stream without leaking overlays.", desc: "Keep overlays on your monitor while capture software records a clean game feed.", bullets: [ "OBS and Game Bar safe modes", "Toggle stream proof per module", "Test checklist in portal docs", ], tags: ["obs safe", "stream proof", "capture hide"], bento: "sm:col-span-2 lg:col-span-4 lg:col-start-1 lg:row-start-5", }, { title: "FOV (camera)", subtitle: "Widen the camera a bit.", desc: "Adjust camera field of view for better awareness in tight boxes and wide build-up play.", bullets: [ "Adjustable FOV range", "Quick reset to default FOV", "Pairs with Player ESP and map overlay", ], tags: ["fov hack", "camera fov", "awareness"], bento: "sm:col-span-2 lg:col-span-4 lg:col-start-5 lg:row-start-5", }, { title: "Cloud Config & Updates", subtitle: "Built for patch days.", desc: "Same presets on every PC, portal updates track Marathon patches and Marathon anti-cheat update days.", bullets: [ "Cloud backup for slider profiles", "Loader push within hours of patches", "Discord #status for build notes", ], tags: ["cloud sync", "auto update", "presets"], bento: "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-5", }, ], }, whyUs: { eyebrow: "Why us", title: "Why buy Marathon Cheats here—patches, not empty promises", subtitle: "Most Marathon cheat shops ship stale loaders, obvious aim assist, and ticket bots. We built buymarathoncheats.com around patch-day delivery, humanized soft aim, and real Discord support.", usLabel: "Marathon Cheats", otherLabel: "Typical provider", rows: [ { title: "Patch-day loader updates", desc: "patch-aware builds pushed within hours of Marathon updates, check Discord #status before you queue a match.", }, { title: "Humanized aim & delays", desc: "Smoothing, FOV limits and conservative defaults mimic real player timing, not instant snaps that get you reported and banned.", }, { title: "Real Discord support", desc: "Open a ticket for loader setup, configs and HWID resets, real staff, not copy-paste FAQ replies.", }, { title: "External loader + stream proof", desc: "Overlay suite with OBS-safe modes, no risky DLL injection into the Marathon process like legacy providers still sell.", }, { title: "Cloud preset sync", desc: "Aim assist, ESP and per-mode profiles backup to the portal, same sliders on any PC without rebuilding from scratch.", }, { title: "HWID reset & license moves", desc: "HWID clears and machine transfers handled through Discord tickets, most providers lock one rig or charge for every swap.", }, ], metrics: [ { value: "<24h", title: "Patch turnaround", desc: "Average time to ship a loader build after major Marathon or Marathon anti-cheat changes.", }, { value: "24/7", title: "Discord support", desc: "Open a ticket for setup, configs and account issues.", }, { value: "600+", title: "Active users", desc: "Marathon PC players running ESP, aim assist and utilities from buymarathoncheats.com.", }, ], }, setup: { eyebrow: "Quick start", title: "Up and running in a few minutes", intro: "Most buyers are loaded in under ten minutes: checkout, install, tune, play. If something breaks, Discord support will walk you through it.", steps: [ { step: "01", title: "Choose your access", desc: "Pay, and your key shows up in the member panel right away—no waiting on someone to approve it by hand.", linkLabel: "Instant key delivery", href: productBase, }, { step: "02", title: "Run the loader", desc: "Download the encrypted loader, paste your key, and let the guided installer verify your environment. Confirm the status line after every Marathon patch.", linkLabel: "Guided, 60-second install", href: "/blog/use-codes/", }, { step: "03", title: "Tune & take over", desc: "Open the in-game overlay, load a preset or fine-tune sliders for your mode, and step on the map with a controlled, quiet edge.", linkLabel: "Your settings, your style", href: "/#features", }, ], }, compatibility: { eyebrow: "Platform support", title: "Runs on your PC", subtitle: "Glance at status before you launch—especially right after a Bungie update.", items: [ "Windows 10 & 11", "Steam on Windows PC", "Marathon client", "Marathon anti-cheat", "Auto updater", "Config cloud sync", "Discord support", "HWID reset", "External loader", ], }, cheats: { eyebrow: "Cheat tiers", title: "Lite & Pro", subtitle: "Lite is ESP and map overlay. Pro adds soft aim on top. Check status before every session—seriously.", viewAll: "Shop tiers & utilities", explore: "Get access", items: [ { badge: "Entry", tier: "Awareness", name: "Lite", title: "Buy Marathon Lite Hacks, ESP & Map Overlay", desc: "Lite tier covers player ESP, opponent markers, minimap overlay and FOV camera for matches, ranked queues, quick play, no aim assist.", features: [ "Player ESP", "Opponent & lane markers", "Map overlay", "FOV (camera)", "Stream-proof mode", "Cloud configs", ], more: 14, href: `${productBase}lite/`, variant: "essential", }, { badge: "Most popular", tier: "Aim Assist", name: "Pro", title: "Buy Marathon Pro Hacks, Soft Aim & Aim Assist", desc: "Pro tier adds soft aim, aim assist and attack profiles on top of every Lite ESP and map overlay module for Windows PC.", features: [ "All Lite ESP modules", "Soft Aim / Aim Assist", "Aim tuning", "Target selector", "Playstyle profiles", "Smoothing presets", ], more: 28, href: `${productBase}pro/`, variant: "popular", }, ], }, products: { eyebrow: "Products", title: "Buy Marathon cheats Lite, Pro & Utilities", heading: "ESP, aim, utilities", titleAccent: "for Steam on Windows PC", subtitle: "Tiers and utilities on one page. Check status, then open the card that matches what you need.", viewAll: "Shop all products", get: "Get access", explore: "Get access", items: [ { badge: "Available", category: "System utility", title: "Buy Marathon HWID Spoofer, Reset After Game Ban", subtitle: "HWID spoofer for Steam on Windows PC after a Marathon anti-cheat hardware flag", desc: "This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after Marathon anti-cheat flags your machine, portal setup included before you relaunch Marathon.", features: [ "Spoofer & cleanup tools", "Serial profile rotation", "Compatibility scan", "Post-spoof verification", ], more: 9, href: `${productBase}hwid-spoofer/`, }, { badge: "Available", category: "Account recovery", title: "Buy Marathon UGC Unban Tools, Account Recovery", subtitle: "Appeals for restricted Marathon accounts", desc: "Buy Marathon UGC recovery tools for Steam on Windows PC holds, Marathon anti-cheat bans and online mode restrictions, custom appeal workflows, case docs and status tracking.", features: [ "Custom appeal workflows", "Dispute automation", "Case documentation", "Status tracking dashboard", ], more: 6, href: `${productBase}ugc/`, }, { badge: "Available", category: "Cosmetic utility", title: "Buy Marathon Skin Changer, Local Cosmetic Preview", subtitle: "Preview skins and cosmetics on your client", desc: "Skin changer for Marathon: browse skins, accessories and loadouts locally without editing your Steam on Windows PC inventory. Standalone checkout.", features: [ "Skin swap & catalog search", "Accessory & emote preview", "Favorites & loadout export", "Client-only cosmetic preview", ], more: 5, href: `${productBase}unlock-all/`, }, ], }, blog: { eyebrow: "Blog", title: "Buyer guides", subtitle: "Tiers, setup, patch days, HWID—read a post or two before you checkout.", latestTitle: "Guides", latestTitleAccent: "ESP, aim & utilities", latestSubtitle: "How-tos we update when patches or tickets surface something new.", filterAll: "All articles", sortLabel: "Sort by", sortNewest: "Newest first", sortOldest: "Oldest first", sortShortRead: "Shortest read", sortLongRead: "Longest read", emptyFilter: "No articles match this filter.", viewAll: "Browse buy guides", read: "Read & buy", items: [ { tag: "Features", title: "Marathon Map Overlay: Zoom, Distance Rings & FOV Cone", slug: "map-overlay", image: "/images/blog/marathon-shot-1.webp", desc: "How Marathon map overlay works, zoom, distance rings, FOV cone and entity tracking, versus on-screen ESP boxes and aimbot.", date: "Nov 11, 2026", readTime: "7 min read", }, { tag: "Features", title: "Marathon Cheats Product Guide: Modules and Utilities", slug: "loot", image: "/images/blog/marathon-shot-2.webp", desc: "Lite vs Pro vs utilities - who each Marathon hack module is for before checkout.", date: "Dec 10, 2026", readTime: "9 min read", }, { tag: "Features", title: "Marathon ESP Settings: Boxes, Skeletons, Snaplines and Colors Explained", slug: "vehicles", image: "/images/blog/marathon-shot-3.webp", desc: "Readable ESP settings for Ranked - boxes, skeletons, snaplines and team colors without screen clutter.", date: "Dec 10, 2026", readTime: "8 min read", }, { tag: "Features", title: "Marathon Overlay Tips: ESP Distance and Tuning", slug: "cameras", image: "/images/blog/marathon-shot-2.webp", desc: "Draw distance, zoom and FOV cone tips for Marathon ESP overlays on Steam on Windows PC.", date: "Dec 10, 2026", readTime: "7 min read", }, { tag: "Features", title: "Marathon No Recoil, No Spread & No Sway Explained", slug: "recoil", image: "/images/blog/marathon-shot-2.webp", desc: "What No Recoil, No Spread and No Sway change on Marathon weapons, and what they are not.", date: "Nov 11, 2026", readTime: "6 min read", }, { tag: "Features", title: "Marathon Target Filters: Tanks, DPS, Supports & objectives", slug: "roles", image: "/images/blog/marathon-shot-2.webp", desc: "Role filters for Tanks, DPS, Supports and objectives, plus Ignore Dead, Knocked and In Vehicle.", date: "Nov 11, 2026", readTime: "6 min read", }, { tag: "Guides", title: "Buy Marathon Aimbot Cheats for Ranked", slug: "buy-marathon-aimbot-ranked", image: "/images/blog/marathon-shot-3.webp", desc: "How to buy Pro aimbot for Ranked - status checks, checkout steps and first-match tuning.", date: "Dec 10, 2026", readTime: "8 min read", }, { tag: "Guides", title: "Marathon Dupe Glitch: Duplication Claims vs Reality", slug: "dupe", image: "/images/blog/marathon-shot-1.webp", desc: "Marathon dupe searches, why clips go stale and why loot ESP is not item copying.", date: "Nov 11, 2026", readTime: "5 min read", }, { tag: "Guides", title: "Marathon Free Cheats: Why Paid Access Beats Random Downloads", slug: "free", image: "/images/blog/marathon-shot-6.webp", desc: "Free cheat download risks, malware, fake “safe” files and portal access.", date: "Nov 11, 2026", readTime: "6 min read", }, { tag: "Guides", title: "Marathon Cheats on Steam on Windows PC: Windows, Display Modes & anti-cheat", slug: "steam", image: "/images/blog/marathon-shot-4.webp", desc: "Steam on Windows PC compatibility, Windows 10/11, Borderless/Windowed, Early Access patches and anti-cheat checks.", date: "Nov 11, 2026", readTime: "7 min read", }, { tag: "Guides", title: "Best Marathon Settings: FPS, Sensitivity & Keybinds Guide", slug: "settings", image: "/images/blog/marathon-shot-3.webp", desc: "Find the best Marathon settings for smoother FPS, comfortable sensitivity, clear visuals and smarter keybinds. Set up your game and improve consistently.", date: "Nov 11, 2026", readTime: "12 min read", }, { tag: "Features", title: "Marathon Aimbot: Bones, FOV, Silent Aim and Magic Bullet", slug: "marathon-aimbot-silent-magic-bullet", image: "/images/blog/marathon-shot-2.webp", desc: "How a Marathon aimbot picks bones, FOV, silent aim and magic bullet, plus when to prefer chest locks on SMG, shotgun and pistol fights.", date: "Nov 10, 2026", readTime: "11 min read", }, { tag: "Features", title: "Marathon Loot Aim: Faster Pickups, Farm Helpers and FOV", slug: "marathon-loot-aim", image: "/images/blog/marathon-shot-2.webp", desc: "Loot aim nudges your crosshair toward cash, weapons and loot markers so you clear routes faster, how FOV, silent loot aim and auto-pickup helpers work in matches and team fights.", date: "Nov 10, 2026", readTime: "10 min read", }, { tag: "Features", title: "Marathon ESP and Wallhack: Health, Levels, Skeletons and Upgrades", slug: "marathon-esp-wallhack", image: "/images/blog/marathon-shot-5.webp", desc: "Marathon ESP draws boxes, skeletons, health, loot and bot info through walls, plus loot ESP and a map overlay for matches and quick play.", date: "Nov 10, 2026", readTime: "9 min read", }, { tag: "Guides", title: "Marathon Scripts and Movement Macros Explained", slug: "marathon-movement-macros", image: "/images/blog/marathon-shot-1.webp", desc: "How Marathon script helpers and movement macros work, why perfect timing gets reported, and which toggles to leave off in Competitive.", date: "Nov 10, 2026", readTime: "8 min read", }, { tag: "Guides", title: "Patch Day Checklist for Marathon Cheats", slug: "marathon-patch-day-checklist", image: "/images/blog/marathon-shot-1.webp", desc: "Patch day checklist - status, portal download, presets and when not to launch after Bungie updates.", date: "Dec 10, 2026", readTime: "8 min read", }, { tag: "Guides", title: "Marathon Anti-Cheat: anti-cheat Curse, Reports and What Status Labels Mean", slug: "marathon-anti-cheat-undetected", image: "/images/blog/marathon-shot-4.webp", desc: "DICE’s anti-cheat ban flow, player reports after Early Access, and what status labels mean on buymarathoncheats.com, status labels, patch updates and HWID keys.", date: "Nov 10, 2026", readTime: "8 min read", }, { tag: "Guides", title: "What Are Marathon Cheats? Private Tools for Quick Play & Competitive ranked", slug: "what-are-marathon-cheats", image: "/images/blog/marathon-shot-3.webp", desc: "Marathon hacks are private tools for Marathon, aimbot, player ESP, recoil helpers and a stealth loader built for PvP shootouts and matches.", date: "Nov 9, 2026", readTime: "8 min read", }, { tag: "Features", title: "Marathon Aimbot Cheat Guide: Hitscan, Projectile and Shotgun", slug: "marathon-aimbot-esp-explained", image: "/images/blog/marathon-shot-6.webp", desc: "Tune Marathon aimbot for hitscan, projectile and shotgun heroes - FOV, smoothing and Ranked-safe presets.", date: "Dec 10, 2026", readTime: "10 min read", }, { tag: "Guides", title: "Marathon Cheats, How the Stealth Loader Stays Clean", slug: "undetected-marathon-cheats", image: "/images/blog/marathon-shot-2.webp", desc: "How Marathon hacks stay clean: encrypted memory loader, daily Marathon build monitoring and fast pause when a patch or anti-cheat change looks risky.", date: "Nov 8, 2026", readTime: "7 min read", }, { tag: "Guides", title: "Marathon Cheats for matches, ranked queues & PvP", slug: "marathon-cheats-missions-squad", image: "/images/blog/marathon-shot-5.webp", desc: "Which modes Marathon hacks cover: matches, ranked queues, PvP and Practice, with per-mode presets.", date: "Nov 8, 2026", readTime: "7 min read", }, { tag: "Guides", title: "Are Marathon Cheats Safe? anti-cheat Curse, Reports & Status", slug: "are-marathon-cheats-safe", image: "/images/blog/marathon-shot-1.webp", desc: "Are Marathon hacks safe? platform ban, player reports, and what status labels mean on buymarathoncheats.com, no fake “undetected forever” hype.", date: "Nov 7, 2026", readTime: "7 min read", }, { tag: "Guides", title: "Buy Marathon Cheats vs Console Codes, What Works Online", slug: "cheat-codes", image: "/images/blog/marathon-shot-6.webp", desc: "Offline Practice and trainer tools differ from matches and team fights. See what works in practice and when a private loader with ESP and aim assist is needed.", date: "Aug 20, 2026", readTime: "10 min read", }, { tag: "Guides", title: "Marathon Cheats Setup Tips, From Practice to Live PvP", slug: "console-tips", image: "/images/blog/marathon-shot-4.webp", desc: "Outgrown offline practice? Compare Lite ESP and Pro soft aim for matches and team fights, then checkout when status is online.", date: "Aug 19, 2026", readTime: "6 min read", }, { tag: "Setup", title: "How to Buy & Activate Marathon Cheats After Checkout", slug: "use-codes", image: "/images/blog/marathon-shot-3.webp", desc: "Bought Marathon hacks? Portal login, loader download, conservative presets and first-launch checks so your ESP and aim assist run in matches, ranked queues and quick play.", date: "Aug 18, 2026", readTime: "7 min read", }, { tag: "Features", title: "Marathon Cheats Features, ESP Soft Aim & Utilities", slug: "features", image: "/images/blog/marathon-shot-2.webp", desc: "Feature guide: Player ESP, map overlay, soft aim and FOV by Lite vs Pro - compare modules before checkout.", date: "Aug 18, 2026", readTime: "12 min read", }, { tag: "Guides", title: "Marathon Private Loader vs Offline Trainers, Buy the Right Tool", slug: "console-cmds", image: "/images/blog/marathon-shot-2.webp", desc: "Built-in offline trainers do not carry into online ranked or Competitive. Why buyers choose a private loader with ESP and aim assist, tiers, checkout and portal access.", date: "Aug 17, 2026", readTime: "8 min read", }, { tag: "Guides", title: "Buy Marathon Lite vs Pro Cheats, Which Tier?", slug: "lite-vs-pro", image: "/images/blog/marathon-shot-5.webp", desc: "Lite for ESP and map overlay, Pro for soft aim and aim assist. Compare tiers side by side and buy the Marathon hack tier that fits your game mode and playstyle.", date: "Aug 16, 2026", readTime: "5 min read", }, { tag: "Guides", title: "Marathon Tiers Guide (Lite vs Pro)", slug: "elite", image: "/images/blog/marathon-shot-1.webp", desc: "Elite tier is retired. This page forwards to Lite vs Pro so you know which checkout to open.", date: "Aug 16, 2026", readTime: "7 min read", }, { tag: "Setup", title: "Buy Marathon Aimbot, Soft Aim, Silent Aim & Bones", slug: "aimbot", image: "/images/blog/marathon-shot-6.webp", desc: "Soft aim lives on Pro. Set bones, FOV, and smoothing so shots look natural in matches and team fights.", date: "Nov 10, 2026", readTime: "8 min read", }, { tag: "Setup", title: "Buy Marathon ESP & Wallhack, Health, Levels & Map", slug: "esp", image: "/images/blog/marathon-shot-4.webp", desc: "Player ESP and map overlay ship on Lite - filters, distance, and 5v5 ranked colors in plain steps.", date: "Nov 10, 2026", readTime: "7 min read", }, { tag: "Setup", title: "Marathon Aimbot FOV, Tight Circles vs Wide Whips", slug: "fov", image: "/images/blog/marathon-shot-3.webp", desc: "Aimbot FOV sets how far from your crosshair Marathon soft aim searches, why a small circle reads natural and a wide FOV looks like a whip onto a vehicle chase target.", date: "Nov 10, 2026", readTime: "5 min read", }, { tag: "Guides", title: "Buy Marathon Unlock All, Skin & Cosmetic Preview Utility", slug: "skins", image: "/images/blog/marathon-shot-2.webp", desc: "Skin changer checkout for local previews - what you see on your PC vs what teammates see online.", date: "Aug 14, 2026", readTime: "6 min read", }, { tag: "Guides", title: "Marathon Patch Day Checklist Before You Buy Hacks", slug: "patch-day", image: "/images/blog/marathon-shot-2.webp", desc: "Marathon or Marathon anti-cheat patch just dropped? check status, pick the right tier and buy safely, patch-day checklist for checkout and first launch.", date: "Aug 13, 2026", readTime: "5 min read", }, { tag: "Guides", title: "Buy Marathon HWID Spoofer After an Game Ban, Reset Guide", slug: "hwid", image: "/images/blog/marathon-shot-5.webp", desc: "Hardware flagged after a Marathon anti-cheat ban? Buy Marathon HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buymarathoncheats.com.", date: "Aug 13, 2026", readTime: "7 min read", }, { tag: "Guides", title: "Is a Marathon Cheat Subscription Worth It?", slug: "buy-guide", image: "/images/blog/marathon-shot-1.webp", desc: "Status check, tier pick, secure checkout, portal login, and first test session - written for first-time buyers.", date: "Aug 12, 2026", readTime: "5 min read", }, { tag: "Setup", title: "Marathon Aimbot Bones, Head vs Chest by Weapon", slug: "bones", image: "/images/blog/marathon-shot-6.webp", desc: "Bone select for Marathon aimbot, when SMG, shotgun and pistol fights favor chest locks over head locks, and how to save per-weapon profiles on Pro.", date: "Nov 10, 2026", readTime: "6 min read", }, { tag: "Guides", title: "Marathon anti-cheat Errors vs Buying Marathon UGC or HWID Help", slug: "eac-error", image: "/images/blog/marathon-shot-4.webp", desc: "An Steam on Windows PC or Marathon anti-cheat launch error is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Marathon hacks.", date: "Aug 11, 2026", readTime: "6 min read", }, { tag: "Guides", title: "Buy External Marathon Cheats, External Loader Delivery", slug: "external", image: "/images/blog/marathon-shot-3.webp", desc: "Why buyers choose external Marathon hacks: private loader, portal updates and cloud configs. Compare tiers and get access instead of risky free downloads.", date: "Aug 11, 2026", readTime: "7 min read", }, { tag: "Setup", title: "Buy Stream-Proof Marathon Cheats for Creators, OBS Safe Overlay", slug: "stream-proof", image: "/images/blog/marathon-shot-2.webp", desc: "Stream Proof hides your ESP and aim-assist overlay from OBS and Game Bar. Included on every tier, compare Marathon hacks for creators and get access.", date: "Aug 10, 2026", readTime: "5 min read", }, ], }, toolkit: { eyebrow: "The full toolkit", title: "What you actually get", subtitle: "Built for Marathon on Steam. Keep Lite ESP calm on casual runs; crank smoothing only when you're pushing sweaty lobbies.", categories: [ { id: "gameplay", title: "Combat & aim", features: [ { title: "Humanized soft aim", desc: "Light pull on hitscan and projectile heroes. Creep strength up slowly so your flicks still look like you in 5v5." }, { title: "Trigger discipline", desc: "Fires only when your crosshair actually sits on a hitbox. Nice on marksman, assault, and assault rifle without going full lock." }, { title: "Recoil & spread tuning", desc: "Per-class sway and bloom helpers for sustained fire instead of maxing everything during a team fight." }, { title: "Silent vs snap modes", desc: "Keep motion soft for ranked streams; snap stays buried for offline/custom drills only." } ] }, { id: "vision", title: "Vision & ESP", features: [ { title: "Player ESP boxes", desc: "Enemy and ally outlines with distance and role tags through walls—readable during ult dumps and brawls." }, { title: "Ultimate & cooldown radar", desc: "Track who has fight-winning ults ready before you hard-commit into a choke." }, { title: "Health pack timers", desc: "See respawn countdowns on key kits so you do not feed into a one-sided peel fight." }, { title: "Defense Matrix & deny alerts", desc: "Get a heads-up when a engineer vehicle or combat medic can erase your burst—adjust aim before you dump mag." } ] }, { id: "match", title: "Match & objective intel", features: [ { title: "Conquest & objectives progress", desc: "Objective distance and contest state without staring at the UI during overtime scrambles." }, { title: "Replay-style killfeed hints", desc: "Optional on-screen cues when trades swing—helps you rotate before a full stagger snowballs." }, { title: "Spawn & route overlay", desc: "Light map lines for flanks and health routes on push and hybrid maps." }, { title: "Role pressure warnings", desc: "Highlights when a dive pair or sniper lane is likely to touch your backline next." } ] }, { id: "spoofers", title: "Spoofers & recovery", features: [ { title: "HWID spoofer", desc: "Rotate disk, MAC, and GPU IDs after a DICE hardware flag—separate utility checkout from Lite and Pro." }, { title: "UGC appeals", desc: "Structured Steam on Windows PC and account recovery flows when restrictions need documentation." }, { title: "Cloud DMA path", desc: "Marathon DMA aimbot and ESP on a second-PC setup—separate purchase from external Lite and Pro." }, { title: "Status-first buying", desc: "Check undetected status on buymarathoncheats.com after a patch—not a ban-proof promise." } ] }, { id: "profiles", title: "Configs & loader", features: [ { title: "Cloud configs", desc: "Save Quick Play, Competitive, and workshop presets; sync through the buyer portal." }, { title: "Hero-specific presets", desc: "Swap sensitivity, FOV, and ESP caps per role without rebuilding from scratch every session." }, { title: "Loader & portal updates", desc: "Download from the official portal only; builds ship with patch notes in Support." }, { title: "Session fingerprint limits", desc: "Humanized timing options aimed at fewer spikes when you alt-tab or recover from desync." } ] }, { id: "qol", title: "Quality of life", features: [ { title: "Skin changer preview", desc: "Preview weapon and hero cosmetics locally—separate utility checkout from combat tiers." }, { title: "Training bot drills", desc: "Workshop-friendly overlays for flick and tracking warmups before you queue ranked." }, { title: "Alt-tab & session stability", desc: "Options aimed at fewer disconnects when you swap monitors or tab back after a crash." }, { title: "Low-UI clutter mode", desc: "Hide nonessential HUD cues so Competitive stays readable on smaller displays." } ] } ] }, workflow: { eyebrow: "How it works", badge: "4 steps", titleBefore: "Status to", titleHighlight: "saved preset", subtitle: "Pay once, save your sliders, load them next time. That's basically the loop.", ctaLabel: "Get access", ctaHref: PRIMARY_CHECKOUT_PATH, ctaSecondary: "Read the FAQ", ctaSecondaryHref: "/faq/", items: [ { num: "01", phase: "Before purchase", title: "Check Steam on Windows PC Early Access build status", desc: "Hit the status page before you pay or open the loader.", }, { num: "02", phase: "Checkout", title: "Choose your tier", desc: "Lite if you mostly want ESP; Pro if you want soft aim too. Pick what you will actually use.", }, { num: "03", phase: "Loader", title: "Launch and tune it", desc: "Download from the portal, enable modules, and tune smoothing in the Practice or bot matches.", }, { num: "04", phase: "In-game", title: "Save your profile", desc: "When settings feel right, save matches and team fights presets to the cloud.", }, ], }, fieldNotes: { eyebrow: "Field notes", title: "How we actually run this", items: [ { num: "01", title: "Patch days", desc: "We post in Discord and the portal when builds are up or down. Peek there before you queue.", }, { num: "02", title: "Start calm", desc: "Use mild ESP and smoothing first. Cranking everything to max is how people eat reports.", }, { num: "03", title: "Discord help", desc: "Loader stuck? Configs weird? Open a ticket—someone on the team will reply, not a macro.", }, ], }, support: { eyebrow: "Support", title: "Marathon Cheats Support", titleAccent: "Loader & Checkout Help", subtitle: "Loader acting up, spoofer questions, or checkout stuck? Open a Discord ticket, or try the cards below if you would rather self-serve.", channels: [ { icon: "navBlog", title: "Setup & guides", desc: "Walkthroughs for ESP, aimbot, loader setup, patch days, and utilities, read before you open a ticket.", linkLabel: "Setup & guides", href: "/blog/", }, { icon: "navFaq", title: "Pre-purchase FAQ", desc: "Tier differences, ban risk, Windows requirements, and what happens after you buy, before you open a ticket.", linkLabel: "Read FAQ", href: "/faq/", }, { icon: "package", title: "Products & tiers", desc: "Compare Lite, Pro, skin cosmetics, HWID spoofer and UGC - module lists, screenshots, and checkout.", linkLabel: "Browse products", href: productBase, }, { icon: "navProducts", title: "Before you buy", desc: "Compare tiers, checkout steps, ban risk, and what lands in your portal after payment.", linkLabel: "Before you buy", href: "/blog/buy-guide/", }, ], ticketTitle: "Include in your Discord ticket", ticketItems: [ { title: "Order ID", desc: "Your checkout order ID from the purchase confirmation.", }, { title: "Issue type", desc: "Loader, HWID Spoofer, skin cosmetics, or account access, say which one.", }, { title: "Error screenshot", desc: "Exact error text or a screenshot from the loader or game.", }, ], }, faq: { eyebrow: "FAQ", title: "Marathon Cheats FAQ", titleAccent: "Buy, Setup & Ban Risk", subtitle: "Straight answers on tiers, ban risk, Windows setup, and what hits your portal after you pay.", items: [ { num: "01", q: "Where do I check if Marathon hacks are online?", a: "Open the live status page at /status/ and the Discord #status channel. Always check after a Marathon patch or a Marathon anti-cheat update.", }, { num: "02", q: "What happens after I buy?", a: "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching Marathon.", }, { num: "03", q: "Can I get banned using third-party Marathon hacks?", a: "Yes, any modification carries risk. Marathon anti-cheat, DICE and online matchmaking keep evolving detection and reports. Read current status and accept the risk before use.", }, { num: "04", q: "Which platforms are supported?", a: "Marathon via Steam on Windows PC on Windows 10/11 64-bit only. macOS, Linux and consoles are not supported.", }, { num: "05", q: "Can I move my license to a new PC?", a: "Yes, use the HWID reset in your portal or open a Discord ticket. Limits depend on your tier.", }, { num: "06", q: "Where are products and utilities listed?", a: "Marathon Cheats, HWID Spoofer and UGC live at buymarathoncheats.com/products/marathon-cheats/ with feature lists and checkout via our partner.", }, ], }, footer: { tagline: "Marathon ESP, soft aim, and utilities for Windows Steam on Windows PC - buymarathoncheats.com", explore: "Shop", exploreLinks: [ { href: "/", label: "What you can buy", ariaLabel: "Features", scrollTarget: "features", }, { href: "/products/marathon-cheats/pro/", label: "Buy Marathon hacks", ariaLabel: "Marathon hacks", }, { href: "/products/marathon-cheats/", label: "Shop all products", ariaLabel: "Products", }, { href: "/reviews/", label: "Buyer reviews", ariaLabel: "Reviews" }, { href: "/blog/", label: "Buy guides & tier tips", ariaLabel: "Blog" }, { href: "/faq/", label: "Pre-purchase FAQ", ariaLabel: "FAQ" }, ], support: "Support", legal: "Legal", privacy: "Privacy Policy", terms: "Terms & Conditions", about: "About", }, legalPages: { about: { title: "About Marathon Cheats, Marathon Cheats Store", description: "Meet the team behind buymarathoncheats.com, buy Marathon hacks with ESP, soft aim and Windows utilities, plus patch-day updates and Discord help after checkout.", sections: [ { heading: "Who we are", paragraphs: [ "Marathon Cheats (buymarathoncheats.com) is a buyer-focused storefront for Marathon hacks on Steam on Windows PC. We publish tier comparisons, setup guides, and honest risk notes so you know what you are purchasing before checkout, not vague marketing copy.", "Editorial guides are written and updated by the Editorial team team after each major Marathon or Marathon anti-cheat patch cycle. Every blog post shows a “Last verified” date so you can see when the recommendations were last checked against the status line.", "We are not DICE and we are not affiliated with DICE, Steam on Windows PC, or Marathon anti-cheat. Marathon is a trademark of DICE. Product names on this site describe software categories (ESP, aim assist, utilities), not official game features.", ], }, { heading: "Editorial team", paragraphs: [ "Jordan Hale, Editorial lead. Owns buy-guide accuracy, SERP intent mapping (one primary URL per search), and the “Last verified” cadence after Marathon or anti-cheat patches.", "Sam Rivera, Product & status editor. Cross-checks module lists on Lite, Pro, HWID and UGC pages against the operator portal and updates the homepage status banner language when builds flip Online, Updating, or Offline.", "Corrections and byline questions: open a Discord ticket from the Support page with the article URL, Marathon build, and a screenshot. Public corrections policy is in the next section.", ], }, { heading: "How we verify live status", paragraphs: [ "The homepage status banner is the source of truth for Cheats, HWID Spoofer and UGC. Labels such as Online, Updating or Offline are set by operators after loader checks against the current Steam on Windows PC Marathon build and Marathon anti-cheat revisions, not by automatic marketing claims.", "When status flips to Updating or Offline, we pause Get access recommendations in Discord #status and ask buyers to wait for a portal rebuild. Blog “Last verified” dates are refreshed after those checks so guides do not outrun the live loader.", "Online never means risk-free. It means our current private build is shipping for the listed status window. Player reports, capture clips and future anti-cheat changes can still lead to bans.", ], }, { heading: "Editorial standards & corrections", paragraphs: [ "Editorial team maintains buy guides, feature explainers and myth pages (money glitch, dupe, free downloads). We prefer primary URLs on buymarathoncheats.com, product pages for shopping and blog posts for how-to, and we consolidate thin or duplicate paths with 301 redirects.", "If a guide is wrong after a patch, open a Discord ticket with the article URL, Marathon build and a screenshot. We correct factual errors, outdated module lists and broken internal links; we do not rewrite history to hide risk language.", "Material corrections are noted on the article (“Last verified” date) and, when needed, summarized in Discord #status. We do not publish FAQPage or HowTo rich-result schema on commercial pages, structured data stays JSON-LD for Organization, WebSite, Product, BlogPosting and breadcrumbs with on-domain canonical URLs.", ], }, { heading: "What we sell", paragraphs: [ "Live catalog: Lite and Pro Marathon hacks (ESP, soft aim, map overlay), Skin Changer for local cosmetic preview, HWID Spoofer after hardware flags, and UGC for structured Steam on Windows PC / account appeals.", "Compare HWID vs UGC on the utilities page before you buy a recovery tool. See the skins guide for skin changer limits.", "Every listing links to checkout through our payment partner. After purchase, your operator portal provides the loader, setup guide, and config library for the product you bought.", ], }, { heading: "How buying works", paragraphs: [ "Use Get access on the homepage or product page to open checkout. You will complete payment on our partner checkout, then receive portal access for downloads. Keep your order confirmation email, support tickets ask for that order ID.", "Not sure what to pick? Start with the buy guide, the features map, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups in matches and team fights (ESP tuning, stream-proof overlays, spoofer workflows).", "We do not sell loader files through Discord DMs or random download links. Only use files from your portal after checkout.", ], }, { heading: "How we update after Marathon patches", paragraphs: [ "Marathon patch days and Marathon anti-cheat updates can disable modules until a new build ships. We post status on the homepage banner and in Discord #status when builds are online, testing, or offline.", "Pro buyers get faster patch turnaround when slots are available. If the banner shows offline, do not launch modules, wait for the updated loader and read the Marathon patch day checklist on the blog before rejoining online modes.", "Blog posts cover post-patch workflows: checking status, downloading the latest loader, loading conservative presets, and when HWID Spoofer or UGC help applies after a ban.", ], }, { heading: "Proof and self-serve answers", paragraphs: [ "The FAQ answers tier differences, ban risk, Windows/Steam on Windows PC/Steam on Windows PC requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim-assist smoothing, and utility choice, search there before opening a ticket.", "Product pages include gameplay screenshots updated for current patches. Reviews are labeled by product (Lite, Pro, HWID Spoofer, UGC, skin cosmetics) so you can read feedback relevant to your purchase.", ], }, { heading: "Support", paragraphs: [ "Loader errors, HWID Spoofer setup, and checkout questions go through Discord tickets (linked on the Support page). Include your order ID, Windows build, Marathon game mode, and a screenshot of any error text.", "For billing or refund policy questions, read the Terms of Sale first, then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).", ], }, ], }, privacy: { title: "Privacy Policy, Data, Cookies & Checkout", description: "Privacy policy for buymarathoncheats.com: how we handle cookies, analytics, Discord tickets, checkout partners, data retention and your rights as a shopper.", sections: [ { heading: "Scope", paragraphs: [ "This privacy policy covers buymarathoncheats.com, the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your operator portal; those services have their own policies when you leave our domain.", "Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.", ], }, { heading: "Information we collect", paragraphs: [ "When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers, not to build individual advertising profiles on this site.", "If you open a Discord support ticket, we see what you send there: Discord username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.", "We do not ask for your Marathon account password on buymarathoncheats.com. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.", ], }, { heading: "Information we do not sell", paragraphs: [ "We do not sell your personal information to data brokers. Affiliate checkout links may use their own tracking when you complete a purchase on the checkout domain, that processing is governed by the checkout provider’s policy, not this page.", ], }, { heading: "How we use data", paragraphs: [ "Analytics inform content updates: which FAQ topics need expansion, which product pages get the most pre-purchase traffic, and whether mobile readers can load guides quickly.", "Support data is used only to troubleshoot loader issues, utility setup, or order access. Staff may reference your ticket history if you follow up on the same order ID.", ], }, { heading: "Cookies and local storage", paragraphs: [ "Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.", "We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.", "We do not use advertising cookies on buymarathoncheats.com for retargeting across unrelated websites.", ], }, { heading: "Checkout and delivery partners", paragraphs: [ "Clicking Get access opens our checkout partner in the same browser tab to pay and receive portal credentials. Name, email, payment method, and fraud-prevention signals are handled by that provider.", "We may receive confirmation that a purchase completed (for example order ID and product tier) through support workflows you initiate, we do not host the payment form itself.", ], }, { heading: "Security", paragraphs: [ "buymarathoncheats.com is served over HTTPS. Do not send payment details or portal passwords through Discord tickets; use the official checkout and portal only.", ], }, { heading: "Data retention", paragraphs: [ "Analytics retention follows the configuration in Google Analytics when the service is active. Discord ticket content is kept as long as needed to resolve the issue and for reasonable follow-up on the same order.", "You may ask us to delete support messages that are no longer needed after a case is closed, subject to legal or fraud-prevention holds.", ], }, { heading: "Your choices and rights", paragraphs: [ "You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.", "For privacy questions about buymarathoncheats.com or Discord tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.", ], }, { heading: "Children", paragraphs: [ "buymarathoncheats.com is not directed at children under 13, and we do not knowingly collect personal information from children. Marathon is rated for mature audiences; purchasers must comply with Steam on Windows PC, Steam on Windows PC and local age rules.", ], }, ], }, terms: { title: "Marathon Cheats Terms of Sale", description: "Rules for purchasing Marathon hacks licenses on buymarathoncheats.com, delivery, personal use, refunds, Marathon anti-cheat risk and acceptable product use.", sections: [ { heading: "Agreement", paragraphs: [ "Last updated: September 2026. By using buymarathoncheats.com or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.", ], }, { heading: "What you purchase", paragraphs: [ "We sell access to Marathon hack tiers (Lite and Pro) and utility tools (HWID Spoofer, UGC, skin cosmetics / Skin Changer) delivered through a portal and loader for Steam on Windows PC on Windows.", "Feature lists on each product page describe what is included at the time of purchase. Modules can change when Marathon or Marathon anti-cheat updates.", ], }, { heading: "Checkout and delivery", paragraphs: [ "Payment and license delivery run on external checkout pages. buymarathoncheats.com does not process or store payment card numbers.", "After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching Marathon.", ], }, { heading: "License use", paragraphs: [ "Licenses are for your personal use only. Do not share loader files, portal logins, or license keys. HWID and device limits depend on your tier and are enforced in the portal.", ], }, { heading: "Refunds and purchases", paragraphs: [ "All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, Marathon anti-cheat bans, or issues caused by ignoring setup guides or running modules while the status banner shows offline.", "If the product does not work as described on a supported setup, Marathon on Windows 10/11, current loader from the portal, and the status line showing online when you started, open a ticket on our Discord. Include your order ID, Windows version, Marathon client build, and screenshots or exact error text from the loader.", "We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.", ], }, { heading: "Availability and risk", paragraphs: [ "Third-party tools for Marathon can conflict with game updates and Marathon anti-cheat. DICE and online services may take action against accounts. You use this software at your own risk, including possible bans.", "Check the homepage status banner before every session. Do not queue Competitive while modules are offline or misaligned after a patch.", ], }, { heading: "Changes", paragraphs: [ "We may update these terms. The “Last updated” date at the top will change when we do. Continued use of the site after changes means you accept the revised terms.", ], }, { heading: "Support", paragraphs: [ "For terms, billing, or loader questions, join our Discord and open a ticket via the Support page. See also our Privacy Policy for how we handle site data.", ], }, ], }, support: { title: "Marathon Cheats Support", description: "Get Discord support for Marathon loader errors, HWID Spoofer setup and checkout questions at buymarathoncheats.com.", sections: [ { heading: "Before you open a ticket", paragraphs: [ "Check the status line on the homepage and in Discord #status, especially after a Marathon update or Marathon patch. If status is offline, wait for the new build instead of forcing an old loader.", "Download the loader only from your operator portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.", "Have your checkout order ID, Windows version (10 or 11), Marathon client build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.", ], }, { heading: "Loader and in-game issues", paragraphs: [ "Start the loader before Marathon, use the setup guide tier for your purchase, and test in the Practice or bot matches with conservative ESP ranges and aim-assist smoothing.", "If an Steam on Windows PC or Marathon anti-cheat error shows “failed to initialize,” read the Marathon anti-cheat errors guide on the blog first, many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.", "For aim assist or ESP tuning, say which game mode (matches, ranked queues, PvP) and loadout you use. Staff can suggest portal presets; they cannot guarantee ban immunity.", ], }, { heading: "HWID Spoofer and utilities", paragraphs: [ "HWID tickets: note whether you are on a fresh Steam on Windows PC account, if Marathon anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching Marathon.", "UGC tickets: describe ban type (Steam on Windows PC, Marathon anti-cheat, online restriction) and what appeal steps you already tried. UGC tools organize cases, they do not automatically remove bans.", "Skin unlock tickets: confirm you purchased the skin changer utility and whether the issue is preview-only (client-side) versus a loader error.", ], }, { heading: "Checkout and portal access", paragraphs: [ "If payment succeeded but portal access is missing, wait a few minutes and check spam for the order email. Open a ticket with the order ID and the email used at checkout, do not share card numbers in Discord.", "Wrong tier purchased? Ask in a ticket before rebuying; staff may advise upgrade paths through the portal when available.", "Refund requests must match the criteria in our Terms of Sale (fault on our side on a supported setup with status online). Change-of-mind or ban-related refunds are not offered.", ], }, { heading: "Buying help (pre-purchase)", paragraphs: [ "Compare Lite and Pro on the products hub, read Lite vs Pro and the features guide, or search the FAQ for tier and ban-risk questions. Reviews on /reviews/ are grouped by product for Lite, Pro, spoofer, and UGC feedback.", "Utility shoppers: use the utilities comparison table for HWID Spoofer vs UGC vs skin cosmetics, then open the product page for screenshots and requirements before Get access.", ], }, { heading: "What to expect from support", paragraphs: [ "Tickets are answered in Discord when staff are online, peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.", "We do not provide ban guarantees, account unbans, or instructions to evade DICE / Marathon rules. We help with loader delivery, setup, and product behavior described on buymarathoncheats.com.", ], }, ], }, }, ui: { skipLink: "Skip to main content", browseCheats: "Get access", browseCheatsMobile: "Get access", homeAria: "Marathon Cheats home", checkoutAria: "Get access to Marathon Cheats", discordAria: "Join Marathon Cheats on Discord", menuOpen: "Open menu", menuClose: "Close menu", themeLight: "Switch to light mode", themeDark: "Switch to dark mode", }, }; 
+import type { Translations } from './types';
+import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
+import { PRODUCT_BASE } from '../config/site';
+
+const productBase = PRODUCT_BASE;
+
+export const en: Translations = {
+  site: {
+    name: 'The Isle Cheats',
+    domain: 'cheats-isle.net',
+    title: 'The Isle Cheats | ESP, bite assist & spoofer',
+    description:
+    'Dino and player ESP, optional bite assist, and utilities for The Isle on Steam PC. Check status after EAC patches, then grab Lite or Pro when we are online.',
+    discord: PRIMARY_CHECKOUT_PATH,
+  },
+  nav: [
+    { href: `${productBase}`, label: 'Products' },
+    { href: '/blog/', label: 'Blog' },
+    { href: '/reviews/', label: 'Reviews' },
+    { href: '/forum/', label: 'Forum' },
+    { href: '/faq/', label: 'FAQ' },
+    { href: '/support/', label: 'Support' },
+  ],
+  hero: {
+    status: 'Loader build is live',
+    eyebrow: '',
+    title: 'The Isle Cheats for PC: ESP, survival intel & Patch Updates',
+    subtitle:
+      'Buy Windows undetected hacks featuring ESP, movement assistance, and soft aim. Explore additional products like HWID, UGC, and Skin Preview, with Cloud DMA and Spoofer available for separate purchase. Check the latest game status after every update and buy when your selected product is online.',
+    ctaPrimary: 'Get access',
+    ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
+    ctaDiscord: 'Shop products',
+    modesLabel: 'The Isle game modes',
+    modes: ['survival', 'community servers', 'hunt', 'Jensen’s Range'],
+    metrics: [
+      { label: 'Stream-safe', strong: 'Yes' },
+      { label: 'Patch speed', strong: '<24h' },
+      { label: 'Access', strong: 'Features · utilities' },
+      { label: 'Live support', strong: '24/7' },
+    ],
+  },
+  features: {
+    eyebrow: 'Features',
+    title: 'What you get with The Isle Cheats',
+    subtitle:
+      'ESP, soft aim, loot and extraction markers, farm helpers and utilities. Each product has its own price. You get access after checkout. We update after every major patch.',
+    items: [
+      {
+        title: 'Script / bite assist',
+        subtitle: 'Help in fights, not obvious snaps.',
+        desc: 'Smoothing, FOV caps, bone priority, and strike timing profiles you tune yourself. Keep it tame on community servers.',
+        bullets: [
+          'Script with smoothing and FOV circle limits',
+          'bite assist that pulls the crosshair without hard snaps',
+          'Target priority: head, chest or nearest bone',
+          'Player profiles for herbivore, carnivore, and apex paths role profiles',
+          'Humanized delay sliders and visibility checks',
+        ],
+        tags: ['The Isle script', 'bite assist', 'movement macro The Isle', 'speed assist The Isle', 'strike timing control macros'],
+        bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1',
+      },
+      {
+        title: 'Player ESP',
+        subtitle: 'See packs before they commit.',
+        desc: 'Player ESP that stays readable in hot zones and endgame caps.',
+        bullets: [
+          'Boxes, skeletons, names and distance',
+          'Health and distance readouts',
+          'Team filters and distance caps',
+        ],
+        tags: ['The Isle esp', 'player esp', 'spawn timer esp', 'loot esp', 'minimap awareness'],
+        bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1',
+      },
+      {
+        title: 'FOB timer & supply ESP',
+        subtitle: 'Know the zone and the loot.',
+        desc: 'Spawn wave timers, ammo crate pings, and loot filters so you are not guessing during redeploy or first cap.',
+        bullets: [
+          'Spawn and objective countdown callouts',
+          'Ammo crate and incap player tags',
+          'Loot filtered by what you actually need',
+        ],
+        tags: ['spawn timer esp', 'loot esp', 'supply crate esp', 'pack rotate', 'zone timer'],
+        bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-2',
+      },
+      {
+        title: 'Recoil control macros / Timing precision',
+        subtitle: 'Keep the beam on target.',
+        desc: 'Recoil help with per-role profiles. Start low and bump up after Jensen’s Range tests.',
+        bullets: ['Per-role strike timing profiles', 'Smoothing you can dial back', 'Saved presets in the portal'],
+        tags: ['growth routes', 'pack awareness', 'carnivore fights', 'herbivore safety', 'pro tier'],
+        bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-2',
+      },
+      {
+        title: 'Utility Suite',
+        subtitle: 'Stuff on top of ESP.',
+        desc: '2D radar, local skin preview, optional triggerbot, and stream-safe toggles.',
+        bullets: [
+          '2D radar for nearby players',
+          'Loadout preview: Preview skins locally on your client',
+          'Trigger Bot: Fire when the crosshair lands on a target',
+          'Stream Proof: Hide overlays from OBS capture',
+        ],
+        tags: ['The Isle radar', '2d radar The Isle', 'radar The Isle', 'skin changer', 'trigger bot'],
+        bento: 'sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-3',
+      },
+      {
+        title: 'Public server presets',
+        subtitle: 'Load, queue, done.',
+        desc: 'Save ESP and aim profiles for invasion and pubs so you are not rebuilding sliders every night.',
+        bullets: [
+          'Per-mode distance and FOV defaults',
+          'Conservative public server starter preset',
+          'Cloud backup in the buyer portal',
+          'Quick reset after patch days',
+        ],
+        tags: ['public-server preset', 'invasion', 'community servers', 'portal config', 'pack presets'],
+        bento: 'sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-3',
+      },
+      {
+        title: 'Stream Proof',
+        subtitle: 'For streamers.',
+        desc: 'Keep overlays on your monitor while capture software records a clean game feed.',
+        bullets: ['OBS and Game Bar safe modes', 'Toggle stream proof per module', 'Test checklist in portal docs'],
+        tags: ['obs safe', 'stream proof', 'capture hide'],
+        bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-1 lg:row-start-5',
+      },
+      {
+        title: 'FOV Hack',
+        subtitle: 'A small bump helps.',
+        desc: 'Widen your field of view for better awareness in close quarters and open-field fights.',
+        bullets: ['Adjustable FOV range', 'Quick reset to default FOV', 'Pairs with Player ESP and radar'],
+        tags: ['fov hack', 'field of view', 'awareness'],
+        bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-5 lg:row-start-5',
+      },
+      {
+        title: 'Cloud Config & Updates',
+        subtitle: 'Same config on every PC.',
+        desc: 'Same presets on every PC. Portal updates follow season patches, client updates, and anti-cheat patch days.',
+        bullets: ['Cloud backup for slider profiles', 'Loader push within hours of patches', 'status channel for build notes'],
+        tags: ['cloud sync', 'auto update', 'presets'],
+        bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-5',
+      },
+    ],
+  },
+  whyUs: {
+    eyebrow: 'Why us',
+    title: 'Why buyers stick with cheats-isle.net',
+    subtitle:
+      'Dead loaders and maxed sliders get people banned. We post status when patches land, ship calm defaults, and reply to tickets with steps that work.',
+    usLabel: 'The Isle Cheats',
+    otherLabel: 'Typical provider',
+    rows: [
+      {
+        title: 'Patch-day loader updates',
+        desc: 'We push builds within hours of The Isle patches. Glance at status before you queue.',
+      },
+      {
+        title: 'Humanized aim & delays',
+        desc: 'Smoothing and FOV caps with defaults that look human, not instant snaps that draw reports.',
+      },
+      {
+        title: 'Real live support',
+        desc: 'Open a ticket for loader setup, configs and HWID resets—real staff, not copy-paste FAQ replies.',
+      },
+      {
+        title: 'External loader + stream proof',
+        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the The Isle process like legacy providers still sell.',
+      },
+      {
+        title: 'Cloud preset sync',
+        desc: 'Weapon, ESP and per-server profiles backup to the portal—same sliders on any PC without rebuilding from scratch.',
+      },
+      {
+        title: 'HWID reset & license moves',
+        desc: 'HWID clears and machine transfers handled through Support tickets—most providers lock one rig or charge for every swap.',
+      },
+    ],
+    metrics: [
+      {
+        value: '<24h',
+        title: 'Patch turnaround',
+        desc: 'Average time to ship a loader build after major The Isle or anti-cheat changes.',
+      },
+      {
+        value: '24/7',
+        title: 'live support',
+        desc: 'Open a ticket for setup, configs and account issues.',
+      },
+      {
+        value: '300+',
+        title: 'Active users',
+        desc: 'The Isle PC players running ESP, aim assist and utilities from cheats-isle.net.',
+      },
+    ],
+  },
+  setup: {
+    eyebrow: 'Setup guide',
+    titleLead: 'From checkout to your first public server session in just',
+    titleHighlight: 'three simple steps',
+    intro:
+      'Checkout, open the portal, grab the loader, load a preset, and jump in. Support is there if something blocks you.',
+    ctaPrimary: 'Get access',
+    ctaSecondary: 'Pre-purchase FAQ',
+    ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
+    ctaSecondaryHref: '/faq/',
+    steps: [
+      {
+        step: 'Step 1',
+        title: 'Unlock portal & download loader',
+        desc: 'Complete checkout, open your portal dashboard, and pull the latest patch loader build for Windows.',
+      },
+      {
+        step: 'Step 2',
+        title: 'Launch & configure modules',
+        desc: 'Run the external loader, import player and ESP presets, and tune aim assist plus overlay sliders.',
+      },
+      {
+        step: 'Step 3',
+        title: 'Verify status & play The Isle',
+        desc: 'Check the live status banner, launch The Isle, and play with cloud-backed profiles saved in the portal.',
+      },
+    ],
+  },
+  compatibility: {
+    eyebrow: 'Platform support',
+    title: 'Runs on your rig.',
+    subtitle: 'Check the live status banner before launching The Isle after updates.',
+    items: ['Windows 10 & 11', 'The Isle', 'Easy Anti-Cheat (EAC) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
+  },
+  cheats: {
+    eyebrow: 'Combat access',
+    title: 'The Isle Cheats: Features, Pricing & Access',
+    subtitle: 'Lite is awareness, Pro adds aim and strike timing help. Check status before you queue.',
+    viewAll: 'Shop all products',
+    explore: 'Get access',
+    items: [
+      {
+        badge: 'Available',
+        tier: 'Lite',
+        name: 'Lite',
+        title: 'The Isle Lite — ESP & Radar for PC',
+        desc: 'Player ESP, spawn timers, radar, and FOV. Info on screen without anything moving your crosshair for you.',
+        features: ['Player & spawn timer ESP', 'Radar overlay', 'FOV hack', 'Stream-proof mode'],
+        more: 18,
+        href: `${productBase}lite/`,
+        variant: 'essential',
+      },
+      {
+        badge: 'Popular',
+        tier: 'Pro',
+        name: 'Pro',
+        title: 'The Isle Pro — ESP, Scripts & Combat Tools',
+        desc: 'Everything in Lite plus bite assist, target priority, and strike timing profiles. The usual pick if you play invasion or pubs most nights.',
+        features: ['All awareness modules', 'Script & bite assist', 'Recoil profiles', 'Target priority'],
+        more: 28,
+        href: `${productBase}pro/`,
+        variant: 'popular',
+      },
+    ],
+  },
+  products: {
+    eyebrow: 'Products',
+    title: 'All The Isle Hack Products & Utilities',
+    subtitle:
+      'Combat tiers plus HWID spoofer, UGC, loadout preview, and Cloud DMA. Each page lists what you get before checkout.',
+    viewAll: 'Shop all products',
+    get: 'Get access',
+    explore: 'Get access',
+    items: [
+      {
+        badge: 'Available',
+        category: 'System utility',
+        title: 'The Isle HWID Spoofer — Reset Hardware After Easy Anti-Cheat (EAC) Ban',
+        subtitle: 'HWID spoofer for PC after a anti-cheat hardware flag',
+        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the The Isle.',
+        features: [
+          'Spoofer & cleanup tools',
+          'Serial profile rotation',
+          'Compatibility scan',
+          'Post-spoof verification',
+          'Portal step-by-step guide',
+        ],
+        more: 8,
+        href: `${productBase}hwid-spoofer/`,
+      },
+      {
+        badge: 'Available',
+        category: 'Account recovery',
+        title: 'The Isle UGC — The Isle Account Recovery',
+        subtitle: 'Appeals for banned The Isle accounts',
+        desc: 'Buy The Isle UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
+        features: [
+          'Custom appeal workflows',
+          'Dispute automation',
+          'Case documentation',
+          'Status tracking dashboard',
+          'Support case review help',
+        ],
+        more: 5,
+        href: `${productBase}ugc/`,
+      },
+      {
+        badge: 'Available',
+        category: 'Cosmetic',
+        title: 'Camouflage & Unlock All — Local Loadout preview',
+        subtitle: 'Camouflage previews and Loadout preview on PC',
+        desc: 'Unlock All with Loadout preview previews cosmetic skins, emotes and rare variants locally—client-side cosmetics without in-game store purchases.',
+        features: [
+          'Cosmetic skin swap',
+          'Clothing & item customizer',
+          'Rare skin preview',
+          'Loadout favorites export',
+          'Pro bundle compatibility',
+        ],
+        more: 6,
+        href: `${productBase}unlock-all/`,
+      },
+      {
+        badge: 'Available',
+        category: 'DMA hardware',
+        title: 'Cloud DMA — Remote DMA Access for PC',
+        subtitle: 'Cloud-hosted DMA box with portal onboarding',
+        desc: 'Remote DMA onboarding with a compatibility scan and portal setup. Sold apart from Lite, Pro, and the other utilities on this site.',
+        features: [
+          'Cloud DMA provisioning',
+          'Portal onboarding checklist',
+          'Hardware compatibility scan',
+          'Latency & status dashboard',
+          'setup help support',
+        ],
+        more: 4,
+        href: `${productBase}cloud-dma/`,
+      },
+    ],
+  },
+  blog: {
+    eyebrow: 'Blog',
+    title: 'The Isle Hack Buy Guides',
+    subtitle: 'Tier picks, ESP tuning, loader setup, and what to do on patch day. Written for buyers, not search bots.',
+    latestTitle: 'Guides for buyers',
+    latestSubtitle: 'Pick a tier, pay safely, and launch the loader without guessing what each module does.',
+    filterAll: 'All articles',
+    sortLabel: 'Sort by',
+    sortNewest: 'Newest first',
+    sortOldest: 'Oldest first',
+    sortShortRead: 'Shortest read',
+    sortLongRead: 'Longest read',
+    emptyFilter: 'No articles match this filter.',
+    viewAll: 'Browse buy guides',
+    read: 'Read & buy',
+    items: [
+      {
+        tag: 'Guides',
+        title: 'The Isle console codes vs live-match loaders',
+        slug: 'cheat-codes',
+        image: '/images/blog/cheat-codes.png',
+        desc: 'Debug codes only work when you host the lobby. Learn what actually runs on live survival and community servers, and when an external loader makes sense.',
+        date: 'Aug 20, 2026',
+        readTime: '10 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'From practice commands to live The Isle ESP & script',
+        slug: 'console-tips',
+        image: '/images/blog/console-tips.png',
+        desc: 'Moving from practice lobbies to community servers? Compare Lite ESP with Pro script options before you buy for live The Isle queues.',
+        date: 'Aug 19, 2026',
+        readTime: '6 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'How to get The Isle cheats working after checkout',
+        slug: 'use-codes',
+        image: '/images/blog/use-codes.png',
+        desc: 'Bought The Isle cheats? Portal login, loader download, conservative presets and first-launch checks so your ESP and script run on live survival matches.',
+        date: 'Aug 18, 2026',
+        readTime: '7 min read',
+      },
+      {
+        tag: 'Features',
+        title: 'Cheat features by product: ESP, script, strike timing control macros & skins',
+        slug: 'features',
+        image: '/images/blog/features.png',
+        desc: 'Which modules ship on Lite, Pro, and each utility. Player ESP, scripts, radar, FOV, and Loadout preview mapped to the right product page.',
+        date: 'Aug 18, 2026',
+        readTime: '12 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Private loader vs debug commands on live The Isle servers',
+        slug: 'console-cmds',
+        image: '/images/blog/console-cmds.png',
+        desc: 'Private match admin tools do not work on servers you do not own. Why buyers choose a private loader with ESP and script—tiers, checkout and portal access.',
+        date: 'Aug 17, 2026',
+        readTime: '8 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'The Isle Lite vs Pro: which tier fits your queues',
+        slug: 'lite-vs-pro',
+        image: '/images/blog/lite-vs-pro.png',
+        desc: 'Lite is ESP and radar. Pro adds script, bite assist, and strike timing control macros. Side-by-side list before you checkout for invasion or community servers.',
+        date: 'Aug 16, 2026',
+        readTime: '5 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'The Isle Pro scripts and strike timing control macros explained',
+        slug: 'script',
+        image: '/images/blog/combat assist.png',
+        desc: 'What bite assist, target priority, and timing profiles do on Pro, and how to tune them without obvious snap aim on live servers.',
+        date: 'Aug 15, 2026',
+        readTime: '6 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'The Isle Lite ESP and radar setup after purchase',
+        slug: 'esp',
+        image: '/images/blog/esp.png',
+        desc: 'Portal download, first preset, and a Jensen’s Range test before community servers. When Lite is enough and when Pro scripts are worth the upgrade.',
+        date: 'Aug 15, 2026',
+        readTime: '5 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'The Isle FOV widen with ESP on Lite and Pro',
+        slug: 'fov',
+        image: '/images/blog/fov.png',
+        desc: 'FOV widening ships on Lite and stays on Pro. How much to push the slider before public server fights start to look unnatural.',
+        date: 'Aug 14, 2026',
+        readTime: '5 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Buy The Isle Loadout preview / Unlock All utility',
+        slug: 'skins',
+        image: '/images/blog/skins.png',
+        desc: 'Buy The Isle Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
+        date: 'Aug 14, 2026',
+        readTime: '6 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Security patch day checklist before checkout',
+        slug: 'security-patch',
+        image: '/images/blog/security-patch.png',
+        desc: 'The Isle or anti-cheat patch just dropped? Check live status, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
+        date: 'Aug 13, 2026',
+        readTime: '5 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Buy The Isle HWID Spoofer after a ban',
+        slug: 'hwid',
+        image: '/images/blog/hwid.png',
+        desc: 'Hardware flagged after a anti-cheat ban? Buy The Isle HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at cheats-isle.net.',
+        date: 'Aug 13, 2026',
+        readTime: '7 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Checkout buy guide: features, pricing, and access (2026)',
+        slug: 'buy-guide',
+        image: '/images/blog/buy-guide.png',
+        desc: 'Step-by-step buy guide: choose your access level, pay at secure checkout and unlock your portal. The 2026 walkthrough from feature pick to first launch.',
+        date: 'Aug 12, 2026',
+        readTime: '5 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'Pro script bone priority and role profiles',
+        slug: 'bones',
+        image: '/images/blog/bones.png',
+        desc: 'Head vs chest priority and per-loadout timing on Pro. Examples for aggressive and conservative public server profiles.',
+        date: 'Aug 12, 2026',
+        readTime: '6 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Security errors vs buying UGC recovery / HWID help',
+        slug: 'security-error',
+        image: '/images/blog/external.png',
+        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to The Isle cheats.',
+        date: 'Aug 11, 2026',
+        readTime: '6 min read',
+      },
+      {
+        tag: 'Guides',
+        title: 'Buy external The Isle cheats: safer loader delivery',
+        slug: 'external',
+        image: '/images/blog/external.png',
+        desc: 'Why buyers choose external The Isle cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
+        date: 'Aug 11, 2026',
+        readTime: '7 min read',
+      },
+      {
+        tag: 'Setup',
+        title: 'Buy stream-proof The Isle cheats for creators',
+        slug: 'stream-proof',
+        image: '/images/blog/stream-proof.png',
+        desc: 'Test OBS and Discord capture before you go live. Stream-proof modes on Lite and Pro for creators who still need overlays on their own screen.',
+        date: 'Aug 10, 2026',
+        readTime: '5 min read',
+      },
+    ],
+  },
+  toolkit: {
+    eyebrow: 'The full toolkit',
+    title: 'What you actually get',
+    subtitle:
+      'Built for The Isle on Steam. Keep Lite ESP calm on herb runs; only dial up bite assist when you are hunting.',
+    categories: [
+      {
+        id: 'gameplay',
+        title: 'Combat & bites',
+        features: [
+          { title: 'Humanized bite assist', desc: 'Light pull during fights. Creep strength up slowly so your turns still look like you.' },
+          { title: 'Strike timing help', desc: 'Timing nudges for ambush windows—not full automation that gets you reported.' },
+          { title: 'Growth route hints', desc: 'Water, salt, and safer paths without staring at the map every five seconds.' },
+        ],
+      },
+      {
+        id: 'vision',
+        title: 'Vision & ESP',
+        features: [
+          { title: 'Player & dino ESP', desc: 'Outlines with distance, species tags, and health readouts you can actually parse.' },
+          { title: 'Nest & water callouts', desc: 'See nests and ponds before you commit to a bad grow route.' },
+          { title: 'Pack filters', desc: 'Tone down clutter when a herd stacks boxes on your screen.' },
+        ],
+      },
+      {
+        id: 'match',
+        title: 'Server intel',
+        features: [
+          { title: 'Map overlay', desc: 'Light radar for flanks and escape lines on official and community servers.' },
+          { title: 'Stream-proof mode', desc: 'Hide overlays from OBS while you keep them on your monitor.' },
+        ],
+      },
+      {
+        id: 'spoofers',
+        title: 'Spoofers & recovery',
+        features: [
+          { title: 'HWID spoofer', desc: 'Hardware ID rotation after an EAC flag—separate checkout from Lite and Pro.' },
+          { title: 'UGC appeals', desc: 'Structured appeal workflows when you need documentation, not magic unbans.' },
+        ],
+      },
+      {
+        id: 'profiles',
+        title: 'Configs & loader',
+        features: [
+          { title: 'Cloud configs', desc: 'Save herbivore, carnivore, and official-server presets; sync through the portal.' },
+          { title: 'Loader updates', desc: 'Download from the portal only—builds ship with patch notes in Support.' },
+        ],
+      },
+      {
+        id: 'qol',
+        title: 'Quality of life',
+        features: [
+          { title: 'Skin preview', desc: 'Browse skins locally—separate utility from combat tiers.' },
+          { title: 'Low-clutter HUD', desc: 'Hide extra cues so smaller monitors stay readable.' },
+        ],
+      },
+    ],
+  },
+  workflow: {
+    eyebrow: 'How it works',
+    badge: '4 easy steps',
+    titleBefore: 'From status check to',
+    titleHighlight: 'saved profile.',
+    subtitle: 'Buy, download, save a profile, play. No mystery steps in between.',
+    ctaLabel: 'Get access',
+    ctaHref: PRIMARY_CHECKOUT_PATH,
+    ctaSecondary: 'Pre-purchase FAQ',
+    ctaSecondaryHref: '/faq/',
+    items: [
+      {
+        num: '01',
+        phase: 'Before purchase',
+        title: 'Check anti-cheat status',
+        desc: 'Read the live banner on cheats-isle.net before you buy or launch.',
+      },
+      {
+        num: '02',
+        phase: 'Checkout',
+        title: 'Choose your access plan',
+        desc: 'Pick the access level that matches how you play.',
+      },
+      {
+        num: '03',
+        phase: 'Loader',
+        title: 'Launch & configure',
+        desc: 'Download from the portal, enable modules, and tune smoothing on a test server.',
+      },
+      {
+        num: '04',
+        phase: 'In-game',
+        title: 'Save your profile',
+        desc: 'When settings feel right, Save public server and rush cap presets to the cloud.',
+      },
+    ],
+  },
+  fieldNotes: {
+    eyebrow: 'Field notes',
+    title: 'Built for how The Isle plays.',
+    items: [
+      { num: '01', title: 'Patch-day ready', desc: 'Patch notes hit Support and the portal before the official blog—check before you queue for a session.' },
+      { num: '02', title: 'Conservative defaults', desc: 'Start with safe smoothing and ESP ranges, then tune up—not the other way around.' },
+      { num: '03', title: 'Real live support', desc: 'Stuck on the loader or player configs? support staff walk you through it—not copy-paste FAQs.' },
+    ],
+  },
+  support: {
+    eyebrow: 'Support',
+    title: 'The Isle Cheats support',
+    subtitle: 'Loader, HWID, checkout and account help.',
+    channels: [
+      {
+        icon: 'navFaq',
+        title: 'FAQ',
+        desc: 'Compatibility, ban risk and setup answers.',
+        linkLabel: 'View FAQ',
+        href: '/faq/',
+      },
+      {
+        icon: 'navProducts',
+        title: 'Products',
+        desc: 'Compare utilities, features, and checkout paths before you buy.',
+        linkLabel: 'View products',
+        href: '/products/the-isle-cheats/',
+      },
+      {
+        icon: 'messageCircle',
+        title: 'Forum',
+        desc: 'Buyer-style threads on ESP tuning, loaders, and patch-day status.',
+        linkLabel: 'Browse forum',
+        href: '/forum/',
+      },
+      {
+        icon: 'navBlog',
+        title: 'Guides',
+        desc: 'Setup walkthroughs, Lite vs Pro comparisons, and patch-day checklists.',
+        linkLabel: 'Browse guides',
+        href: '/blog/',
+      },
+    ],
+    buyingGuide: {
+      howBuyingTitle: 'How buying works',
+      steps: [
+        {
+          num: '01',
+          icon: 'target',
+          title: 'Pick your plan',
+          desc: 'Open a product on the hub, check live status and feature lists, and choose Lite, Pro, or a utility that fits how you play The Isle.',
+        },
+        {
+          num: '02',
+          icon: 'faqAfterBuy',
+          title: 'Pay',
+          desc: 'Enter your email on our partner checkout and pay with the method you prefer. Use the same email you want tied to portal access.',
+        },
+        {
+          num: '03',
+          icon: 'shieldCheck',
+          title: 'Get your portal access',
+          desc: 'After payment confirms, your buyer portal unlocks the loader, setup guide, and configs. Bookmark the order confirmation link.',
+        },
+      ],
+      chooseTitle: 'How to choose a The Isle cheat',
+      chooseParagraphs: [
+        'Compare tiers on the <a href="/products/the-isle-cheats/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
+        'Check <a href="/status/">live status</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after The Isle or anti-cheat patches.',
+        'This support page covers loader delivery and tickets; <a href="/terms/">Terms of Sale</a> explain refunds and license rules. Read the <a href="/blog/buy-guide/">buying guide</a> if your preferred plan shows offline while a new build is in progress.',
+      ],
+    },
+    ticketPlaybook: {
+      eyebrow: 'Ticket playbook',
+      title: 'What to check before a ticket',
+      subtitle:
+        'Staff use this same list. Hit status, loader, utilities, checkout, and tier questions first so your ticket stays short.',
+      tabs: [
+        {
+          id: 'before-ticket',
+          num: '01',
+          label: 'Before you open a ticket',
+          steps: [
+            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a The Isle update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
+            'Have your checkout order ID, Windows version (10 or 11), The Isle build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+          ],
+        },
+        {
+          id: 'loader',
+          num: '02',
+          label: 'Loader and in-game issues',
+          steps: [
+            'Start the loader before The Isle, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
+            'If anti-cheat shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
+            'For script or ESP tuning, say which loadout and server type (hunt, community servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+          ],
+        },
+        {
+          id: 'utilities',
+          num: '03',
+          label: 'HWID Spoofer and utilities',
+          steps: [
+            'For HWID Spoofer: say if you already created a restore point and whether identifiers changed after reboot.',
+            'For UGC recovery: include ban or restriction type, platform notice text, and what you already submitted.',
+            'For Loadout preview or Cloud DMA: specify standalone vs bundled with combat access and your portal onboarding step.',
+          ],
+        },
+        {
+          id: 'checkout',
+          num: '04',
+          label: 'Checkout and portal access',
+          steps: [
+            'Use the payment email that matches checkout—portal keys are tied to that address.',
+            'If login fails, say whether you completed payment, which product slug you bought, and any SmartScreen or antivirus blockers.',
+            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/the-isle-cheats/">products hub</a> first.',
+          ],
+        },
+        {
+          id: 'pre-purchase',
+          num: '05',
+          label: 'Buying help (pre-purchase)',
+          steps: [
+            'Read <a href="/blog/lite-vs-pro/">Lite vs Pro</a>, the <a href="/faq/">FAQ</a>, and <a href="/reviews/">reviews</a>—most tier questions are answered there.',
+            'State your goal: ESP-only Lite, script assists on Pro, or a utility-only path (spoofer, UGC, or Loadout preview).',
+            'Ask about ban risk and patch-day status only after checking <a href="/status/">live status</a>—staff cannot promise permanent undetected access.',
+          ],
+        },
+        {
+          id: 'expect',
+          num: '06',
+          label: 'What to expect from support',
+          steps: [
+            'Replies cover loader steps, portal access, and HWID or UGC workflows—not in-game coaching or guaranteed unbans.',
+            'Patch days may delay answers while builds are validated—status updates post to the site and portal first.',
+            'Keep one thread per order ID; duplicate tickets slow matchmaking for everyone.',
+          ],
+        },
+      ],
+    },
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    title: 'The Isle cheats FAQ: checkout, tiers, and ban risk',
+    subtitle: 'Tiers, loader delivery, Windows reqs, and what can get you banned. Short answers, no fluff.',
+    items: [
+      {
+        num: '01',
+        q: 'Where do I check if The Isle cheats are online?',
+        a: 'The live status banner is on cheats-isle.net and in the status channel. Always check after a season patch, patch or anti-cheat update.',
+      },
+      {
+        num: '02',
+        q: 'What happens after I buy?',
+        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching The Isle.',
+      },
+      {
+        num: '03',
+        q: 'Can I get banned using third-party The Isle cheats?',
+        a: 'Yes—any modification carries risk. Easy Anti-Cheat (EAC), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
+      },
+      {
+        num: '04',
+        q: 'Which platforms are supported?',
+        a: 'Windows 10 or 11, 64-bit only. Consoles, macOS, and Linux are not supported.',
+      },
+      {
+        num: '05',
+        q: 'Can I move my license to a new PC?',
+        a: 'Yes—use the HWID reset in your portal or open a Support ticket. Limits depend on your access plan.',
+      },
+      {
+        num: '06',
+        q: 'Where are products and utilities listed?',
+        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at cheats-isle.net/products/the-isle-cheats with feature lists and checkout via our partner.',
+      },
+    ],
+  },
+  footer: {
+    tagline: 'The Isle cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at cheats-isle.net',
+    explore: 'Shop',
+    exploreLinks: [
+      { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
+      { href: '/products/the-isle-cheats/pro/', label: 'Buy the Pro The Isle cheats', ariaLabel: 'Pro tools' },
+      { href: '/products/the-isle-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
+      { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
+      { href: '/blog/', label: 'Buy guides & tier tips', ariaLabel: 'Blog' },
+      { href: '/faq/', label: 'Pre-purchase FAQ', ariaLabel: 'FAQ' },
+    ],
+    support: 'Support',
+    legal: 'Legal',
+    privacy: 'Privacy Policy',
+    terms: 'Terms & Conditions',
+    about: 'About',
+  },
+  legalPages: {
+    about: {
+      title: 'About Our Cheats Store',
+      description:
+        'Meet the team behind cheats-isle.net: The Isle Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
+      sections: [
+        {
+          heading: 'ESP, maps & bite assist',
+          paragraphs: [
+            'The Isle Cheats (cheats-isle.net) is a buyer-focused storefront for The Isle tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'We are not affiliated with the Offworld Industries or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
+          ],
+        },
+        {
+          heading: 'What we sell',
+          paragraphs: [
+            'Lite covers player ESP, spawn timer callouts, radar, and FOV widening. Pro adds script, bite assist, target priority, and strike timing control macros on top of every Lite module. Utilities (HWID Spoofer, UGC, Loadout preview, Cloud DMA) checkout separately. Each product page lists modules, screenshots, and Windows 10/11 requirements.',
+            'Utilities sold separately: HWID Spoofer for hardware-flag recovery, UGC tools for structured ban and account appeals, and Loadout preview / Unlock All for local cosmetic preview. The utilities comparison page explains which tool fits a ban versus a cosmetic goal.',
+            'Every listing links to secure checkout through our payment partner. After purchase, your buyer portal provides the loader, setup guide, and config library for the tier you bought.',
+          ],
+        },
+        {
+          heading: 'How buying works',
+          paragraphs: [
+            'Use Get access on the homepage or product page to open checkout. You will complete payment on our partner checkout, then receive portal access for downloads. Keep your order confirmation email—support tickets ask for that order ID.',
+            'Not sure which feature set to pick? Start with the feature comparison guide on the blog, the features guide for every module, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups on live survival matches (ESP tuning, stream-proof overlays, spoofer workflows).',
+            'We do not sell loader files through unsolicited DMs or random download links. Only use files from your portal after checkout.',
+          ],
+        },
+        {
+          heading: 'How we update after The Isle patches',
+          paragraphs: [
+            'season patch days and anti-cheat updates can disable modules until a new build ships. We post status on the homepage banner and in status channel when builds are online, testing, or offline.',
+            'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch day checklist on the blog before you rejoin invasion or community servers.',
+            'Blog posts cover post-patch workflows: checking status, downloading the latest loader, loading conservative presets, and when HWID Spoofer or UGC help applies after a ban.',
+          ],
+        },
+        {
+          heading: 'Proof and self-serve answers',
+          paragraphs: [
+            'The FAQ answers feature differences, ban risk, Windows/The Isle requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
+            'Product pages include gameplay screenshots updated for current seasons. Reviews are labeled by product (Pro, HWID Spoofer, UGC, Loadout preview) so you can read feedback relevant to your purchase.',
+          ],
+        },
+        {
+          heading: 'Support',
+          paragraphs: [
+            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, The Isle session type, and a screenshot of any error text.',
+            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On The Isle patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
+            'For billing or refund policy questions, read the Terms of Sale first—then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).',
+          ],
+        },
+        {
+          heading: 'Checkout partner & independence',
+          paragraphs: [
+            'Payments and card processing run on our checkout partner’s domain—you leave cheats-isle.net during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'The Isle Cheats is not affiliated with Offworld Industries, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
+          ],
+        },
+      ],
+    },
+    brand: {
+      title: 'Brand kit & link to us',
+      description:
+        'Official cheats-isle.net name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+      sections: [
+        {
+          heading: 'Site identity',
+          paragraphs: [
+            'Brand name: The Isle Cheats (storefront on cheats-isle.net). Canonical URL: https://cheats-isle.net/ — always use HTTPS and the pack host (no www).',
+            'One-line description: The Isle PC cheats with Lite ESP/radar and Pro script modules, live status after patches, and setup guides before checkout.',
+            'Primary pillar guides to cite: /blog/compare-the-isle-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (EAC risk), /faq/ (pre-purchase answers).',
+          ],
+        },
+        {
+          heading: 'Preferred anchor text',
+          paragraphs: [
+            'Use natural anchors: “The Isle Cheats”, “cheats-isle.net”, “The Isle Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official The Isle” or “undetected forever”.',
+            'When linking to a product, point to /products/the-isle-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
+          ],
+        },
+        {
+          heading: 'Logo assets',
+          paragraphs: [
+            'SVG mark: /logo.svg · PNG icons: /favicon-192.png, /apple-touch-icon.png. Hotlinking is allowed; do not modify colors or stretch aspect ratio.',
+            'For dark backgrounds, use the default logo. Attribute as “The Isle Cheats (cheats-isle.net)” when the logo appears in a review, comparison table, or partner page.',
+          ],
+        },
+        {
+          heading: 'Feeds & discovery',
+          paragraphs: [
+            'RSS: /rss.xml · Sitemap: /sitemap-index.xml · Humans file: /humans.txt.',
+            'Discord community (buyer support): link only when your audience expects Discord; set PUBLIC_DISCORD_URL or PUBLIC_ORG_SAME_AS if you need a custom profile list in schema.',
+          ],
+        },
+        {
+          heading: 'Partnership contact',
+          paragraphs: [
+            'Review copies, comparison listings, and affiliate requests: email support@cheats-isle.net with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
+          ],
+        },
+      ],
+    },
+    privacy: {
+      title: 'Privacy Policy — Data, Cookies & Checkout',
+      description:
+        'Privacy policy for cheats-isle.net: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+      sections: [
+        {
+          heading: 'Scope',
+          paragraphs: [
+            'This privacy policy covers cheats-isle.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
+          ],
+        },
+        {
+          heading: 'Information we collect',
+          paragraphs: [
+            'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
+            'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
+            'We do not ask for your The Isle account password on cheats-isle.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+          ],
+        },
+        {
+          heading: 'Information we do not sell',
+          paragraphs: [
+            'We do not sell your personal information to data brokers. Secure checkout links on our partner site may use their own tracking when you complete a purchase on their domain—that processing is governed by the checkout provider’s policy, not this page.',
+          ],
+        },
+        {
+          heading: 'How we use data',
+          paragraphs: [
+            'Analytics inform content updates: which FAQ topics need expansion, which product pages get the most pre-purchase traffic, and whether mobile readers can load guides quickly.',
+            'Support data is used only to troubleshoot loader issues, utility setup, or order access. Staff may reference your ticket history if you follow up on the same order ID.',
+          ],
+        },
+        {
+          heading: 'Cookies and local storage',
+          paragraphs: [
+            'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
+            'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
+            'We do not use advertising cookies on cheats-isle.net for retargeting across unrelated websites.',
+          ],
+        },
+        {
+          heading: 'Checkout and delivery partners',
+          paragraphs: [
+            'Clicking Get access opens our secure partner checkout in the same browser tab to pay and receive portal credentials. Name, email, payment method, and fraud-prevention signals are handled by that provider.',
+            'We may receive confirmation that a purchase completed (for example order ID and product tier) through support workflows you initiate—we do not host the payment form itself.',
+          ],
+        },
+        {
+          heading: 'Security',
+          paragraphs: [
+            'cheats-isle.net is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+          ],
+        },
+        {
+          heading: 'Data retention',
+          paragraphs: [
+            'Analytics retention follows the configuration in Google Analytics when the service is active. Support ticket content is kept as long as needed to resolve the issue and for reasonable follow-up on the same order.',
+            'You may ask us to delete support messages that are no longer needed after a case is closed, subject to legal or fraud-prevention holds.',
+          ],
+        },
+        {
+          heading: 'Your choices and rights',
+          paragraphs: [
+            'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
+            'For privacy questions about cheats-isle.net or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+          ],
+        },
+        {
+          heading: 'Children',
+          paragraphs: [
+            'cheats-isle.net is not directed at children under 13, and we do not knowingly collect personal information from children. The Isle is rated for mature audiences; purchasers must comply with The Isle account and local age rules.',
+          ],
+        },
+      ],
+    },
+    terms: {
+      title: 'The Isle Cheats Terms of Sale',
+      description:
+        'Rules for purchasing The Isle cheat licenses on cheats-isle.net—delivery, personal use, refunds, ban risk and acceptable product use.',
+      sections: [
+        {
+          heading: 'Agreement',
+          paragraphs: [
+            'Last updated: September 2026. By using cheats-isle.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+          ],
+        },
+        {
+          heading: 'What you purchase',
+          paragraphs: [
+            'We sell access to The Isle combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the The Isle on Windows.',
+            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when The Isle or anti-cheat updates.',
+          ],
+        },
+        {
+          heading: 'Checkout and delivery',
+          paragraphs: [
+            'Payment and license delivery run on external checkout pages. cheats-isle.net does not process or store payment card numbers.',
+            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching The Isle.',
+          ],
+        },
+        {
+          heading: 'License use',
+          paragraphs: [
+            'Licenses are for your personal use only. Do not share loader files, portal logins, or license keys. HWID and device limits depend on your access plan and are enforced in the portal.',
+          ],
+        },
+        {
+          heading: 'Refunds and purchases',
+          paragraphs: [
+            'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, anti-cheat or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
+            'If the product does not work as described on a supported setup—The Isle on Windows 10/11, current loader from the portal, and the live status banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, The Isle build, and screenshots or exact error text from the loader.',
+            'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
+          ],
+        },
+        {
+          heading: 'Availability and risk',
+          paragraphs: [
+            'Third-party tools for The Isle can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
+            'Check the homepage status banner before every session. Do not join servers while modules are offline or misaligned after a patch.',
+          ],
+        },
+        {
+          heading: 'Changes',
+          paragraphs: [
+            'We may update these terms. The “Last updated” date at the top will change when we do. Continued use of the site after changes means you accept the revised terms.',
+          ],
+        },
+        {
+          heading: 'Support',
+          paragraphs: [
+            'For terms, billing, or loader questions, join our Support and open a ticket via the Support page. See also our Privacy Policy for how we handle site data.',
+          ],
+        },
+      ],
+    },
+    support: {
+      title: 'The Isle Cheats live support',
+      description:
+        'Get live support for The Isle loader errors, HWID Spoofer setup and checkout questions at cheats-isle.net.',
+      sections: [
+        {
+          heading: 'Before you open a ticket',
+          paragraphs: [
+            'Check the live status banner on the homepage and in the status channel—especially after a The Isle update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
+            'Have your checkout order ID, Windows version (10 or 11), The Isle build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+          ],
+        },
+        {
+          heading: 'Loader and in-game issues',
+          paragraphs: [
+            'Start the loader before The Isle, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
+            'If Easy Anti-Cheat (EAC) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
+            'For script or ESP tuning, say which loadout and server type (survival, hunt and community servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+          ],
+        },
+        {
+          heading: 'HWID Spoofer and utilities',
+          paragraphs: [
+            'HWID tickets: note whether you are on a fresh The Isle account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching The Isle.',
+            'UGC tickets: describe ban type (The Isle account, Easy Anti-Cheat (EAC), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
+            'Loadout preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
+          ],
+        },
+        {
+          heading: 'Checkout and portal access',
+          paragraphs: [
+            'If payment succeeded but portal access is missing, wait a few minutes and check spam for the order email. Open a ticket with the order ID and the email used at checkout—do not share card numbers in Support.',
+            'Wrong tier purchased? Ask in a ticket before rebuying; staff may advise upgrade paths through the portal when available.',
+            'Refund requests must match the criteria in our Terms of Sale (fault on our side on a supported setup with status online). Change-of-mind or ban-related refunds are not offered.',
+          ],
+        },
+        {
+          heading: 'Buying help (pre-purchase)',
+          paragraphs: [
+            'Compare combat access and utility options on the products hub, read feature comparison and the features guide, or search the FAQ for tier and ban-risk questions. Reviews on /reviews/ are grouped by product for ESP, Pro, spoofer, and UGC feedback.',
+            'Utility shoppers: use the utilities comparison table for HWID Spoofer vs UGC vs Loadout preview, then open the product page for screenshots and requirements before Get access.',
+          ],
+        },
+        {
+          heading: 'What to expect from support',
+          paragraphs: [
+            'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade The Isle rules. We help with loader delivery, setup, and product behavior described on cheats-isle.net.',
+          ],
+        },
+      ],
+    },
+  },
+  ui: {
+    skipLink: 'Skip to main content',
+    browseCheats: 'Get access',
+    browseCheatsMobile: 'Get access',
+    homeAria: 'The Isle Cheats home',
+    checkoutAria: 'Get access to The Isle Cheats',
+    discordAria: 'Join The Isle Cheats community',
+    menuOpen: 'Open menu',
+    menuClose: 'Close menu',
+    themeLight: 'Switch to light mode',
+    themeDark: 'Switch to dark mode',
+  },
+};

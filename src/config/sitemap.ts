@@ -1,5 +1,6 @@
 import type { SitemapItem } from '@astrojs/sitemap';
 import { blogPosts, getEffectivePublishDate } from '../data/blog';
+import { isBlogSeoAlias } from './blogSeoIndex';
 import { forumPosts, isThinForumMirror } from '../data/forum';
 import { CATALOG_SLUGS } from '../data/products';
 import { PRODUCT_BASE } from './site';
@@ -77,7 +78,9 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   }
 
   if (path.startsWith('/blog/')) {
-    if (path === '/blog/elite/') return undefined;
+    const blogSlug = path.replace(/^\/blog\//, '').replace(/\/$/, '');
+    const blogPost = blogPosts.find((p) => p.slug === blogSlug);
+    if (blogPost && isBlogSeoAlias(blogPost.slug, blogPost.supportOf)) return undefined;
     item.priority = 0.7;
     item.changefreq = 'monthly';
     const lastmod = blogLastmod.get(path);

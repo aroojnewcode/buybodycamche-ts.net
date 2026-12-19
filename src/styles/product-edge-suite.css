@@ -1,4 +1,4 @@
-/* Marathon product hub — edge modules */
+/* The Isle product hub — edge modules */
 .product-edge {
   --edge-line-light: #d8b4fe;
   --edge-line-dim: color-mix(in oklch, #d8b4fe 32%, transparent);
@@ -141,6 +141,21 @@
   background: var(--edge-purple-hot);
   box-shadow: 0 0 8px var(--edge-purple-glow);
   vertical-align: 0.05em;
+  animation: edge-status-pulse 2s ease-in-out infinite;
+}
+
+@keyframes edge-status-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 8px var(--edge-purple-glow);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.15);
+    box-shadow: 0 0 14px color-mix(in oklch, var(--edge-purple-hot) 70%, #fff);
+  }
 }
 
 .edge-card__head {
@@ -278,6 +293,17 @@
   left: 40%;
   bottom: 16%;
   z-index: 2;
+  animation: edge-esp-target-bob 3s ease-in-out infinite;
+}
+
+@keyframes edge-esp-target-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
 }
 
 .edge-esp__actor--far-right {
@@ -381,21 +407,53 @@
   background: #facc15;
   transform: rotate(45deg);
   box-shadow: 0 0 6px color-mix(in oklch, #facc15 50%, transparent);
+  animation: edge-loot-glint 2.2s ease-in-out infinite;
 }
 
-/* Aimbot */
-.edge-aimbot__stage {
+@keyframes edge-loot-glint {
+  0%,
+  100% {
+    opacity: 0.85;
+    box-shadow: 0 0 6px color-mix(in oklch, #facc15 50%, transparent);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 12px color-mix(in oklch, #facc15 75%, #fff);
+  }
+}
+
+/* Humanized aim — hero viz */
+.edge-aim__stage {
   isolation: isolate;
+  background: radial-gradient(
+    ellipse 70% 55% at 45% 62%,
+    color-mix(in oklch, var(--edge-purple) 22%, transparent),
+    transparent 72%
+  );
 }
 
-.edge-aimbot__fov {
+.edge-aim__fov {
   position: absolute;
   inset: 10% 22% 10% 8%;
-  border: 1px dashed color-mix(in oklch, var(--edge-line-light) 50%, transparent);
+  border: 1px dashed color-mix(in oklch, var(--edge-line-light) 55%, transparent);
   border-radius: 50%;
+  box-shadow:
+    0 0 0 1px color-mix(in oklch, var(--edge-purple) 25%, transparent),
+    inset 0 0 24px color-mix(in oklch, var(--edge-purple) 18%, transparent);
+  animation: edge-fov-breathe 3.5s ease-in-out infinite;
 }
 
-.edge-aimbot__sweep {
+@keyframes edge-fov-breathe {
+  0%,
+  100% {
+    border-color: color-mix(in oklch, var(--edge-line-light) 45%, transparent);
+  }
+  50% {
+    border-color: color-mix(in oklch, var(--edge-line-light) 75%, transparent);
+  }
+}
+
+.edge-aim__sweep {
   position: absolute;
   inset: 10% 22% 10% 8%;
   border-radius: 50%;
@@ -408,7 +466,7 @@
   animation: edge-spin 3.2s linear infinite;
 }
 
-.edge-aimbot__reticle {
+.edge-aim__reticle {
   position: absolute;
   width: 2.25rem;
   height: 2.25rem;
@@ -417,16 +475,31 @@
   transform: translate(-50%, -50%);
   border: 1px solid var(--edge-line-light);
   border-radius: 50%;
+  animation: edge-reticle-drift 4.2s ease-in-out infinite;
+  box-shadow: 0 0 12px color-mix(in oklch, var(--edge-line-light) 35%, transparent);
 }
 
-.edge-aimbot__reticle::before,
-.edge-aimbot__reticle::after {
+@keyframes edge-reticle-drift {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translate(0, 0);
+  }
+  35% {
+    transform: translate(-50%, -50%) translate(3px, -2px);
+  }
+  70% {
+    transform: translate(-50%, -50%) translate(-2px, 2px);
+  }
+}
+
+.edge-aim__reticle::before,
+.edge-aim__reticle::after {
   content: '';
   position: absolute;
   background: var(--edge-line-light);
 }
 
-.edge-aimbot__reticle::before {
+.edge-aim__reticle::before {
   left: 50%;
   top: 18%;
   bottom: 18%;
@@ -434,7 +507,7 @@
   transform: translateX(-50%);
 }
 
-.edge-aimbot__reticle::after {
+.edge-aim__reticle::after {
   top: 50%;
   left: 18%;
   right: 18%;
@@ -442,7 +515,7 @@
   transform: translateY(-50%);
 }
 
-.edge-aimbot__orbit {
+.edge-aim__orbit {
   position: absolute;
   inset: 10% 22% 10% 8%;
   animation: edge-spin 5.5s linear infinite;
@@ -450,7 +523,7 @@
   pointer-events: none;
 }
 
-.edge-aimbot__beam {
+.edge-aim__beam {
   position: absolute;
   left: 50%;
   top: 50%;
@@ -461,7 +534,7 @@
   box-shadow: 0 0 8px var(--edge-purple-glow);
 }
 
-.edge-aimbot__head {
+.edge-aim__head {
   position: absolute;
   top: 0;
   left: 50%;
@@ -472,9 +545,22 @@
   background: var(--edge-purple-hot);
   box-shadow: 0 0 10px var(--edge-purple-glow);
   transform: translateY(-50%);
+  animation: edge-head-lock 1.6s ease-in-out infinite;
 }
 
-.edge-aimbot__label {
+@keyframes edge-head-lock {
+  0%,
+  100% {
+    transform: translateY(-50%) scale(1);
+    box-shadow: 0 0 10px var(--edge-purple-glow);
+  }
+  50% {
+    transform: translateY(-50%) scale(1.25);
+    box-shadow: 0 0 16px color-mix(in oklch, var(--edge-purple-hot) 80%, #fff);
+  }
+}
+
+.edge-aim__label {
   position: absolute;
   top: -0.85rem;
   left: 72%;
@@ -485,7 +571,7 @@
   animation: edge-spin 5.5s linear infinite reverse;
 }
 
-.edge-aimbot__rcs {
+.edge-aim__rcs {
   position: absolute;
   right: 8%;
   top: 22%;
@@ -499,13 +585,13 @@
   color: var(--muted-foreground);
 }
 
-.edge-aimbot__rcs-title {
+.edge-aim__rcs-title {
   display: block;
   margin-bottom: 0.35rem;
   letter-spacing: 0.08em;
 }
 
-.edge-aimbot__rcs-track {
+.edge-aim__rcs-track {
   display: block;
   width: 0.35rem;
   height: 2.5rem;
@@ -517,9 +603,22 @@
     var(--edge-purple) 45%,
     var(--edge-line-light) 100%
   );
+  background-size: 100% 200%;
+  animation: edge-rcs-fill 2.4s ease-in-out infinite;
+  box-shadow: 0 0 8px var(--edge-purple-glow);
 }
 
-.edge-aimbot__rcs-toggle {
+@keyframes edge-rcs-fill {
+  0%,
+  100% {
+    background-position: 0 100%;
+  }
+  50% {
+    background-position: 0 0%;
+  }
+}
+
+.edge-aim__rcs-toggle {
   display: inline-block;
   padding: 0.1rem 0.35rem;
   border-radius: 4px;
@@ -528,7 +627,7 @@
   font-size: 0.44rem;
 }
 
-.edge-aimbot__rcs-toggle--on {
+.edge-aim__rcs-toggle--on {
   color: var(--edge-purple-hot);
   border-color: var(--edge-purple-glow);
 }
@@ -539,7 +638,7 @@
   }
 }
 
-.edge-aimbot__reticle {
+.edge-aim__reticle {
   z-index: 2;
 }
 
@@ -805,9 +904,16 @@
 
 @media (prefers-reduced-motion: reduce) {
   .product-edge__top-glow::after,
-  .edge-aimbot__sweep,
-  .edge-aimbot__orbit,
-  .edge-aimbot__label,
+  .edge-status-dot,
+  .edge-aim__fov,
+  .edge-aim__reticle,
+  .edge-aim__head,
+  .edge-aim__rcs-track,
+  .edge-aim__sweep,
+  .edge-aim__orbit,
+  .edge-aim__label,
+  .edge-esp__actor--center,
+  .edge-esp__loot-icon,
   .edge-radar__sweep,
   .edge-loader__glow {
     animation: none;

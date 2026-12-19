@@ -23,7 +23,13 @@ export function getBlogPost(slug: string) {
 }
 
 export function getAllBlogSlugs() {
-  return blogPosts.map((p) => p.slug);
+  const seen = new Set<string>();
+  return blogPosts.reduce<string[]>((slugs, post) => {
+    if (seen.has(post.slug)) return slugs;
+    seen.add(post.slug);
+    slugs.push(post.slug);
+    return slugs;
+  }, []);
 }
 
 /** Primary guides for featured slots — supporting posts remain fully indexable. */

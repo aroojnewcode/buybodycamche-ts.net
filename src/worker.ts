@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buymarathoncheats.com,
+ * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://cheats-isle.net,
  * 302 /go/* checkout hops, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
@@ -9,7 +9,7 @@ export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'buymarathoncheats.com';
+const CANONICAL_HOST = 'cheats-isle.net';
 /** Alternate domains → 301 to CANONICAL_HOST (do not list the canonical host itself). */
 const LEGACY_HOSTS = new Set([
   'getrobruncheats.net',

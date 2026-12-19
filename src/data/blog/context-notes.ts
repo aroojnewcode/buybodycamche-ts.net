@@ -13,28 +13,28 @@ const BY_TAG: Record<string, string[]> = {
   ],
   Keywords: [
     'Search-term post, but the steps are the same ones I used on my alt account.',
-    'Short on hype on purpose — ranked lobbies punish wishful thinking.',
-    'Paired with the longer guide linked up top so you are not stuck in SEO fluff.',
+    'Short on hype on purpose. Packed official servers punish lazy setup.',
+    'Paired with the longer guide linked up top so you are not stuck in filler.',
   ],
   Updates: [
     'Patch-week scribbles — read the status line before you treat any screenshot as current.',
-    'Bungie moves fast; dates in here track when we last re-tested, not when the meme started.',
+    'The Isle team moves fast; dates in here track when we last re-tested, not when the meme started.',
   ],
 };
 
 const BY_SLUG: Record<string, string> = {
   'buy-guide':
-    'Wrote this after my third month renewing Pro — only worth it if you actually check status and play more than one weekend.',
+    'Wrote this after my third renewal — only worth it if you check status and play more than one weekend.',
   'lite-vs-pro':
-    'I stayed on Lite eight months before Pro — not because Lite is weak, because I hate explaining sus shots to my squad.',
+    'Old tier comparison kept for redirects — use the feature overview and products hub for what ships today.',
   'patch-day':
-    'The checklist lives on my second monitor every time Bungie drops a patch.',
+    'The checklist lives on my second monitor every time The Isle team drops a patch.',
   skins:
     'Skin preview is client-only — learned that the awkward way streaming to two viewers.',
   hwid:
     'Spoof flow here matches what support made me do on a ticket, not a YouTube montage.',
-  esp: 'ESP distances in the shots are what I run in Arcade, not max-range rage settings.',
-  'are-marathon-cheats-safe':
+  esp: 'ESP distances in the screenshots are what I run on community servers, not max-range clutter.',
+  'are-the-isle-cheats-safe':
     'No “safe forever” claim — this is the honest talk we give before checkout, not after a ban.',
 };
 
@@ -52,7 +52,7 @@ export function getBlogContextNote(post: BlogPostFull): string {
 
 const OUTROS = [
   'Stale numbers after a patch? Glance at the homepage status line before you reopen the loader — Discord moves faster when you paste build version, not vibes.',
-  'If checkout already went through and the portal looks empty, wait five minutes and refresh once. Still broken? Support wants order email and tier (Lite or Pro), not a screen recording of your whole desktop.',
+  'If checkout already went through and the portal looks empty, wait five minutes and refresh once. Still broken? Support wants order email and which product you bought, not a screen recording of your whole desktop.',
   'We test on Windows Steam builds. If your mate runs a cracked port or an ancient GPU driver, half this guide will not line up — fix the boring stuff first.',
 ];
 

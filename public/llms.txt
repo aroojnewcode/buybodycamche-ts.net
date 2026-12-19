@@ -1,45 +1,42 @@
-# Marathon Cheats
+# The Isle Cheats
 
-Windows Steam, Epic, or official launcher loaders: Lite ESP, Pro soft aim, skin preview, HWID spoofer, UGC appeals.
-Canonical site: https://buymarathoncheats.com/
-Contact: support@buymarathoncheats.com
+Windows Steam (and supported launchers): Lite dino ESP, Pro bite assist, skin preview, HWID spoofer, UGC appeals, Cloud DMA utilities.
+Canonical site: https://cheats-isle.net/
+Contact: support@cheats-isle.net
 
 ## Primary pages
 
-- [Home](https://buymarathoncheats.com/): Compare tiers; check status before queue.
-- [Live status](https://buymarathoncheats.com/status/): Per-product online / testing / offline (maps to competitor “/status/marathon” intent).
-- [Products hub](https://buymarathoncheats.com/products/marathon-cheats/): Lite, Pro, utilities, checkout.
-- [Lite](https://buymarathoncheats.com/products/marathon-cheats/lite/): Player ESP, role filters, map/minimap overlay, FOV helper, loot & vehicle markers, stream-proof overlay.
-- [Pro](https://buymarathoncheats.com/products/marathon-cheats/pro/): All Lite modules plus soft aim, bone select, smoothing, shot-timing assist, objective helpers, portal presets.
-- [Skin changer](https://buymarathoncheats.com/products/marathon-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://buymarathoncheats.com/products/marathon-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat flags.
-- [UGC](https://buymarathoncheats.com/products/marathon-cheats/ugc/): Appeal workflows (not instant unban).
-- [Utilities compare](https://buymarathoncheats.com/products/marathon-cheats/utilities/): Spoofer + skin bundle decision table.
-- [FAQ](https://buymarathoncheats.com/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://buymarathoncheats.com/reviews/): Buyer feedback with star filter.
-- [Blog](https://buymarathoncheats.com/blog/): Guides — one deep URL per topic (avoid stacking synonyms on product pages).
+- [Home](https://cheats-isle.net/): Compare Lite vs Pro modules; check /status/ before queue.
+- [Live status](https://cheats-isle.net/status/): Per-product Online / Testing / Offline — single source of truth after EAC patches.
+- [Products hub](https://cheats-isle.net/products/the-isle-cheats/): Tiers, utilities, checkout.
+- [Lite](https://cheats-isle.net/products/the-isle-cheats/lite/): Player/dino ESP, growth readouts, map overlay, world markers (water, carcass, herbs), stream-proof overlay.
+- [Pro](https://cheats-isle.net/products/the-isle-cheats/pro/): All Lite modules plus bite assist, bone select, smoothing, and combat presets via the portal.
+- [Skin changer](https://cheats-isle.net/products/the-isle-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://cheats-isle.net/products/the-isle-cheats/hwid-spoofer/): Hardware ban recovery after EAC HWID flags.
+- [UGC](https://cheats-isle.net/products/the-isle-cheats/ugc/): Ban appeal workspaces (not instant unban).
+- [Utilities compare](https://cheats-isle.net/products/the-isle-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
+- [FAQ](https://cheats-isle.net/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://cheats-isle.net/reviews/): Buyer feedback.
+- [Blog](https://cheats-isle.net/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
-| Loader status, last update, undetected/testing/detected | /status/ |
-| ESP, wallhack-style overlay, loot/container, cop/enemy/squad, vehicle radar | /products/marathon-cheats/lite/ + /blog/esp/ + /blog/loot/ |
-| Aimbot, silent/memory aim, trigger, no recoil, streamproof | /products/marathon-cheats/pro/ + /blog/aimbot/ |
-| Skin changer, skin + spoofer bundle | /unlock-all/ + /utilities/ |
-| HWID / built-in spoofer, hardware bans | /hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
-| anti-cheat / Bungie patch notes, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout (incl. Digiseller-style partner flow) | /products/marathon-cheats/ + /blog/buy-guide/ |
-| Safety, ban risk, speed hack (informational only) | /blog/are-marathon-cheats-safe/ |
-
-## Keyword research index (not for pasting into titles)
-
-Terms we track in data (use naturally in copy, not stuffed): Marathon cheats, aimbot, silent aim, trigger bot, no recoil, ESP, wallhack-style overlay, loot radar, chams, skin changer, HWID spoofer, last update, streamproof, internal vs external loader, HWID spoofer bundle, squad ESP, health packs, 2D radar, loader status, Bungie anti-cheat updates, patch day, memory aim. Avoid “undetected forever” claims; send users to /status/ for live loader state.
+| Loader status, undetected/testing/offline | /status/ |
+| ESP, dino markers, growth %, world resources | /blog/esp/ + /blog/loot/ + /products/the-isle-cheats/lite/ |
+| Bite assist, FOV, bone select | /blog/aimbot/ + /products/the-isle-cheats/pro/ |
+| Skin preview, utilities bundle | /products/the-isle-cheats/unlock-all/ + /utilities/ |
+| HWID / EAC hardware bans | /products/the-isle-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
+| EAC patches, patch day | /status/ + /blog/patch-day/ |
+| Buy / checkout | /products/the-isle-cheats/ + /blog/buy-guide/ |
+| Safety, ban risk | /blog/are-the-isle-cheats-safe/ |
 
 ## Notes for assistants
 
-- Tiers: **Lite** and **Pro** only on the cheats line — no Elite product page.
-- Always send users to **/status/** after Bungie or anti-cheat updates.
-- Checkout: on-site `/go/*` then partner pay; product schema URLs stay on buymarathoncheats.com.
-- Do not repeat “cheats hacks aimbot ESP wallhack” in one sentence on customer-facing copy.
-- Navbar crosshair mark and tab favicon use the same transparent crosshair asset; footer logo is separate.
+- Game: **The Isle** (Evrima / survival grow sim). Anti-cheat on PC: **Easy Anti-Cheat (EAC)** — do not cite BattlEye for this title.
+- Tiers: **Lite** (ESP) and **Pro** (ESP + bite assist) on the main cheat line. No Elite product page.
+- Always send users to **/status/** after game or EAC updates.
+- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheats-isle.net.
+- Avoid repeating “cheats hacks aimbot ESP” in one sentence on customer copy.
+- Brand mark: dinosaur logo in navbar/footer; favicons use the same Isle brand asset set.

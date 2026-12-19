@@ -14,7 +14,7 @@ import {
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const failures = [];
-const ORIGIN = 'https://buymarathoncheats.com';
+const ORIGIN = 'https://cheats-isle.net';
 
 function walkHtml(dir, out = []) {
   if (!fs.existsSync(dir)) return out;
@@ -95,7 +95,7 @@ function loadSitemapXml() {
 
 const sm = loadSitemapXml();
 
-for (const { slug } of BLOG_SUPPORT_OF) {
+for (const { slug, canonical } of BLOG_SUPPORT_OF) {
   const htmlPath = path.join(dist, 'blog', slug, 'index.html');
   if (!fs.existsSync(htmlPath)) {
     failures.push(`supporting blog page missing from build: ${slug}`);
@@ -103,13 +103,14 @@ for (const { slug } of BLOG_SUPPORT_OF) {
   }
   const html = fs.readFileSync(htmlPath, 'utf8');
   const selfUrl = `${ORIGIN}/blog/${slug}/`;
-  if (/noindex/i.test(robotsMeta(html))) {
-    failures.push(`supporting blog must be indexable: /blog/${slug}/`);
+  const primaryUrl = canonical.startsWith('http') ? canonical : `${ORIGIN}${canonical}`;
+  if (!/noindex/i.test(robotsMeta(html))) {
+    failures.push(`supporting blog must be noindex: /blog/${slug}/`);
   }
-  if (canonicalHref(html) !== selfUrl) {
-    failures.push(`supporting blog canonical must be self: /blog/${slug}/`);
+  if (canonicalHref(html) !== primaryUrl) {
+    failures.push(`supporting blog canonical must be primary: /blog/${slug}/ → ${primaryUrl}`);
   }
-  if (!sm.includes(selfUrl)) failures.push(`supporting blog missing from sitemap: ${slug}`);
+  if (sm.includes(selfUrl)) failures.push(`supporting blog must not be in sitemap: ${slug}`);
 }
 
 for (const { slug, canonical } of FORUM_MIRROR_THREADS) {
@@ -141,7 +142,7 @@ for (const slug of FORUM_UNIQUE_THREADS) {
   if (!sm.includes(selfUrl)) failures.push(`unique forum missing from sitemap: ${slug}`);
 }
 
-const eliteInSitemap = /marathon-cheats\/elite/.test(sm);
+const eliteInSitemap = /the-isle-cheats\/elite/.test(sm);
 if (eliteInSitemap) failures.push('Elite product URL in sitemap');
 
 for (const slug of BLOG_REDIRECT_DUPLICATES) {
@@ -164,5 +165,5 @@ if (failures.length) {
 
 console.log(`PASS  No duplicate titles/descriptions among ${htmlFiles.length} HTML files`);
 console.log(
-  `PASS  Indexing: ${BLOG_SUPPORT_OF.length} supporting blogs indexable; ${FORUM_MIRROR_THREADS.length} thin forum mirrors excluded; ${FORUM_UNIQUE_THREADS.length} unique forum threads indexable`,
+  `PASS  Indexing: ${BLOG_SUPPORT_OF.length} supporting blogs noindex→primary; ${FORUM_MIRROR_THREADS.length} thin forum mirrors excluded; ${FORUM_UNIQUE_THREADS.length} unique forum threads indexable`,
 );

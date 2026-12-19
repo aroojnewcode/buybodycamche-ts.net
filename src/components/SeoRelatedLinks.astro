@@ -19,23 +19,23 @@ const defaultLinks: LinkItem[] = [
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
   { href: '/blog/buy-guide/', label: 'Cheat subscription worth it?' },
   { href: '/blog/lite-vs-pro/', label: 'Compare Lite vs Pro tiers' },
-  { href: '/blog/patch-day/', label: 'Marathon patch-day checklist' },
+  { href: '/blog/patch-day/', label: 'The Isle patch-day checklist' },
   { href: '/blog/external/', label: 'External loader & cloud DMA' },
   { href: '/blog/map-overlay/', label: '2D radar & map overlay hack' },
-  { href: '/blog/recoil/', label: 'No recoil & recoil control guide' },
-  { href: '/products/marathon-cheats/pro/', label: 'Open Pro soft aim tier' },
-  { href: '/products/marathon-cheats/unlock-all/', label: 'Marathon skin changer product page' },
-  { href: '/products/marathon-cheats/utilities/', label: 'HWID UGC unlock utility table' },
+  { href: '/blog/recoil/', label: 'No strike timing & strike timing control guide' },
+  { href: '/products/the-isle-cheats/pro/', label: 'Open Pro bite assist tier' },
+  { href: '/products/the-isle-cheats/unlock-all/', label: 'The Isle skin changer product page' },
+  { href: '/products/the-isle-cheats/utilities/', label: 'HWID UGC unlock utility table' },
   { href: ROUTES.blog, label: 'Read checkout and tier guides' },
   { href: ROUTES.faq, label: 'Open buying FAQ answers' },
   { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the Marathon Cheats store' },
+  { href: '/about/', label: 'About the The Isle Cheats store' },
   { href: '/support/', label: 'Open Discord support tickets' },
   { href: '/privacy/', label: 'Read the privacy policy' },
 ];
 
-const { title = 'Shop Marathon hacks & guides', links = defaultLinks } = Astro.props;
-const checkout = checkoutPath('marathon');
+const { title = 'Shop The Isle cheats & guides', links = defaultLinks } = Astro.props;
+const checkout = checkoutPath('isle');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

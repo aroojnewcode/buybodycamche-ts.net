@@ -8,7 +8,7 @@ export interface SiteAuthor {
 }
 
 export const EDITORIAL_TEAM: SiteAuthor = {
-  name: 'Marathon Cheats Editorial',
+  name: 'The Isle Cheats Editorial',
   role: 'Loader documentation, tier comparisons, and patch-day buyer guides',
   profilePath: '/about/#editorial-standards',
 };
@@ -17,12 +17,12 @@ export const JAMIE_COLE: SiteAuthor = {
   name: 'Jamie Cole',
   role: 'Patch-day procedures, loader status, and checkout guides',
   profilePath: '/about/#author-jamie-cole',
-  bio: 'Documents buyer-portal steps and pause rules after Bungie and Javelin updates.',
+  bio: 'Documents buyer-portal steps and pause rules after The Isle team and Javelin updates.',
 };
 
 export const RILEY_NGUYEN: SiteAuthor = {
   name: 'Riley Nguyen',
-  role: 'ESP, loot radar, map overlay, and recoil preset guides',
+  role: 'ESP, loot radar, map overlay, and strike timing preset guides',
   profilePath: '/about/#author-riley-nguyen',
   bio: 'Writes feature tuning guides for Lite and Pro tiers using the same UI labels as the loader.',
 };
@@ -38,15 +38,15 @@ export const ALEX_MERCER: SiteAuthor = {
 export const BLOG_POST_AUTHORS: Record<string, SiteAuthor> = {
   'buy-guide': JAMIE_COLE,
   'patch-day': JAMIE_COLE,
-  'marathon-patch-day-checklist': JAMIE_COLE,
-  'are-marathon-cheats-safe': ALEX_MERCER,
+  'isle-patch-day-checklist': JAMIE_COLE,
+  'are-the-isle-cheats-safe': ALEX_MERCER,
   hwid: ALEX_MERCER,
   external: RILEY_NGUYEN,
   'map-overlay': RILEY_NGUYEN,
   loot: RILEY_NGUYEN,
   cameras: RILEY_NGUYEN,
   recoil: RILEY_NGUYEN,
-  'marathon-loot-aim': RILEY_NGUYEN,
+  'isle-resources-aim': RILEY_NGUYEN,
   features: RILEY_NGUYEN,
   esp: RILEY_NGUYEN,
   aimbot: RILEY_NGUYEN,

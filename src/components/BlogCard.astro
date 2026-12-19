@@ -24,7 +24,7 @@ interface Props {
   eager?: boolean;
   /** Show date on image (blog index grid) */
   showDate?: boolean;
-  /** Full-width split hero on blog index — same card UI as grid cards */
+  /** Full-width split dino on blog index — same card UI as grid cards */
   layout?: 'default' | 'featured';
   class?: string;
 }
@@ -69,7 +69,7 @@ const tagIcon: IconName = blogTagIcons[post.tag] ?? 'tag';
     >
       <ResponsiveImage
         src={post.image}
-        alt={post.imageAlt ?? `${post.title} — Marathon Cheats ESP and soft aim gameplay screenshot`}
+        alt={post.imageAlt ?? `${post.title} — The Isle Cheats ESP and bite assist gameplay screenshot`}
         width={isFeatured ? 960 : 640}
         height={isFeatured ? 540 : 360}
         widths={isFeatured ? undefined : CARD_IMAGE_WIDTHS}

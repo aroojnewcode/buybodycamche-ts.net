@@ -8,215 +8,210 @@ export interface BlogPostMeta {
 }
 
 export const BLOG_POST_META: Record<string, BlogPostMeta> = {
-  'what-are-marathon-cheats': {
-    title: 'What Are Marathon Cheats? ESP & Loader Basics',
+  'what-are-the-isle-cheats': {
+    title: 'What Are The Isle Cheats? ESP & Loader Basics',
     description:
-      'What Marathon hacks mean on PC—external loaders vs trainer codes, Lite ESP vs Pro soft aim, and realistic ban risk before you buy cheats.',
+      'What The Isle cheats are on PC—external loaders vs trainer myths, Lite ESP vs Pro bite assist, and realistic EAC ban risk before you buy.',
   },
-  'marathon-aimbot-esp-explained': {
-    title: 'Marathon Aimbot Guide | Hitscan & Projectile',
+  'isle-combat-assist-esp-explained': {
+    title: 'The Isle Cheats Guide | ESP & Bite Assist',
     description:
-      'Tune Marathon smoothing aimbot for hitscan, projectile & shotgun fights—FOV aimbot settings, bones & presets that read human in PvP.',
+      'Tune dino ESP and bite assist for Evrima grows—FOV, smoothing & presets that stay readable on official and community servers without rage snaps.',
   },
-  'undetected-marathon-cheats': {
-    title: 'Undetected Marathon Cheats? Loader Status Truth',
+  'undetected-the-isle-cheats': {
+    title: 'Undetected The Isle Cheats? Loader Status Truth',
     description:
-      'Undetected Marathon cheats explained—loader pauses, online/testing flags & Marathon anti-cheat limits without fake “forever safe” hype.',
+      'What “undetected” means for The Isle—loader pauses, Online/Testing flags & EAC limits. No forever-safe hype; check status before every session.',
   },
-  'marathon-cheats-missions-squad': {
-    title: 'Marathon Hack Presets | Squad & Solo Modes',
+  'the-isle-cheats-missions-squad': {
+    title: 'The Isle ESP Presets | Herd & Solo Grows',
     description:
-      'ESP distance, loot radar & aim smoothing for squad play vs solo queues—mode presets when cheats for Marathon feel too loud or too quiet.',
+      'ESP distance, water callouts & bite smoothing for herd play vs solo grows—mode presets when The Isle cheats feel too loud or too quiet on Evrima.',
   },
-  'are-marathon-cheats-safe': {
-    title: 'Are Marathon Cheats Safe? Ban Risk Before You Buy',
+  'are-the-isle-cheats-safe': {
+    title: 'Are The Isle Cheats Safe? Ban Risk Before You Buy',
     description:
-      'Are Marathon cheats safe? Real account, report & HWID ban risk, spoofer limits & what loader status means—no “unbannable” sales talk.',
+      'Are The Isle cheats safe? Real EAC account, report & HWID ban risk, spoofer limits & what loader status means—no “unbannable” sales talk.',
   },
   'cheat-codes': {
-    title: 'Marathon Cheat Codes vs Real Hacks Online',
+    title: 'The Isle Cheat Codes vs Real Hacks Online',
     description:
-      'Why console “codes” fail on live Marathon—what private ESP & external cheats change on Steam, Epic, or launcher PC when you buy real tools.',
+      'Why admin console codes fail on live The Isle—what private ESP & external loaders change on Steam PC when you buy maintained cheat software.',
   },
   'console-tips': {
-    title: 'Marathon Console Tips vs PC Cheats',
+    title: 'The Isle PC Setup vs Live Match Cheats',
     description:
-      'Legit settings vs Marathon hacks on PC—graphics, FPS & controls that help without third-party loaders or Bungie ToS traps.',
+      'Legit graphics, FPS & controls vs The Isle cheats on PC—when a private loader with ESP beats offline tricks and ToS-safe practice only.',
   },
   'use-codes': {
-    title: 'Activate Marathon Cheats After Checkout',
+    title: 'Activate The Isle Cheats After Checkout',
     description:
-      'Portal login, loader download & first-match checks after you buy Marathon hacks—preset saves without sketchy Discord builds.',
+      'Portal login, loader download & first-session checks after you buy The Isle cheats—preset saves without sketchy Discord build links.',
   },
   features: {
-    title: 'Marathon Hack Features | Lite vs Pro Modules',
+    title: 'The Isle Cheat Features | Lite vs Pro Modules',
     description:
-      'Full module list for Marathon private cheats—ESP wallhack, smoothing aimbot, stream proof & utilities—mapped to Lite, Pro & add-ons.',
+      'Full module list for The Isle cheats—dino ESP, bite assist, stream proof & utilities mapped to Lite, Pro & add-ons before you checkout.',
   },
   'console-cmds': {
-    title: 'Marathon Admin Commands vs Paid Cheats',
+    title: 'The Isle Admin Commands vs Paid Cheats',
     description:
-      'Admin tools on private hosts are not live-match Marathon hacks—why buyers choose external ESP loaders with portal updates instead.',
+      'Admin tools on private hosts are not live Evrima cheats—why buyers choose external ESP loaders with portal updates instead of console lists.',
   },
   'lite-vs-pro': {
-    title: 'Marathon Lite vs Pro | ESP or Soft Aim?',
+    title: 'Isle Lite vs Pro | ESP or Bite Assist?',
     description:
-      'Lite ESP vs Pro aimbot—who should buy which Marathon cheat tier, upgrade path & links to status before checkout on buymarathoncheats.com.',
+      'Lite dino ESP vs Pro bite assist—who should buy which tier, upgrade path & live status checks on cheats-isle.net before checkout.',
   },
   elite: {
-    title: 'Marathon Elite Tier Retired | Lite vs Pro Now',
+    title: 'Isle Elite Tier Retired | Lite vs Pro Now',
     description:
-      'Legacy Elite bookmarks—current Marathon cheats split into Lite ESP & Pro soft aim. Compare tiers & checkout when loader status is Online.',
+      'Legacy Elite bookmarks now map to Lite ESP & Pro bite assist. Compare tiers & checkout when loader status shows Online on cheats-isle.net.',
   },
   aimbot: {
-    title: 'Marathon Soft Aim Setup | FOV & Smoothing',
+    title: 'The Isle Bite Assist Setup | FOV & Smoothing',
     description:
-      'FOV aimbot settings, trigger aim discipline, bone select & smoothing aimbot defaults for Marathon fights—start conservative, then tune.',
+      'Bite assist FOV, hold-key discipline, bone select & smoothing defaults for The Isle grow fights—start conservative, then tune in community servers.',
   },
   esp: {
-    title: 'Marathon ESP Wallhack | Box & Skeleton ESP',
+    title: 'The Isle ESP Guide | Dino & World Markers',
     description:
-      'Marathon ESP cheat setup—box ESP, skeleton ESP, distance caps & loot radar reads for farming and PvP without unreadable screen clutter.',
+      'Set up The Isle ESP—boxes, skeletons, growth %, distance caps & carcass/water markers for farming and PvP without unreadable screen clutter.',
   },
   fov: {
-    title: 'Marathon Aim FOV Settings | Soft Aim Circles',
+    title: 'The Isle Bite Assist FOV | Natural Circles',
     description:
-      'Separate camera FOV from aimbot FOV—tight circles, trigger aim timing & map overlay scale so Marathon wallhack info stays believable.',
+      'Separate camera FOV from bite-assist search radius—tight circles, timing & map overlay scale so The Isle ESP stays believable in replays.',
   },
   skins: {
-    title: 'Marathon Skin Changer Guide | Local Preview',
+    title: 'Isle Skin Changer Guide | Local Preview',
     description:
-      'Marathon skin cosmetics hack basics—what skin changer previews on your PC vs what squadmates see online & stream recording caveats.',
+      'The Isle skin preview basics—what skin changer shows on your PC vs what other players see online, plus stream recording caveats.',
   },
   'patch-day': {
-    title: 'Marathon Patch Day Checklist | Loader Pause',
+    title: 'The Isle Patch Day Checklist | Loader Pause',
     description:
-      'Marathon patch day checklist—check loader status, wait for rebuilds & when to pause cheats after Bungie updates & BattlEye bumps.',
+      'Patch-day checklist—check loader status, wait for rebuilds & when to pause cheats after The Isle or EAC updates before you queue Evrima.',
   },
   hwid: {
-    title: 'Marathon HWID Ban Fix | Spoofer vs New Account',
+    title: 'Isle HWID Ban Fix | Spoofer vs New Account',
     description:
-      'Spot hardware bans vs account bans, spoofer setup order & when Marathon HWID spoofer beats a fresh Steam, Epic, or launcher login.',
+      'Hardware bans vs account bans on The Isle—spoofer setup order & when Isle HWID spoofer beats a fresh Steam login after EAC flags.',
   },
   'buy-guide': {
-    title: 'How to Buy Marathon Cheats | 2026 Guide',
+    title: 'How to Buy The Isle Cheats | 2026 Guide',
     description:
-      'How to buy Marathon cheats—cheat subscription vs keys, Lite ESP vs Pro aimbot, loader status checks & instant delivery expectations.',
+      'How to buy The Isle cheats—pick Lite ESP or Pro bite assist, verify loader status, portal delivery & what to expect on first launch.',
   },
   bones: {
-    title: 'Marathon Aimbot Bones | Head vs Chest',
+    title: 'The Isle Bone Select | Head vs Body',
     description:
-      'Bone select for Marathon smoothing aimbot—head, chest & shotgun profiles with visibility checks so trigger aim stays believable.',
+      'Bone select for bite assist—head vs chest for different dinos, visibility checks & per-species presets so locks stay believable in grow fights.',
   },
   'eac-error': {
-    title: 'Marathon BattlEye Error | Fix or HWID Ban',
+    title: 'The Isle EAC Error | Fix or HWID Ban',
     description:
-      'BattlEye launch errors vs Marathon HWID bans—driver checks, overlay conflicts & when HWID spoofer beats random free mod menus.',
+      'EAC startup errors vs HWID bans on The Isle—verify game files, repair the service & when to buy spoofer or UGC instead of mod menus.',
   },
   external: {
-    title: 'Marathon External & Cloud DMA | Loader 101',
+    title: 'The Isle External Loader | Cloud DMA 101',
     description:
-      'Marathon external hack & cloud DMA basics—portal delivery, loader updates, stream-proof paths & safer installs than free mod menus.',
+      'External The Isle loaders—portal delivery, cloud configs, stream-proof paths & safer installs than free mod menus from random links.',
   },
   'stream-proof': {
-    title: 'Marathon Stream Proof Cheat | OBS Safe ESP',
+    title: 'The Isle Stream Proof ESP | OBS Safe',
     description:
-      'Hide Marathon streamproof ESP from OBS & capture cards—toggle tests, what still shows on stream & creator tier picks for private cheats.',
+      'Hide The Isle ESP from OBS & capture cards—toggle tests, what still shows on stream & creator-friendly presets for private cheats.',
   },
   'map-overlay': {
-    title: 'Marathon Map Overlay Hack | 2D Radar ESP',
+    title: 'The Isle Map Overlay | 2D Dino Radar',
     description:
-      'Marathon map overlay hack & 2D radar—zoom rings, loot radar dots & FOV cones paired with box ESP for route planning in dense tiles.',
+      'Map overlay & 2D radar—zoom rings, threat dots & view cones paired with dino ESP for route planning across Evrima and Horde maps.',
   },
   loot: {
-    title: 'Marathon Loot Radar & Ammo ESP Guide',
+    title: 'The Isle World ESP | Water, Carcass & Herbs',
     description:
-      'Loot radar, ammo ESP & container markers—distance caps and filters so Marathon ESP cheats stay readable during long farm sessions.',
+      'World ESP for water, carcass, herbs & nests—distance caps and filters so resource markers stay readable on long grow sessions.',
   },
   vehicles: {
-    title: 'Marathon ESP Boxes | Colors & Skeletons',
+    title: 'The Isle ESP Boxes | Colors & Skeletons',
     description:
-      'Box ESP vs skeleton ESP, team colors & snaplines—readable Marathon wallhack layouts for open maps without tanking FPS.',
+      'Box vs skeleton ESP, species colors & snaplines—readable The Isle player layouts for open terrain without tanking FPS on low-end PCs.',
   },
   cameras: {
-    title: 'Marathon ESP Distance & Radar Zoom',
+    title: 'The Isle ESP Distance & Radar Zoom',
     description:
-      'Draw distance, loot radar zoom & overlay opacity—performance-friendly Marathon ESP cheat settings before you raise radar hack range.',
+      'Draw distance, radar zoom & overlay opacity—performance-friendly ESP settings before you raise dino marker range on Evrima servers.',
   },
   recoil: {
-    title: 'Marathon No Recoil & RCS Control Guide',
+    title: 'The Isle Melee Timing & Bite Assist',
     description:
-      'No recoil cheat myths, recoil control & RCS-style helpers with soft aim—what helps tracking in Marathon without blatant no-spread hacks.',
+      'Melee timing myths & bite-assist helpers for The Isle—what actually helps tracking in grow fights without blatant auto-bite toggles.',
   },
   roles: {
-    title: 'Marathon ESP Filters by Role & Faction',
+    title: 'The Isle ESP Filters | Species & Threat',
     description:
-      'Role-colored ESP for enemies, objectives & allies—priority filters so Marathon skeleton ESP stays legible in crowded defense waves.',
+      'Species-colored ESP for carnivores, herbivores & threats—priority filters so skeleton ESP stays legible in crowded herd fights.',
   },
-  'buy-marathon-aimbot-ranked': {
-    title: 'Buy Marathon Aimbot | Pro Checkout Path',
+  'buy-isle-combat-assist-ranked': {
+    title: 'Buy The Isle Bite Assist | Pro Checkout',
     description:
-      'High-intent buy flow for Marathon Pro aimbot—status check, smoothing aimbot presets & checkout steps before ranked-style content.',
+      'Buy flow for Pro bite assist—status check, smoothing presets & checkout steps before high-stakes Evrima or official server grows.',
   },
   dupe: {
-    title: 'Marathon Dupe Rumors | Scam vs Real Cheats',
+    title: 'The Isle Dupe Scams vs Real Cheats',
     description:
-      'Dupe exploit chatter vs server-side checks—why Marathon hacked account scams fail & buyers stick to maintained private loaders instead.',
+      'Dupe exploit rumors vs server-side checks—why The Isle account scams fail & buyers stick to maintained private loaders on cheats-isle.net.',
   },
   free: {
-    title: 'Free Marathon Cheats? Risks of Mod Menus & Hydra',
+    title: 'Free The Isle Cheats? Mod Menu Risks',
     description:
-      'Free Marathon mod menu links & “hydra cheat Marathon” scams—malware, stale offsets & bans. Use official checkout & loader status instead.',
+      'Free mod menus & scam loaders—malware, stale offsets & EAC bans. Use official checkout & live loader status on cheats-isle.net instead.',
   },
   steam: {
-    title: 'Marathon Cheats on Steam, Epic & Launcher',
+    title: 'The Isle Cheats on Steam PC',
     description:
-      'Launch Marathon through Steam on Windows PC—anti-cheat EULA, Windows specs & baseline prep before installing external cheats.',
+      'Run The Isle on Windows Steam—EAC expectations, PC specs & baseline prep before installing external ESP or bite assist loaders.',
   },
   settings: {
-    title: 'Marathon Cheat Settings | ESP & Aimbot 2026',
+    title: 'Best The Isle Settings | FPS & Controls 2026',
     description:
-      'Starter presets for Marathon ESP, loot radar, smoothing aimbot FOV & map overlay—safe defaults for your first session with private cheats.',
+      'Graphics, sensitivity & keybind baselines for The Isle—stable FPS and readable HUD before you tune ESP or bite assist modules.',
   },
-  'marathon-aimbot-silent-magic-bullet': {
-    title: 'Marathon Silent Aim & Magic Bullet Myths',
+  'isle-combat-assist-silent-magic-bullet': {
+    title: 'Silent Aim Myths on The Isle | EAC Risk',
     description:
-      'Silent aim claims in Marathon—server validation, visible shots & why magic bullet toggles spike ban risk vs light smoothing aimbot.',
+      'Silent aim & magic bullet claims in The Isle—server validation, visible bites & why extreme toggles spike EAC report risk vs soft assist.',
   },
-  'marathon-loot-aim': {
-    title: 'Marathon Loot ESP + Soft Aim Combo',
+  'isle-resources-aim': {
+    title: 'The Isle Loot ESP + Bite Assist Combo',
     description:
-      'Pair loot radar with soft aim for fast pickup routes—ranges, party callouts & when ammo ESP matters more than trigger aim.',
+      'Pair world ESP with bite assist for faster grow routes—ranges, herd callouts & when carcass markers matter more than combat locks.',
   },
-  'marathon-esp-wallhack': {
-    title: 'Buy Marathon ESP | Lite Wallhack Checkout',
+  'isle-esp-ESP': {
+    title: 'Buy The Isle ESP | Lite Checkout Path',
     description:
-      'Buy Marathon ESP wallhack on Lite—what shows in missions, checkout flow & when to add Pro smoothing aimbot after status is Online.',
+      'Buy The Isle ESP on Lite—growth readouts, world markers & checkout flow. Add Pro bite assist after status shows Online.',
   },
-  'marathon-movement-macros': {
-    title: 'Marathon Auto-Parry vs Soft Aim (Pro)',
+  'isle-movement-macros': {
+    title: 'The Isle Macros vs Bite Assist',
     description:
-      'Melee timing scripts vs Pro soft aim—what to enable in close combat & when to disable helpers during heavy anti-cheat weeks.',
+      'Movement macros vs Pro bite assist—what to avoid in Evrima PvP & when to disable automation during heavy EAC patch weeks.',
   },
-  'marathon-patch-day-checklist': {
-    title: 'Marathon Javelin Patch Day Checklist | Dec 2026',
+  'isle-patch-day-checklist': {
+    title: 'The Isle Patch Day Steps | Dec 2026',
     description:
-      'Patch-day checklist for Marathon cheats Dec 2026—status page, Discord #status, loader rebuild timing & when to queue after Javelin updates.',
+      'Quick patch-day steps—status page, portal rebuild timing & when to queue after The Isle or EAC updates. Full checklist on /blog/patch-day/.',
   },
-  'marathon-anti-cheat-undetected': {
-    title: 'Marathon Anti-Cheat vs “Undetected” Cheats',
+  'isle-anti-cheat-undetected': {
+    title: 'EAC & Undetected Labels on The Isle',
     description:
-      'Bungie anti-cheat plus server checks—what Marathon external hacks can still do, what gets blocked & how loader status updates.',
+      'How EAC and server checks interact with external cheats—what loaders can still do, what gets blocked & how status updates after patches.',
   },
-  'marathon-cheats-aimbot-esp': {
-    title: 'Buy Marathon Cheats | ESP + Aim Path 2026',
+  'isle-accounts': {
+    title: 'The Isle Accounts After Bans | HWID Tips',
     description:
-      'Featured Marathon cheats 2026 path—check hack status, pick Lite ESP or Pro aimbot, checkout safely & tune presets before public play.',
-  },
-  'marathon-accounts': {
-    title: 'Marathon Accounts After Bans | HWID & Fresh IDs',
-    description:
-      'New accounts after HWID bans—hardware flags, spoofer timing, UGC appeals & habits before you buy Marathon hacks on a rebuilt PC.',
+      'Fresh accounts after HWID bans—hardware flags, spoofer timing, UGC appeals & habits before you buy The Isle cheats on a rebuilt PC.',
   },
 };
 

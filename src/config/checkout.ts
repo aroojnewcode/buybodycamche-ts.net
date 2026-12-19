@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  marathon: 'marathon',
+  isle: 'isle',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,49 +23,36 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'marathon';
+  return 'isle';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'marathon'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'isle'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'marathon'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'isle'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'marathon'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'isle'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'marathon'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'isle'): string {
   return CHECKOUT[product];
 }
 
-/** Default marathon tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('marathon');
+/** default isle tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('isle');
 
-/** Map internal product slugs to on-site checkout hops. */
-export function checkoutForSlug(slug: string): string {
-  switch (slug) {
-    case 'unlock-all':
-      return checkoutPath('skinChanger');
-    case 'hwid-spoofer':
-      return checkoutPath('hwidSpoofer');
-    case 'ugc':
-    case 'account-recovery':
-      return checkoutPath('ugc');
-    case 'lite':
-    case 'pro':
-    case 'elite':
-    default:
-      return checkoutPath('marathon');
-  }
+/** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
+export function checkoutForSlug(_slug: string): string {
+  return checkoutPath('isle');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -76,7 +63,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'marathon') return checkoutPath('marathon');
+    if (slug === 'isle') return checkoutPath('isle');
   }
 
   if (!href.startsWith('http')) {
@@ -102,11 +89,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('marathon-cheats') ||
-    href.includes('%2Fproducts%2Fmarathon') ||
-    href.includes('/products/marathon')
+    href.includes('the-isle-novaxware') ||
+    href.includes('%2Fproducts%2Fthe-isle-novaxware') ||
+    href.includes('the-isle-cheats') ||
+    href.includes('%2Fproducts%2Fisle') ||
+    href.includes('/products/isle')
   ) {
-    return checkoutPath('marathon');
+    return checkoutPath('isle');
   }
 
   return href;

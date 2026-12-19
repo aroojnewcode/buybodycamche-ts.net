@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("Marathon hack products hub", ROUTES.products);
-const productsHubAlt = link("main Marathon products catalog", ROUTES.products);
+const productsHub = link("The Isle cheat products hub", ROUTES.products);
+const productsHubAlt = link("main The Isle products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("Marathon skin changer", "/go/skin-changer/");
+const skin = link("The Isle skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("Marathon buy guides archive", ROUTES.blog);
+const blog = link("The Isle buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
-const proPage = link("Pro aimbot tier page", ROUTES.productsPro);
+const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "Marathon hacks features guide",
+  "The Isle cheats features guide",
   blogPostPath("features"),
 );
 const guideLiteVsPro = link("Lite vs Pro guide", blogPostPath("lite-vs-pro"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "Marathon patch day checklist",
+  "The Isle patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a Marathon cheat subscription worth it",
+  "is a The Isle cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -80,18 +80,18 @@ const guideHwid = link(
   blogPostPath("hwid"),
 );
 const guideEacInit = link(
-  "Marathon anti-cheat failed to initialize troubleshooting guide",
+  "EAC failed to initialize troubleshooting guide",
   blogPostPath("eac-error"),
 );
-const guideRecoil = link("aimbot and soft aim guide", blogPostPath("aimbot"));
+const guideAimbot = link("combat assist and bite assist guide", blogPostPath("aimbot"));
 export const siteFaqs: SiteFaqItem[] = [
   {
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if Marathon hacks are online?",
+    q: "Where do I check if The Isle cheats are online?",
     a: a(
-      "The status line is on buymarathoncheats.com and in the Discord #status channel. Always check it after a Marathon update, a major patch, or a Marathon anti-cheat update.",
+      "The status line is on cheats-isle.net and in the Discord #status channel. Always check it after a The Isle update, a major patch, or a EAC update.",
     ),
   },
   {
@@ -100,16 +100,16 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching Marathon, and start the loader before the game so Marathon anti-cheat sees a clean launch order.",
+      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching The Isle, and start the loader before the game so EAC sees a clean launch order.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using Marathon hacks?",
+    q: "Can I get banned using The Isle cheats?",
     a: a(
-      "Yes, any third-party software carries risk. Marathon anti-cheat, server-side checks and admin reports all evolve, and Marathon bans can follow your Steam on Windows PC account and hardware. Read the current status and accept the risk before use.",
+      "Yes, any third-party software carries risk. EAC, server-side checks and admin reports all evolve, and The Isle bans can follow your Steam on Windows PC account and hardware. Read the current status and accept the risk before use.",
     ),
   },
   {
@@ -118,7 +118,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "Marathon on Steam on Windows PC for PC, Windows 10/11 64-bit only. Marathon console editions, macOS and Linux are not supported.",
+      "The Isle on Steam on Windows PC for PC, Windows 10/11 64-bit only. The Isle console editions, macOS and Linux are not supported.",
     ),
   },
   {
@@ -135,53 +135,53 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("Marathon Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("The Isle Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is Marathon ESP and what does it show?",
-    a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add soft aim on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
+    q: "What is The Isle ESP and what does it show?",
+    a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add bite assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
     scopes: ["lite", "pro"],
   },
   {
     id: "esp-vs-scripts",
     topic: "esp",
     icon: "faqEspVsScripts",
-    q: "What is the difference between ESP and aimbot?",
-    a: `ESP and map overlay are information overlays, they never move your mouse. Aimbot, Soft Aim and Shot timing assist are aim assist modules on ${pro} and ${pro}. You can run ESP-only on ${lite} and keep a much quieter footprint in a match.`,
+    q: "What is the difference between ESP and combat assist?",
+    a: `ESP and map overlay are information overlays, they never move your mouse. Combat assist, Bite assist and Shot timing assist are aim assist modules on ${pro} and ${pro}. You can run ESP-only on ${lite} and keep a much quieter footprint in a match.`,
   },
   {
     id: "which-tier-esp",
     topic: "plans",
     icon: "faqWhichTierEsp",
     q: "Which tier do I need for ESP only?",
-    a: `${lite} is awareness only: Player ESP, Player and squad ESP, map overlay, FOV hack and stream-proof overlay. ${pro} adds Aimbot, Soft Aim and Shot timing assist. ${pro} adds farm helpers, Skin unlock and priority patches.`,
+    a: `${lite} is awareness only: Player ESP, Player and pack ESP, map overlay, FOV hack and stream-proof overlay. ${pro} adds Combat assist, Bite assist and Shot timing assist. ${pro} adds farm helpers, Skin unlock and priority patches.`,
     scopes: ["lite"],
   },
   {
     id: "which-tier-scripts",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "Which tier includes Aimbot and Shot timing assist?",
-    a: `${pro} ships soft aim / precision aimbot, target select, recoil helpers and shot timing assist. ${pro} includes everything in Pro plus objective helpers and Skin unlock. ${lite} has no aim assist, it is overlay only.`,
+    q: "Which tier includes Combat assist and Shot timing assist?",
+    a: `${pro} ships bite assist / precision combat assist, target select, strike timing helpers and shot timing assist. ${pro} includes everything in Pro plus objective helpers and Skin unlock. ${lite} has no aim assist, it is overlay only.`,
     scopes: ["pro"],
   },
   {
     id: "aim-modes",
     topic: "scripts",
     icon: "faqEspVsScripts",
-    q: "Aimbot or Soft Aim, which should I use?",
-    a: `Hard aimbot snaps aim and shot placement more aggressively and looks obvious in replays. Soft Aim only nudges shot placement toward the target with smoothing, which looks closer to a human. Start with Soft Aim, a small FOV and a humanized smoothing value. See the ${guideRecoil}.`,
+    q: "Combat assist or Bite assist, which should I use?",
+    a: `Hard combat assist snaps aim and shot placement more aggressively and looks obvious in replays. Bite assist only nudges shot placement toward the target with smoothing, which looks closer to a human. Start with Bite assist, a small FOV and a humanized smoothing value. See the ${guideAimbot}.`,
     scopes: ["pro"],
   },
   {
     id: "no-shot timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does shot timing assist work in Marathon?",
-    a: `Shot timing assist compensates for team fight variance with per-weapon profiles, rifle, SMG, shotgun and pistol presets. Keep compensation below 100% so shots still look natural, and test each lineup in quick play before risking a live Competitive queue.`,
+    q: "How does shot timing assist work in The Isle?",
+    a: `Shot timing assist compensates for team fight variance with per-weapon profiles, rifle, mid-tier dino, carnivore bite and pistol presets. Keep compensation below 100% so shots still look natural, and test each lineup in community servers before risking a live Competitive queue.`,
     scopes: ["pro"],
   },
   {
@@ -189,14 +189,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqRankTiers",
     q: "How do you rank Lite vs Pro?",
-    a: `${lite} is ESP and map overlay. ${pro} adds soft aim, timing helpers, farm helpers, and cosmetic previews. Compare in ${guideLiteVsPro}, then checkout on ${litePage} or ${proPage}.`,
+    a: `${lite} is ESP and map overlay. ${pro} adds bite assist, timing helpers, farm helpers, and cosmetic previews. Compare in ${guideLiteVsPro}, then checkout on ${litePage} or ${proPage}.`,
   },
   {
     id: "elite-slots",
     topic: "plans",
     icon: "faqEliteSlots",
     q: "When are Pro checkout slots limited?",
-    a: `Slot caps keep patch delivery fast after Marathon or Marathon anti-cheat updates. Check live status at /status/ before checkout, or read ${guideLiteVsPro}.`,
+    a: `Slot caps keep patch delivery fast after The Isle or EAC updates. Check live status at /status/ before checkout, or read ${guideLiteVsPro}.`,
     scopes: ["pro"],
   },
   {
@@ -210,18 +210,18 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are Marathon hacks guaranteed?",
+    q: "Are The Isle cheats guaranteed?",
     a: a(
-      "No. Online is a point-in-time label on the homepage status banner, not a permanent guarantee. Re-check after every Marathon or Marathon patch. Stop if status shows updating, testing or detected, and never play on your main account while status is unclear.",
+      "No. Online is a point-in-time label on the homepage status banner, not a permanent guarantee. Re-check after every The Isle or The Isle patch. Stop if status shows updating, testing or detected, and never play on your main account while status is unclear.",
     ),
   },
   {
     id: "esp-safer",
     topic: "safety",
     icon: "faqEspSafer",
-    q: "Is ESP-only safer than aimbot?",
+    q: "Is ESP-only safer than combat assist?",
     a: a(
-      "ESP is quieter than an obvious aimbot or perfect green-timing pattern in a replay, but it is still a cheat. Opponents, clips and Marathon anti-cheat do not ignore overlays because aim assist is off. Conservative presets and sensible reaction timing reduce reports.",
+      "ESP is quieter than an obvious combat assist or perfect green-timing pattern in a replay, but it is still a cheat. Opponents, clips and EAC do not ignore overlays because aim assist is off. Conservative presets and sensible reaction timing reduce reports.",
     ),
   },
   {
@@ -237,7 +237,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "safety",
     icon: "faqHwidWhen",
     q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Steam on Windows PC account with Marathon, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Steam on Windows PC account with The Isle, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: "ugc-what",
@@ -259,15 +259,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the Marathon install?",
-    a: `Marathon Cheats runs external with cloud config sync, no files are written into the Marathon install directory. Marathon anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the The Isle install?",
+    a: `The Isle Cheats runs external with cloud config sync, no files are written into the The Isle install directory. EAC risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as Marathon hacks?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid Marathon hacks are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as The Isle cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid The Isle cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -296,24 +296,24 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqWhoPro",
     q: "Who should buy Pro?",
-    a: `Buyers who want soft aim, timing helpers, farm modules, and skin previews on top of Lite ESP. See ${guideLiteVsPro}, then checkout on ${proPage}.`,
+    a: `Buyers who want bite assist, timing helpers, farm modules, and skin previews on top of Lite ESP. See ${guideLiteVsPro}, then checkout on ${proPage}.`,
     scopes: ["pro"],
   },
   {
     id: "eac-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a Marathon anti-cheat or Marathon update?",
+    q: "What should I do after a EAC or The Isle update?",
     a: a(
-      "Check buymarathoncheats.com status and Discord #status. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test in quick play first. The Marathon patch day checklist covers the full routine.",
+      "Check cheats-isle.net status and Discord #status. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test in community servers first. The The Isle patch day checklist covers the full routine.",
     ),
   },
   {
     id: "eac-init",
     topic: "setup",
     icon: "faqEacUpdate",
-    q: "Marathon anti-cheat says it failed to initialize, is that a ban?",
-    a: `Usually not. It is most often a broken Marathon anti-cheat install, a service conflict or a blocked driver. Verify Marathon files in Steam on Windows PC, reinstall Marathon anti-cheat from the Marathon install and restart before assuming a ban. See the ${guideEacInit}; if it is a real ban, check ${ugcInit}.`,
+    q: "EAC says it failed to initialize, is that a ban?",
+    a: `Usually not. It is most often a broken EAC install, a service conflict or a blocked driver. Verify The Isle files in Steam on Windows PC, reinstall EAC from the The Isle install and restart before assuming a ban. See the ${guideEacInit}; if it is a real ban, check ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,15 +321,15 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and Marathon client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and The Isle client build. Staff walk through loader setup live.",
     ),
   },
   {
     id: "server-types",
     topic: "plans",
     icon: "faqServerModes",
-    q: "Do tiers work on matches, ranked queues and quick play?",
-    a: `Yes, ${lite} and ${pro} include presets for matches, ranked queues and quick play in the portal. Tune ESP distance, aim FOV and smoothing before your first lane duel or objective push.`,
+    q: "Do tiers work on matches, official servers and community servers?",
+    a: `Yes, ${lite} and ${pro} include presets for matches, official servers and community servers in the portal. Tune ESP distance, aim FOV and smoothing before your first lane fight or objective push.`,
   },
   {
     id: "zoom-hack",
@@ -343,7 +343,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "vehicle-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What does Player and squad ESP highlight?",
+    q: "What does Player and pack ESP highlight?",
     a: `Opponents and teammates, cover angles, ziplines, loot hotspots and escape routes, filtered by role and distance. All tiers include it, and the ${link("readable ESP layout tips", blogPostPath("esp"))} explains how to keep the screen readable.`,
     scopes: ["lite", "pro"],
   },
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private Marathon hacks?",
+    q: "What are private The Isle cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. Marathon Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. The Isle Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "Marathon topics",
-    title: "Browse Marathon hack answers by category",
+    eyebrow: "The Isle topics",
+    title: "Browse The Isle cheat answers by category",
     subtitle:
-      "Filter Marathon plans, ESP, aimbot, products, setup and buy-guide answers.",
+      "Filter The Isle plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -451,9 +451,9 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-guide-start",
       topic: "blog",
       icon: "faqBlogGuideStart",
-      q: "Should I use practice-mode commands in live Quick Play or Competitive?",
+      q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. quick play-mode and offline trainer tools only work when you host quick play offline. Live Competitive, matches and team fights need separate Marathon hacks from buymarathoncheats.com tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate The Isle cheats from cheats-isle.net tiers, and carries ban risk.",
       ),
     },
     {
@@ -461,7 +461,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: "blog",
       icon: "faqBlogGuideTier",
       q: "Which tier matches this guide?",
-      a: `ESP and map overlay guides → ${lite}. Aimbot and shot timing guides → ${pro}. Farm helpers and Skin unlock topics → ${pro}.`,
+      a: `ESP and map overlay guides → ${lite}. Combat assist and shot timing guides → ${pro}. Farm helpers and Skin unlock topics → ${pro}.`,
     },
     {
       id: "blog-guide-status",
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each Marathon update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each The Isle update or major patch.",
       ),
     },
   ],
@@ -487,9 +487,9 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-setup-lobby",
       topic: "blog",
       icon: "faqBlogSetupLobby",
-      q: "Should I test in the quick play first?",
+      q: "Should I test in the community servers first?",
       a: a(
-        "Yes. Load conservative presets in quick play or low-pop bot matches before busy matches, ranked queues and PvPs. Tune aim FOV, smoothing and ESP distance caps over several sessions.",
+        "Yes. Load conservative presets in community servers or low-pop bot matches before busy matches, official servers and PvPs. Tune aim FOV, smoothing and ESP distance caps over several sessions.",
       ),
     },
   ],
@@ -499,7 +499,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: "blog",
       icon: "faqBlogGuideTier",
       q: "Are all modules in this article on every tier?",
-      a: `No. Lite is ESP, map overlay and FOV only; ${pro} adds Aimbot, Soft Aim and Shot timing assist; ${pro} adds farm helpers and Skin unlock. Check the compare table before checkout.`,
+      a: `No. Lite is ESP, map overlay and FOV only; ${pro} adds Combat assist, Bite assist and Shot timing assist; ${pro} adds farm helpers and Skin unlock. Check the compare table before checkout.`,
     },
   ],
   Updates: [
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-eac",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a Marathon patch?",
+      q: "How fast do builds update after a The Isle patch?",
       a: `Pro builds get priority delivery when slots are open; Lite follows once the build is verified. Do not launch until the banner is green, see the ${guidePatch}.`,
     },
   ],
@@ -516,9 +516,9 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-trouble-eac",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "Is a Marathon anti-cheat error always a ban?",
+      q: "Is a EAC error always a ban?",
       a: a(
-        "No. Start with Steam on Windows PC file verification, a Marathon anti-cheat reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.",
+        "No. Start with Steam on Windows PC file verification, a EAC reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.",
       ),
     },
   ],
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after Marathon update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after The Isle update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -575,7 +575,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       topic: "esp",
       icon: "faqBlogSlugEsp",
       q: "Which tier covers ESP and map overlay from this article?",
-      a: `${lite} includes Player ESP, Player and squad ESP, map overlay and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
+      a: `${lite} includes Player ESP, Player and pack ESP, map overlay and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
     });
   }
   if (
@@ -588,8 +588,8 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       id: "blog-slug-scripts",
       topic: "scripts",
       icon: "faqBlogSlugScripts",
-      q: "Which tier includes the aimbot and shot timing modules in this article?",
-      a: `${pro} and ${pro} ship soft aim, target select and shot timing assist. ${lite} is ESP and map overlay only.`,
+      q: "Which tier includes the combat assist and shot timing modules in this article?",
+      a: `${pro} and ${pro} ship bite assist, target select and shot timing assist. ${lite} is ESP and map overlay only.`,
     });
   }
   if (slug.includes("hwid") || slug.includes("ban") || slug.includes("eac")) {
@@ -598,7 +598,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       topic: "products",
       icon: "faqBlogSlugHwid",
       q: "Does this article replace HWID or UGC products?",
-      a: `Recovery and Marathon anti-cheat guides complement ${link("HWID recovery product details", productPath("hwid-spoofer"))} and ${link("UGC case-tracking page", productPath("ugc"))}, read product pages for workflow scope and realistic outcomes.`,
+      a: `Recovery and EAC guides complement ${link("HWID recovery product details", productPath("hwid-spoofer"))} and ${link("UGC case-tracking page", productPath("ugc"))}, read product pages for workflow scope and realistic outcomes.`,
     });
   }
   if (slug.includes("stream")) {
@@ -665,13 +665,13 @@ export const compareRows = [
     pro: true,
   },
   {
-    feature: "Precision aimbot / soft aim",
-    icon: "featureAimbot" as const,
+    feature: "Precision combat assist / bite assist",
+    icon: "featureaimbot" as const,
     lite: false,
     pro: true,
   },
   {
-    feature: "Soft Aim (smoothed)",
+    feature: "Bite assist (smoothed)",
     icon: "softAim" as const,
     lite: false,
     pro: true,
@@ -695,7 +695,7 @@ export const compareRows = [
     pro: true,
   },
   {
-    feature: "Playstyle profiles (matches, ranked queues, quick play)",
+    feature: "Playstyle profiles (matches, official servers, community servers)",
     icon: "stepCrosshair" as const,
     lite: false,
     pro: true,

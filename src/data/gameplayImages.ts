@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase Marathon shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase The Isle shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('marathon-shot-5')),
-  vehicleEsp: fromMedia(blogMediaById('marathon-shot-4')),
-  combatOverlay: fromMedia(blogMediaById('marathon-shot-2')),
-  aimbotFov: fromMedia(blogMediaById('marathon-shot-6')),
-  airEsp: fromMedia(blogMediaById('marathon-shot-1')),
-  groundEsp: fromMedia(blogMediaById('marathon-shot-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('marathon-shot-7')),
-  hackResults: fromMedia(blogMediaById('marathon-shot-2')),
-  menuVisuals: fromMedia(blogMediaById('marathon-shot-3')),
-  menuWorld: fromMedia(blogMediaById('marathon-shot-5')),
-  menuAimbot: fromMedia(blogMediaById('marathon-shot-6')),
-  menuMisc: fromMedia(blogMediaById('marathon-shot-1')),
+  espMapOverlay: fromMedia(blogMediaById('isle-shot-5')),
+  vehicleEsp: fromMedia(blogMediaById('isle-shot-4')),
+  combatOverlay: fromMedia(blogMediaById('isle-shot-2')),
+  aimbotFov: fromMedia(blogMediaById('isle-shot-6')),
+  airEsp: fromMedia(blogMediaById('isle-shot-1')),
+  groundEsp: fromMedia(blogMediaById('isle-shot-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('isle-shot-7')),
+  hackResults: fromMedia(blogMediaById('isle-shot-2')),
+  menuVisuals: fromMedia(blogMediaById('isle-shot-3')),
+  menuWorld: fromMedia(blogMediaById('isle-shot-5')),
+  menuAimbot: fromMedia(blogMediaById('isle-shot-6')),
+  menuMisc: fromMedia(blogMediaById('isle-shot-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

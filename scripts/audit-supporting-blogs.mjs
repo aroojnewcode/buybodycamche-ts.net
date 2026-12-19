@@ -7,7 +7,7 @@ import path from 'node:path';
 import { BLOG_SUPPORT_OF } from './seo-support-config.mjs';
 
 const dist = path.resolve('dist');
-const SITE = 'https://buymarathoncheats.com';
+const SITE = 'https://cheats-isle.net';
 
 function pick(html, re) {
   const m = html.match(re);
@@ -59,7 +59,7 @@ for (const { slug, canonical } of BLOG_SUPPORT_OF) {
     titleOverlap,
     uniqueQueryAngle:
       slug.includes('silent-magic') ||
-      slug.includes('wallhack') ||
+      slug.includes('ESP') ||
       slug.includes('loot-aim') ||
       slug.includes('undetected') ||
       slug.includes('anti-cheat'),

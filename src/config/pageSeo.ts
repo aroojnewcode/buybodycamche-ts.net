@@ -13,125 +13,125 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Buy Marathon Cheats 2026 | Lite, Pro & ESP',
+    title: 'The Isle Cheats 2026 | Evrima ESP & Bite Assist',
     description:
-      'Buy undetected Marathon cheats on Steam PC—Lite ESP, Pro soft aim, spoofer & utilities. Check loader status after patches, checkout when online.',
-    h1: 'Marathon Cheats',
-    h2: 'Aimbot, ESP & Wallhack',
+      'Buy The Isle cheats on Steam PC—dino ESP, bite assist, HWID spoofer & utilities. Check live loader status after EAC patches, then checkout.',
+    h1: 'The Isle Cheats',
+    h2: 'ESP, bite assist & survival tools',
   },
-  '/products/marathon-cheats/': {
-    title: 'Buy Marathon Cheats | Lite, Pro & Utilities',
+  '/products/the-isle-cheats/': {
+    title: 'Buy The Isle Cheats | Novax Loader & Tiers',
     description:
-      'Shop Marathon cheats Lite & Pro plus HWID spoofer, skin preview, UGC & Cloud DMA. Compare tiers, live status, secure checkout on Steam PC.',
-    h1: 'Buy Marathon Cheats',
-    h2: 'ESP, Aimbot & HWID Spoofer',
+      'Shop The Isle cheats—Lite dino ESP, Pro bite assist, spoofer, skin preview & Cloud DMA. Compare modules, live status & secure checkout on PC.',
+    h1: 'Buy The Isle Cheats',
+    h2: 'ESP, bite assist & utilities',
   },
-  '/products/marathon-cheats/lite/': {
-    title: 'Marathon Lite Cheats | ESP Wallhack 2026',
+  '/products/the-isle-cheats/lite/': {
+    title: 'The Isle ESP Cheats | Dino & World Radar',
     description:
-      'Marathon Lite ESP wallhack—player boxes, loot & extraction markers, map overlay. No aimbot; ideal awareness for runs. Check loader status first.',
-    h1: 'Marathon ESP Cheat — Wallhack & Radar',
+      'Lite tier: player dino ESP, growth readouts, water & carcass markers, map overlay & stream-proof display. Check loader status, then buy access.',
+    h1: 'The Isle ESP — Dino Awareness & Radar',
   },
-  '/products/marathon-cheats/pro/': {
-    title: 'Buy Marathon Pro Cheats | Soft Aim 2026',
+  '/products/the-isle-cheats/pro/': {
+    title: 'The Isle Pro Cheats | Bite Assist & ESP',
     description:
-      'Marathon Pro adds soft aim & aimbot to full Lite ESP. Tune FOV & smoothing for PvP extracts—verify undetected loader status, then buy access.',
-    h1: 'Marathon Aimbot Cheats — Soft Aim & ESP',
+      'Pro adds bite assist & combat tuning to full Lite ESP—FOV, smoothing & bone select for grow fights. Verify Online status on cheats-isle.net, then buy.',
+    h1: 'The Isle Pro — Bite Assist & Full ESP',
   },
-  '/products/marathon-cheats/unlock-all/': {
-    title: 'Marathon Skin Changer | Cosmetic Preview',
+  '/products/the-isle-cheats/unlock-all/': {
+    title: 'The Isle Skin Changer | Local Preview',
     description:
-      'Marathon skin changer for local cosmetic preview on your PC. Browse skins & loadouts client-side; separate utility checkout from combat tiers.',
-    h1: 'Marathon Skin Changer Hack — Unlock Skins',
+      'Preview dinosaur skins on your PC with the Isle skin changer. Client-side only—separate utility checkout from combat modules on cheats-isle.net.',
+    h1: 'Isle Skin Changer — Local Cosmetic Preview',
   },
-  '/products/marathon-cheats/hwid-spoofer/': {
-    title: 'Marathon HWID Spoofer | Hardware Ban Reset',
+  '/products/the-isle-cheats/hwid-spoofer/': {
+    title: 'The Isle HWID Spoofer | EAC Hardware Ban',
     description:
-      'Marathon HWID spoofer after hardware flags—disk, MAC & GPU rotation with portal steps. Read the guide; not a fix for account-only bans.',
-    h1: 'Marathon HWID Spoofer — Bypass Hardware Ban',
+      'Reset hardware flags after EAC HWID bans—disk, MAC & GPU steps via the portal. Read the HWID guide first; not for account-only Steam bans.',
+    h1: 'Isle HWID Spoofer — Hardware Ban Recovery',
   },
-  '/products/marathon-cheats/ugc/': {
-    title: 'Marathon UGC Tools | Ban Appeal Workspace',
+  '/products/the-isle-cheats/ugc/': {
+    title: 'The Isle UGC Tools | Ban Appeal Workspace',
     description:
-      'Marathon UGC for structured Steam ban appeals & account holds—case notes, docs & tracking. Organizes recovery; does not guarantee unban.',
-    h1: 'Marathon Ban Appeal & Account Recovery Tools',
+      'Organize Steam & EAC ban appeals with notes, evidence & timelines. UGC does not guarantee unban—use alongside honest status checks before you play.',
+    h1: 'The Isle Ban Appeal & Account Recovery',
   },
-  '/products/marathon-cheats/utilities/': {
-    title: 'Marathon Utilities | Spoofer, UGC & DMA',
+  '/products/the-isle-cheats/utilities/': {
+    title: 'The Isle Utilities | Spoofer, UGC & DMA',
     description:
-      'Compare Marathon HWID spoofer, UGC recovery & Cloud DMA in one hub. Pick the utility that matches hardware vs account issues before checkout.',
-    h1: 'Marathon Cheats Utilities — Spoofer & Recovery',
+      'Compare HWID spoofer, UGC appeals & Cloud DMA in one hub. Pick the utility that matches hardware vs account issues before checkout on cheats-isle.net.',
+    h1: 'The Isle Utilities — Spoofer & Recovery',
   },
-  '/products/marathon-cheats/details/': {
-    title: 'Marathon Cheats Price | Buy & Delivery 2026',
+  '/products/the-isle-cheats/details/': {
+    title: 'The Isle Cheats Pricing | Delivery & Checkout',
     description:
-      'Marathon cheats pricing—what Lite vs Pro includes, loader delivery, status checks & checkout flow for Steam PC buyers before first launch.',
-    h1: 'Marathon Cheats Price & Checkout',
-    h2: 'Included features & secure delivery',
+      'See what Lite vs Pro includes, how loader delivery works, status checks & checkout steps for Steam PC buyers—before your first Evrima session.',
+    h1: 'The Isle Cheats Price & Checkout',
+    h2: 'Modules included & secure delivery',
   },
   '/blog/': {
-    title: 'Marathon Cheat Guides | ESP, Aimbot & Patches',
+    title: 'The Isle Cheat Guides | ESP, EAC & Grow Tips',
     description:
-      'Marathon hacks guides—buy tips, ESP wallhack setup, patch day, HWID help, BattlEye basics & ban risk. Read before you buy cheats on Steam.',
-    h1: 'Marathon hacks guides',
-    h2: 'Aimbot, ESP wallhack & loader setup',
+      'Guides for The Isle cheats—buy tips, dino ESP setup, patch day, HWID help, EAC errors & ban risk. Read on cheats-isle.net before you buy or launch.',
+    h1: 'The Isle cheat guides',
+    h2: 'ESP, loader setup & patch day',
   },
   '/forum/': {
-    title: 'Marathon Cheats Forum | Loader & ESP Help',
+    title: 'The Isle Cheats Forum | Loader & ESP Help',
     description:
-      'Community Q&A on Marathon cheats—tiers, loader errors, ESP tuning & spoofer choice. Links to full guides on buymarathoncheats.com.',
-    h1: 'Marathon Cheats Forum',
-    h2: 'ESP, loader & patch talk',
+      'Community Q&A on The Isle loaders—ESP tuning, bite assist, spoofer choice & patch-day habits. Links to full guides on cheats-isle.net.',
+    h1: 'The Isle Cheats Forum',
+    h2: 'Loader, ESP & grow talk',
   },
   '/reviews/': {
-    title: 'Marathon Cheats Reviews | Buyer Feedback',
+    title: 'The Isle Cheats Reviews | Buyer Feedback',
     description:
-      'Real Marathon cheats reviews—Lite, Pro, spoofer & utilities after checkout. Setup speed, loader updates & support notes from buyers.',
-    h1: 'Marathon Cheats Reviews',
-    h2: 'Verified Buyer Ratings',
+      'Real buyer reviews for The Isle cheats—setup speed, loader updates, ESP quality & support after checkout on cheats-isle.net.',
+    h1: 'The Isle Cheats Reviews',
+    h2: 'Verified buyer ratings',
   },
   '/faq/': {
-    title: 'Marathon Cheats FAQ | Buy, Bans & Loader',
+    title: 'The Isle Cheats FAQ | Buy, Bans & Loader',
     description:
-      'Answers on Marathon cheat tiers, loader status, Steam PC setup, HWID spoofer vs UGC, ban risk & what you get in the portal after pay.',
-    h1: 'Marathon Cheats FAQ',
-    h2: 'Setup, Loader & Tiers',
+      'FAQ on The Isle cheat tiers, EAC ban risk, loader status, HWID spoofer vs UGC & what you get in the portal after payment on cheats-isle.net.',
+    h1: 'The Isle Cheats FAQ',
+    h2: 'Setup, loader & recovery',
   },
   '/terms/': {
-    title: 'Terms of Sale | Marathon Cheats Store',
+    title: 'Terms of Sale | The Isle Cheats Store',
     description:
-      'Terms for buying Marathon cheats—license use, delivery, refunds, ban disclaimer & acceptable use on buymarathoncheats.com.',
+      'Terms for buying The Isle cheats on cheats-isle.net—license use, delivery, refunds, ban disclaimer & acceptable use of loader software.',
     h1: 'Terms of Sale',
   },
   '/about/': {
-    title: 'About Marathon Cheats | buymarathoncheats.com',
+    title: 'About The Isle Cheats | cheats-isle.net',
     description:
-      'Who runs buymarathoncheats.com—Marathon ESP & soft aim tiers, patch-day loader updates, honest risk notes & Discord buyer support.',
-    h1: 'About Marathon Cheats',
+      'About cheats-isle.net—The Isle ESP & bite assist loaders, patch-day updates, honest EAC risk notes & Discord support for buyers on Steam PC.',
+    h1: 'About The Isle Cheats',
   },
   '/status/': {
-    title: 'Marathon Loader Status | Live Online Check',
+    title: 'The Isle Loader Status | Live Online Check',
     description:
-      'Live Marathon loader status for Lite, Pro, spoofer & utilities—online, updating or offline. Check here before you buy or launch cheats.',
-    h1: 'Marathon Cheats Loader Status — Live Online Check',
+      'Live loader status for The Isle cheats—Lite, Pro, spoofer & utilities marked Online, Updating or Offline. Check here before you buy or inject.',
+    h1: 'The Isle Cheats Loader Status',
   },
   '/support/': {
-    title: 'Marathon Support | Loader & Checkout Help',
+    title: 'The Isle Support | Loader & Checkout Help',
     description:
-      'Get help with Marathon loader install, checkout access, HWID spoofer setup & errors. Open Discord with order ID & screenshots ready.',
-    h1: 'Marathon Cheats Support',
-    h2: 'Loader & Checkout Help',
+      'Help with The Isle loader install, checkout access, HWID spoofer setup & EAC errors. Open Discord with order ID, Windows build & screenshots ready.',
+    h1: 'The Isle Cheats Support',
+    h2: 'Loader & checkout help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | Marathon Cheats Site',
+    title: 'Privacy Policy | The Isle Cheats Site',
     description:
-      'Privacy for buymarathoncheats.com—cookies, analytics, Discord tickets & checkout partners when you browse or buy Marathon cheats.',
+      'Privacy policy for cheats-isle.net—cookies, analytics, Discord tickets & checkout partners when you browse or buy The Isle cheat software.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | Marathon Cheats',
+    title: 'Page Not Found | The Isle Cheats',
     description:
-      'That page is missing. Head back to Marathon cheats, guides, loader status or support on buymarathoncheats.com.',
+      'Page not found. Return to The Isle cheats, guides, live loader status or support on cheats-isle.net.',
     h1: 'Page not found',
   },
 };
