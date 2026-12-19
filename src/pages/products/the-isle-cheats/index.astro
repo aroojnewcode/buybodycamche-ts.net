@@ -7,7 +7,7 @@ import { resolvePageSeo } from '../../../config/seo';
 import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../../utils/schema';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CatalogCard from '../../../components/CatalogCard.astro';
-import ProductEdgeSuiteSection from '../../../components/ProductEdgeSuiteSection.astro';
+import ProductModuleFeaturesSection from '../../../components/product/ProductModuleFeaturesSection.astro';
 import { productPath } from '../../../utils/path';
 import SeoRelatedLinks from '../../../components/SeoRelatedLinks.astro';
 import { getPageH1, getPageH2 } from '../../../config/pageSeo';
@@ -49,7 +49,7 @@ const breadcrumbs = [
         class="mt-6"
         h1={pageH1}
         accent={pageH2}
-        description={`${t.products.subtitle} ${productHub.description}`}
+        description={`${t.products.subtitle} Compare tiers below, then scroll to see what each module unlocks for Evrima and EAC-backed servers.`}
       />
 
       <div class="catalog-grid catalog-grid--products-hub mt-10">
@@ -71,7 +71,7 @@ const breadcrumbs = [
     </div>
   </section>
 
-  <ProductEdgeSuiteSection />
+  <ProductModuleFeaturesSection />
 
   <div class="mx-auto max-w-6xl px-5 pb-16">
     <SeoRelatedLinks title="More The Isle cheat resources" />

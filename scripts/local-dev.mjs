@@ -30,11 +30,13 @@ async function pickPort() {
 
 const port = await pickPort();
 const astroJs = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'node_modules', 'astro', 'bin', 'astro.mjs');
+// Do not pass `--host 127.0.0.1`: on Windows, `localhost` often resolves to ::1 first,
+// which refuses when Astro is IPv4-only. Use astro.config.mjs `server.host: true` instead.
 const child = spawn(
   process.execPath,
-  [astroJs, 'dev', '--host', '127.0.0.1', '--port', String(port), '--force'],
+  [astroJs, 'dev', '--port', String(port), '--force'],
   { stdio: 'inherit', cwd: process.cwd() },
 );
 
 child.on('exit', (code) => process.exit(code ?? 0));
-console.log(`\nLocal dev → http://127.0.0.1:${port}/ or http://localhost:${port}/\n`);
+console.log(`\nLocal dev → http://localhost:${port}/ (also http://127.0.0.1:${port}/)\n`);

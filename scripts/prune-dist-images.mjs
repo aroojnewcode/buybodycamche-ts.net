@@ -9,6 +9,8 @@ const KEEP_PNG = new Set([
   'isle-mark-transparent.png',
   'isle-logo.png',
   'isle-round-logo.png',
+  'feature-cards-front.png',
+  'feature-cards-back.png',
 ]);
 
 let removed = 0;
