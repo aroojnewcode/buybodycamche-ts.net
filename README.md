@@ -1,6 +1,6 @@
 # buybodycamcheats.org — bodycam Cheats
 
-Storefront for **bodycam** on Windows PC (Windows): operator ESP, bite assist, utilities, guides, and loader status.
+Storefront for **Bodycam** on Windows PC: player ESP, aim settings, utilities, guides, and product availability information.
 
 - **Domain:** [buybodycamcheats.org](https://buybodycamcheats.org)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
