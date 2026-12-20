@@ -62,7 +62,7 @@ export const areBodycamCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most grow and hunt problems. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
+      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most match-awareness and positioning questions. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
     },
     {
       type: 'p',
