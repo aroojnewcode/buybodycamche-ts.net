@@ -58,7 +58,7 @@ for (const file of orphanCandidates) {
 const compressTargets = [
   path.join(dist, 'android-chrome-512.png'),
   path.join(dist, 'android-chrome-512x512.png'),
-  path.join(dist, 'images', 'isle-round-logo.png'),
+  path.join(dist, 'images', 'bodycam-round-logo.png'),
 ];
 
 let sharp;

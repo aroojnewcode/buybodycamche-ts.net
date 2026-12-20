@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
-const base = process.argv[2] ?? 'https://cheats-isle.net';
+const base = process.argv[2] ?? 'https://buybodycamcheats.org';
 const node = (script, args = '') =>
   execSync(`node ${path.join(root, script)} ${args}`.trim(), { stdio: 'inherit', cwd: path.join(root, '..') });
 

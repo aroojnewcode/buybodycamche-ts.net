@@ -2,7 +2,7 @@
 export function catalogCardTitle(slug: string, fallback: string): string {
   switch (slug) {
     case 'elite':
-      return 'The Isle Cheats';
+      return 'Bodycam cheats';
     case 'hwid-spoofer':
       return 'HWID Spoofer';
     case 'ugc':
@@ -40,11 +40,11 @@ export function catalogCardEyebrow(slug: string, fallback?: string): string {
 export function catalogCardDesc(slug: string, fallback: string): string {
   switch (slug) {
     case 'elite':
-      return 'ESP, bite assist, map overlay and PvP helpers in one suite.';
+      return 'ESP, aim assist, map overlay and PvP helpers in one suite.';
     case 'hwid-spoofer':
-      return 'Rotate hardware IDs after a EAC flag.';
+      return 'Rotate hardware IDs after a anti-cheat flag.';
     case 'ugc':
-      return 'Structured appeals for Steam on Windows PC holds and account bans.';
+      return 'Structured appeals for Windows PC holds and account bans.';
     case 'lite':
       return 'Player ESP, map overlay and FOV without aim assist.';
     case 'pro':

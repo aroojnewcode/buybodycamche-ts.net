@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.resolve('dist');
-const SITE = 'https://cheats-isle.net';
+const SITE = 'https://buybodycamcheats.org';
 
 if (!fs.existsSync(dist)) {
   console.error('Missing dist/. Run npm run build first.');
@@ -46,7 +46,7 @@ function loadSitemapPaths() {
     for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
       try {
         const u = new URL(m[1]);
-        if (u.hostname === 'cheats-isle.net' || u.hostname === 'www.cheats-isle.net') {
+        if (u.hostname === 'buybodycamcheats.org' || u.hostname === 'www.buybodycamcheats.org') {
           urls.add(u.pathname.endsWith('/') ? u.pathname : `${u.pathname}/`);
         }
       } catch {

@@ -1,11 +1,11 @@
+import { BODYCAM_IMAGE_URLS } from '../bodycamImageUrls';
+
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use isle-shot / isle-dino assets.)
+ * (Hero carousel and article bodies use bodycam-shot / bodycam-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  '/images/blog/isle-gallery-1.webp',
-  '/images/blog/isle-gallery-2.webp',
-  '/images/blog/isle-gallery-3.webp',
+  ...BODYCAM_IMAGE_URLS,
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `${title} — The Isle cheat guide screenshot on Steam PC`;
+  return `${title} — bodycam cheat guide screenshot on PC`;
 }
 
 export function resolveBlogOgImage(image: string): string {
@@ -31,11 +31,5 @@ export function resolveBlogOgImage(image: string): string {
 }
 
 export function altForBlogCoverPath(imagePath: string, title: string): string {
-  const base = imagePath.split('/').pop()?.replace(/\.webp$/i, '') ?? '';
-  const alts: Record<string, string> = {
-    'isle-gallery-1': 'The Isle in-raid screenshot with cheat overlay isle1',
-    'isle-gallery-2': 'The Isle in-raid gameplay with ESP markers isle2',
-    'isle-gallery-3': 'The Isle in-raid combat with overlay HUD isle3',
-  };
-  return alts[base] ?? defaultBlogCoverAlt(title);
+  return defaultBlogCoverAlt(title);
 }

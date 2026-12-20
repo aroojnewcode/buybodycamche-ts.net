@@ -14,7 +14,7 @@ import {
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const failures = [];
-const ORIGIN = 'https://cheats-isle.net';
+const ORIGIN = 'https://buybodycamcheats.org';
 
 function walkHtml(dir, out = []) {
   if (!fs.existsSync(dir)) return out;
@@ -142,7 +142,7 @@ for (const slug of FORUM_UNIQUE_THREADS) {
   if (!sm.includes(selfUrl)) failures.push(`unique forum missing from sitemap: ${slug}`);
 }
 
-const eliteInSitemap = /the-isle-cheats\/elite/.test(sm);
+const eliteInSitemap = /bodycam-cheats\/elite/.test(sm);
 if (eliteInSitemap) failures.push('Elite product URL in sitemap');
 
 for (const slug of BLOG_REDIRECT_DUPLICATES) {

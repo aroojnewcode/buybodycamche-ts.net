@@ -31,7 +31,7 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://cheats-isle.net/sitemap-index.xml
+Sitemap: https://buybodycamcheats.org/sitemap-index.xml
 
-# LLM site map: https://cheats-isle.net/llms.txt
-# RSS: https://cheats-isle.net/rss.xml
+# LLM site map: https://buybodycamcheats.org/llms.txt
+# RSS: https://buybodycamcheats.org/rss.xml

@@ -16,10 +16,10 @@ import { ROUTES } from '../../utils/path';
 import { Button } from '@/components/starwind/button';
 
 const seo = resolvePageSeo('/status/');
-const pageH1 = getPageH1('/status/') ?? 'Live status';
+const pageH1 = getPageH1('/status/') ?? 'status page';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Live status', path: '/status/' },
+  { name: 'status page', path: '/status/' },
 ];
 const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
 ---
@@ -33,7 +33,7 @@ const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
   ]}
 >
   <div class="live-status-page">
-    <section class="live-status-dino border-b border-border">
+    <section class="live-status-operator border-b border-border">
       <div class="mx-auto max-w-xl px-5 pb-12 pt-8 text-center md:pt-10">
         <div class="flex justify-center">
           <Breadcrumbs items={breadcrumbs} />
@@ -46,9 +46,9 @@ const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
           </div>
           <h1 class="section-header__title">{pageH1}</h1>
           <p class="section-header__subtitle">{LIVE_STATUS_HEADLINE}</p>
-          <p class="live-status-checked text-sm text-muted-foreground">Checked just now</p>
+          <p class="live-status-checked text-sm text-muted-foreground">Availability is maintained manually. Ask support for the latest verification before purchase.</p>
           <p class="text-sm text-muted-foreground">
-            Buyer feedback: <a href="/reviews/" class="font-medium text-primary hover:underline">25 verified reviews</a> on Lite, Pro, and utilities.
+            Buyer feedback: <a href="/reviews/" class="font-medium text-primary hover:underline">read customer reviews</a> on Lite, Pro, and utilities.
           </p>
         </header>
 
@@ -70,9 +70,8 @@ const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
         </div>
 
         <p class="mt-8 text-sm leading-relaxed text-muted-foreground">
-          Online means the loader matched a recent The Isle Steam on Windows PC build — not risk-free play. After a The Isle team patch,
-          wait here or in Discord #status before you queue ranked. Updating means operators are rebuilding;
-          Offline means do not inject.
+          A status label is not a live compatibility test or a safety guarantee. After a Bodycam update,
+          ask support whether your product supports the current build before launching it. Offline means the product is unavailable.
         </p>
 
         <div class="mt-8 flex flex-wrap gap-3">

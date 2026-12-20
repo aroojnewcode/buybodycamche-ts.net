@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://cheats-isle.net';
+const ORIGIN = 'https://buybodycamcheats.org';
 const failures = [];
 const passes = [];
 
@@ -94,14 +94,14 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/cheats-isle\.net\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://cheats-isle.net/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (cheats-isle.net)');
+if (!/Sitemap:\s*https:\/\/buybodycamcheats\.org\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://buybodycamcheats.org/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (buybodycamcheats.org)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
-if (!/cheats-isle\.net/.test(llms) || /che-ts-isle\.(net|com|org)/.test(llms)) {
-  fail('llms.txt', 'must use cheats-isle.net only (no che-ts-isle.* domains)');
-} else if (/\/products\/the-isle-cheats\/elite\//.test(llms)) {
+if (!/buybodycamcheats\.org/.test(llms) || /(?:cheats-bodycam\.net|buybodycamcheats\.(?:net|com))/.test(llms)) {
+  fail('llms.txt', 'must use buybodycamcheats.org only (no buybodycamcheats.* domains)');
+} else if (/\/products\/bodycam-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
 

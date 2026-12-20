@@ -2,12 +2,12 @@
  * Smoke-test production URLs (HTTP status + redirect loop guard).
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
-const base = (process.argv[2] ?? 'https://cheats-isle.net').replace(/\/$/, '');
-const paths = ['/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/the-isle-cheats/'];
+const base = (process.argv[2] ?? 'https://buybodycamcheats.org').replace(/\/$/, '');
+const paths = ['/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/bodycam-cheats/'];
 const fetchOpts = {
   redirect: 'follow',
   headers: {
-    'User-Agent': 'che-ts-isle-verify-live/1.0',
+    'User-Agent': 'buybodycamcheats-verify-live/1.0',
     Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   },
   signal: AbortSignal.timeout(25_000),

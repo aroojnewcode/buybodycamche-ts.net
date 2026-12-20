@@ -15,7 +15,7 @@ export interface BlogFaq {
 export interface BlogPostFull extends BlogPost {
   featured?: boolean;
   author?: string;
-  /** Accessible alt text for the cover / dino image. */
+  /** Accessible alt text for the cover / operator image. */
   imageAlt?: string;
   /** Full document title (≤60 chars). When set, used instead of pageTitle(title). */
   seoTitle?: string;

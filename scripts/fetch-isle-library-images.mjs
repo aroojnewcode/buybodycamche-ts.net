@@ -1,6 +1,6 @@
 /**
- * Fetch The Isle Supabase library images:
- * - Hero masters (homepage carousel): the-isle library — refresh when FORCE_WF_HERO_FETCH=1.
+ * Fetch bodycam Supabase library images:
+ * - Hero masters (homepage carousel): bodycam library — refresh when FORCE_WF_HERO_FETCH=1.
  * - Blog / product galleries: same library — refresh when FORCE_WF_BLOG_FETCH=1.
  */
 import fs from 'node:fs';
@@ -12,15 +12,15 @@ const blogDir = path.join(root, 'public', 'images', 'blog');
 const widths = [320, 400, 512, 640, 960];
 
 const ISLE_BASE =
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/the-isle';
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/bodycam';
 
 const MASTERS = {
   showcase:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794392257086-hgqo80-updated-showcase-the-isle-evrima-cheat-hack-vlone-undetected-2-27-screenshot.webp`,
+    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794392257086-hgqo80-updated-showcase-bodycam-bodycam-cheat-hack-vlone-undetected-2-27-screenshot.webp`,
   beach:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391484424-tv4zy5-tropical-dinosaur-survival-beach-gameplay.webp`,
+    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391484424-tv4zy5-tropical-operator-survival-beach-gameplay.webp`,
   shoreline:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391470698-bvj1xo-tropical-dinosaur-shoreline-adventure.webp`,
+    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391470698-bvj1xo-tropical-operator-shoreline-adventure.webp`,
   jungleHud:
     `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391132695-vcbksq-jungle-root-hunter-hud.webp`,
   isle3: `${ISLE_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793458663436-u7jj0r-isle3.webp`,
@@ -29,37 +29,37 @@ const MASTERS = {
 /** Homepage hero carousel */
 const HERO_FETCH = [
   {
-    id: 'isle-hero-1',
+    id: 'bodycam-hero-1',
     url: MASTERS.showcase,
-    alt: 'The Isle Evrima cheat showcase with ESP overlay and HUD on PC',
+    alt: 'bodycam bodycam cheat showcase with ESP overlay and HUD on PC',
     caption: 'Loader view',
-    captionDesc: 'ESP and menu layers over live Evrima gameplay',
+    captionDesc: 'ESP and menu layers over live bodycam gameplay',
   },
   {
-    id: 'isle-hero-2',
+    id: 'bodycam-hero-2',
     url: MASTERS.beach,
-    alt: 'Tropical dinosaur survival beach gameplay on The Isle',
+    alt: 'Tropical operator survival beach gameplay on bodycam',
     caption: 'Shoreline grow',
     captionDesc: 'Read the beach before you commit to a hunt',
   },
   {
-    id: 'isle-hero-3',
+    id: 'bodycam-hero-3',
     url: MASTERS.shoreline,
-    alt: 'Tropical dinosaur shoreline adventure on The Isle Evrima',
+    alt: 'Tropical operator shoreline adventure on bodycam bodycam',
     caption: 'Coast rotation',
     captionDesc: 'Spot subs and ambush lanes along the water',
   },
   {
-    id: 'isle-hero-4',
+    id: 'bodycam-hero-4',
     url: MASTERS.jungleHud,
-    alt: 'The Isle jungle hunt with root hunter HUD and overlay markers',
+    alt: 'bodycam jungle hunt with urban tactical HUD and overlay markers',
     caption: 'Jungle reads',
     captionDesc: 'HUD cues when roots and cover get dense',
   },
   {
-    id: 'isle-hero-5',
+    id: 'bodycam-hero-5',
     url: MASTERS.isle3,
-    alt: 'The Isle gameplay screenshot with cheat overlay on PC',
+    alt: 'bodycam gameplay screenshot with cheat overlay on PC',
     caption: 'Field ESP',
     captionDesc: 'Player and threat markers in open terrain',
   },
@@ -67,13 +67,13 @@ const HERO_FETCH = [
 
 /** Blogs, product slides — reuse hero masters */
 const BLOG_FETCH = [
-  { id: 'isle-shot-1', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
-  { id: 'isle-shot-2', url: MASTERS.beach, alt: HERO_FETCH[1].alt },
-  { id: 'isle-shot-3', url: MASTERS.shoreline, alt: HERO_FETCH[2].alt },
-  { id: 'isle-shot-4', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
-  { id: 'isle-shot-5', url: MASTERS.isle3, alt: HERO_FETCH[4].alt },
-  { id: 'isle-shot-6', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
-  { id: 'isle-shot-7', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
+  { id: 'bodycam-shot-1', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
+  { id: 'bodycam-shot-2', url: MASTERS.beach, alt: HERO_FETCH[1].alt },
+  { id: 'bodycam-shot-3', url: MASTERS.shoreline, alt: HERO_FETCH[2].alt },
+  { id: 'bodycam-shot-4', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
+  { id: 'bodycam-shot-5', url: MASTERS.isle3, alt: HERO_FETCH[4].alt },
+  { id: 'bodycam-shot-6', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
+  { id: 'bodycam-shot-7', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
 ];
 
 const RAID_BASE = `${ISLE_BASE}/225f6a30-6122-4c29-9cf0-e9e2b7459c9b`;
@@ -81,19 +81,19 @@ const RAID_BASE = `${ISLE_BASE}/225f6a30-6122-4c29-9cf0-e9e2b7459c9b`;
 /** Products hub in-raid flip cards */
 const GALLERY_FETCH = [
   {
-    id: 'isle-gallery-1',
+    id: 'bodycam-gallery-1',
     url: `${RAID_BASE}/1796679628275-7k20v8-isle1.webp`,
-    alt: 'The Isle in-raid screenshot with cheat overlay isle1',
+    alt: 'bodycam in-raid screenshot with cheat overlay isle1',
   },
   {
-    id: 'isle-gallery-2',
+    id: 'bodycam-gallery-2',
     url: `${RAID_BASE}/1796679645625-r9fgt2-isle2.webp`,
-    alt: 'The Isle in-raid gameplay with ESP markers isle2',
+    alt: 'bodycam in-raid gameplay with ESP markers isle2',
   },
   {
-    id: 'isle-gallery-3',
+    id: 'bodycam-gallery-3',
     url: `${RAID_BASE}/1796679664412-j77b1q-isle3.webp`,
-    alt: 'The Isle in-raid combat with overlay HUD isle3',
+    alt: 'bodycam in-raid combat with overlay HUD isle3',
   },
 ];
 
@@ -160,7 +160,7 @@ if (galleryMissing || forceBlog) {
   console.log('Gallery masters present; set FORCE_WF_BLOG_FETCH=1 to refresh.');
 }
 
-/** Remove stale blog files not in dino or blog sets. */
+/** Remove stale blog files not in operator or blog sets. */
 const keep = new Set([
   ...HERO_FETCH.flatMap((i) => [
     `${i.id}.webp`,
@@ -183,7 +183,7 @@ let pruned = 0;
 for (const name of fs.readdirSync(blogDir)) {
   if (!/\.webp$/i.test(name)) continue;
   if (keep.has(name)) continue;
-  if (!name.startsWith('isle-')) continue;
+  if (!name.startsWith('bodycam-')) continue;
   fs.unlinkSync(path.join(blogDir, name));
   pruned++;
 }

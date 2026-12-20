@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const base = (process.argv[2] ?? 'https://cheats-isle.net').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://buybodycamcheats.org').replace(/\/$/, '');
 
 async function fetchHtml(pathname) {
   const res = await fetch(`${base}${pathname}`, { redirect: 'follow' });
@@ -19,7 +19,7 @@ try {
   checks.push(
     { id: 'home-http-ok', ok: home.status >= 200 && home.status < 400 },
     { id: 'no-google-fonts', ok: !/fonts\.googleapis\.com|fonts\.gstatic\.com/i.test(home.html) },
-    { id: 'hero-lcp-400', ok: /isle-hero-1-400\.webp/.test(home.html) },
+    { id: 'hero-lcp-400', ok: /bodycam-hero-1-400\.webp/.test(home.html) },
     { id: 'publishing-principles', ok: /publishingPrinciples/i.test(home.html) },
     { id: 'indexable-home', ok: !/content="noindex/i.test(home.html.split('<title>')[0] ?? home.html) },
   );

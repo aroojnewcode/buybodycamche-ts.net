@@ -6,9 +6,9 @@ const distImages = path.resolve('dist/images');
 
 /** Brand/UI PNGs linked from HTML, manifest, or favicon.svg — never prune. */
 const KEEP_PNG = new Set([
-  'isle-mark-transparent.png',
-  'isle-logo.png',
-  'isle-round-logo.png',
+  'bodycam-mark-transparent.png',
+  'bodycam-logo.png',
+  'bodycam-round-logo.png',
   'feature-cards-front.png',
   'feature-cards-back.png',
 ]);

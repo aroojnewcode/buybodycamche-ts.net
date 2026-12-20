@@ -11,8 +11,7 @@ import {
   getEffectiveReadTime,
   getRelatedBlogPosts,
 } from '../../data/blog';
-import { pageTitle } from '../../config/seo';
-import { getBlogPostMeta } from '../../config/blogPostMeta';
+import { fitMetaDescription, fitMetaTitle } from '../../config/seo';
 import { getBlogCanonicalPolicy } from '../../config/blogSeoIndex';
 import {
   articleSchema,
@@ -34,7 +33,6 @@ import { Button } from '@/components/starwind/button';
 import { Prose } from '@/components/starwind/prose';
 import BlogPostCta from '../../components/BlogPostCta.astro';
 import { blogPostPath, normalizeInternalPath, ROUTES } from '../../utils/path';
-import { STATUS_VERIFIED_ISO } from '../../config/status';
 import { resolveBlogAuthor } from '../../data/authors';
 import { resolveBlogOgImage } from '../../data/blog/covers';
 import { absoluteAssetUrl } from '../../config/seo';
@@ -56,9 +54,8 @@ const thinBlogDuplicate = Boolean(blogCanonicalTo);
 
 const authorProfile = resolveBlogAuthor(post.author, post.slug);
 
-const postMeta = getBlogPostMeta(post.slug);
-const metaTitle = postMeta?.title ?? post.seoTitle ?? pageTitle(post.title);
-const metaDescription = postMeta?.description ?? post.desc;
+const metaTitle = fitMetaTitle(post.title, '');
+const metaDescription = fitMetaDescription(post.desc);
 
 const postPath = `/blog/${post.slug}/`;
 const breadcrumbs = [
@@ -75,10 +72,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:che-ts-isle\.net|www\.che-ts-isle\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?che-ts-isle\.net/, '');
+    .replace(/(https:\/\/(?:buybodycamcheats\.net|www\.buybodycamcheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?buybodycamcheats\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://cheats-isle.net${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://buybodycamcheats.org${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -94,8 +91,7 @@ const displayReadTime = getEffectiveReadTime(post);
 const contextNote = getBlogContextNote(post);
 const editorOutro = getBlogEditorOutro(post);
 const published = parseBlogDate(displayDate);
-const modified =
-  Date.parse(STATUS_VERIFIED_ISO) > Date.parse(published) ? STATUS_VERIFIED_ISO : published;
+const modified = published;
 const postFaqs: SiteFaqItem[] | undefined = post.faqs?.map((item, i) => ({
   id: `post-faq-${post.slug}-${i}`,
   topic: 'blog' as const,
@@ -153,7 +149,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `${post.title} — The Isle Cheats ESP and bite assist gameplay screenshot`}
+              alt={post.imageAlt ?? `${post.title} — bodycam Cheats ESP and aim assist gameplay screenshot`}
               width={960}
               height={540}
               loading="eager"
@@ -162,7 +158,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `The Isle cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at cheats-isle.net.`}
+              {post.imageAlt ?? `bodycam cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at buybodycamcheats.org.`}
             </figcaption>
           </figure>
 
@@ -248,7 +244,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('isle')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('bodycam')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

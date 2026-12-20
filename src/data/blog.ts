@@ -7,12 +7,31 @@ import {
   defaultBlogCoverAlt,
   resolveBlogGuideCover,
 } from './blog/covers';
+import { ARTICLE_EXPANSIONS } from './blog/articleExpansions';
+
+function countWords(value: string): number {
+  return value.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+}
+
+function estimateReadTime(post: (typeof rawBlogPosts)[number], body: (typeof rawBlogPosts)[number]['body']): string {
+  const blockWords = body.reduce((total, block) => {
+    if (block.type === 'ul') return total + block.items.reduce((sum, item) => sum + countWords(item), 0);
+    if (block.type === 'table') return total + [...block.headers, ...block.rows.flat()].reduce((sum, cell) => sum + countWords(cell), 0);
+    if (block.type === 'cta' || block.type === 'image') return total;
+    return total + countWords(block.text);
+  }, 0);
+  const faqWords = post.faqs?.reduce((sum, faq) => sum + countWords(faq.q) + countWords(faq.a), 0) ?? 0;
+  return `${Math.max(1, Math.ceil((countWords(post.title) + countWords(post.desc) + blockWords + faqWords) / 220))} min read`;
+}
 
 function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPosts)[number] {
   const image = resolveBlogGuideCover(post.slug, post.image);
   const imageAlt = altForBlogCoverPath(image, post.title) || defaultBlogCoverAlt(post.title);
-  const body = post.body.filter((block) => block.type !== 'image');
-  return { ...post, image, imageAlt, body };
+  const body = [
+    ...post.body.filter((block) => block.type !== 'image'),
+    ...(ARTICLE_EXPANSIONS[post.slug] ?? []),
+  ];
+  return { ...post, image, imageAlt, body, readTime: estimateReadTime(post, body) };
 }
 
 /** All guides with on-domain covers and no inline duplicate images in body. */

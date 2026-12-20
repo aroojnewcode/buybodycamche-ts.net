@@ -4,11 +4,11 @@ import { getPageSeoEntry } from './pageSeo';
 
 export const SITE_ORIGIN = `https://${t.site.domain}`;
 
-export const DEFAULT_OG_IMAGE = '/images/blog/isle-shot-1-og.webp';
+export const DEFAULT_OG_IMAGE = '/images/blog/bodycam-shot-1-og.webp';
 
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
 
-/** @example @che-ts-isle */
+/** @example @buybodycamcheats */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;
@@ -64,6 +64,51 @@ export function pageTitle(keyword: string, brand = t.site.name): string {
   // Never mid-cut a word when appending the brand suffix.
   if (lastSpace > 12) trimmed = trimmed.slice(0, lastSpace).trim();
   return `${trimmed}${suffix}`;
+}
+
+/** Keep snippet descriptions readable and within Google's common 150-character target. */
+export function fitMetaDescription(input: string, max = 147): string {
+  const text = cleanMetaText(input).replace(/\s+/g, ' ').trim();
+  if (text.length <= max) return text;
+  const shortened = text.slice(0, max - 1);
+  const boundary = shortened.lastIndexOf(' ');
+  return `${shortened.slice(0, boundary > max * 0.65 ? boundary : max - 1).trimEnd()}${String.fromCharCode(8230)}`;
+}
+
+/** Normalize game-name casing and keep a branded title inside the 60-character target. */
+export function fitMetaTitle(input: string, brand = t.site.name): string {
+  const normalized = cleanMetaText(input)
+    .replace(/\bbodycam\b/gi, 'Bodycam')
+    .replace(/\besp\b/gi, 'ESP')
+    .replace(/\bhwid\b/gi, 'HWID')
+    .replace(/\bobs\b/gi, 'OBS')
+    .replace(/\bpc\s+pc\b/gi, 'PC')
+    .replace(/\bwindows\s+windows\b/gi, 'Windows')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const suffix = brand ? ` | ${brand}` : '';
+  const keywordBudget = Math.max(20, 60 - suffix.length);
+  if (normalized.length <= keywordBudget) return `${normalized}${suffix}`;
+
+  let keyword = normalized.slice(0, keywordBudget);
+  const lastSpace = keyword.lastIndexOf(' ');
+  if (lastSpace > 12) keyword = keyword.slice(0, lastSpace);
+  keyword = keyword.replace(/[\s|&:;,–-]+$/g, '').trim();
+  while (/\s(?:and|the|a|an|to|with|for|vs|or|on|in|of|before|after|you)$/i.test(keyword)) {
+    keyword = keyword.replace(/\s(?:and|the|a|an|to|with|for|vs|or|on|in|of|before|after|you)$/i, '');
+  }
+  return `${keyword}${suffix}`;
+}
+
+function cleanMetaText(input: string): string {
+  return input
+    .replaceAll('\u00e2\u20ac\u2122', '’')
+    .replaceAll('\u00e2\u20ac\u0153', '“')
+    .replaceAll('\u00e2\u20ac\u009d', '”')
+    .replaceAll('\u00e2\u20ac\u201c', '–')
+    .replaceAll('\u00e2\u20ac\u0094', '—')
+    .replaceAll('\u00e2\u20ac\u00a6', '…')
+    .replaceAll('\u00c2\u00b7', '·');
 }
 
 export const DEFAULT_OG_IMAGE_WIDTH = 1200;

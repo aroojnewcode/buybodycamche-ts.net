@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  isle: 'isle',
+  bodycam: 'bodycam',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,36 +23,40 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'isle';
+  return 'bodycam';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'isle'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'bodycam'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'isle'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'bodycam'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'isle'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'bodycam'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'isle'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'bodycam'): string {
   return CHECKOUT[product];
 }
 
-/** default isle tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('isle');
+/** default bodycam tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('bodycam');
 
 /** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
-  return checkoutPath('isle');
+  if (_slug === 'ugc') return checkoutPath('ugc');
+  if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
+  if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
+  if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
+  return checkoutPath('bodycam');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -63,7 +67,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'isle') return checkoutPath('isle');
+    if (slug === 'bodycam') return checkoutPath('bodycam');
   }
 
   if (!href.startsWith('http')) {
@@ -89,13 +93,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('the-isle-novaxware') ||
-    href.includes('%2Fproducts%2Fthe-isle-novaxware') ||
-    href.includes('the-isle-cheats') ||
-    href.includes('%2Fproducts%2Fisle') ||
-    href.includes('/products/isle')
+    href.includes('bodycam-novaxware') ||
+    href.includes('%2Fproducts%2Fbodycam-novaxware') ||
+    href.includes('bodycam-cheats') ||
+    href.includes('%2Fproducts%2Fbodycam') ||
+    href.includes('/products/bodycam')
   ) {
-    return checkoutPath('isle');
+    return checkoutPath('bodycam');
   }
 
   return href;

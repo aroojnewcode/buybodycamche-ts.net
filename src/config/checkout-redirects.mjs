@@ -1,19 +1,22 @@
 /** Checkout destinations keyed by internal product id (affiliate go links). */
-const THE_ISLE_NOVAXWARE_CHECKOUT =
-  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fthe-isle-novaxware&sf=zadeyo';
+const bodycamCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbodycam&sf=zadeyo';
+const ugcCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo';
+const cloudDmaCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
+const skinChangerCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
+const hwidSpooferCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
 
 export const CHECKOUT_URLS = {
-  isle: THE_ISLE_NOVAXWARE_CHECKOUT,
-  cloudDma: THE_ISLE_NOVAXWARE_CHECKOUT,
-  skinChanger: THE_ISLE_NOVAXWARE_CHECKOUT,
-  hwidSpoofer: THE_ISLE_NOVAXWARE_CHECKOUT,
-  ugc: THE_ISLE_NOVAXWARE_CHECKOUT,
+  bodycam: bodycamCheckout,
+  cloudDma: cloudDmaCheckout,
+  skinChanger: skinChangerCheckout,
+  hwidSpoofer: hwidSpooferCheckout,
+  ugc: ugcCheckout,
 };
 
 /** Checkout paths → external product URLs (Node serve, CF _redirects, Astro middleware). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/isle', CHECKOUT_URLS.isle],
-  ['/go/isle/', CHECKOUT_URLS.isle],
+  ['/go/bodycam', CHECKOUT_URLS.bodycam],
+  ['/go/bodycam/', CHECKOUT_URLS.bodycam],
   ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
   ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
   ['/go/skin-changer', CHECKOUT_URLS.skinChanger],

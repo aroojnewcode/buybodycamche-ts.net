@@ -8,104 +8,104 @@ export interface ForumPostMeta {
 
 export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'admin-official': {
-    title: 'Forum: Admin Commands on Official The Isle?',
+    title: 'Forum: Admin Commands on Official bodycam?',
     description:
-      'Do admin commands work on official The Isle servers? Thread links to external loader & ESP setup guides on cheats-isle.net instead of console myths.',
+      'Do admin commands work on official bodycam servers? Thread links to external loader & ESP setup guides on buybodycamcheats.org instead of console myths.',
   },
   'practice-console': {
     title: 'Forum: Practice Mode vs Live Cheats',
     description:
-      'Offline practice vs paid ESP loaders—how buyers separate drills from live Evrima cheats before joining public grow servers.',
+      'Offline practice vs paid ESP loaders—how buyers separate drills from live bodycam cheats before joining public grow servers.',
   },
   'aim-drill-safe': {
-    title: 'Forum: Bite Assist Without Reports',
+    title: 'Forum: Aim Assist Without Reports',
     description:
-      'Smoothing, bite-assist FOV & timing so The Isle combat help stays subtle—community tips for heated official and community fights.',
+      'Smoothing, bite-assist FOV & timing so bodycam combat help stays subtle—community tips for heated official and community fights.',
   },
   'after-patch': {
-    title: 'Forum: After a The Isle Patch',
+    title: 'Forum: After a bodycam Patch',
     description:
-      'Post-update ritual—loader status, portal version, EAC errors & when to pause cheats until cheats-isle.net shows Online again.',
+      'Post-update ritual—loader status, portal version, anti-cheat errors & when to pause cheats until buybodycamcheats.org shows Online again.',
   },
   'lite-or-pro': {
     title: 'Forum: First Buy — Lite or Pro?',
     description:
-      'ESP-only Lite vs Pro bite assist—thread links to buy guide, products hub & live loader status before you checkout on Steam PC.',
+      'ESP-only Lite vs Pro aim assist—thread links to buy guide, products hub & live loader status before you checkout on PC.',
   },
   'aim-drill-host': {
     title: 'Forum: Private Bite-Assist Drills',
     description:
-      'Low-pressure grow drills before enabling Pro bite assist on public The Isle servers—hosting tips from buyers on cheats-isle.net.',
+      'Low-pressure grow drills before enabling Pro aim assist on public bodycam servers—hosting tips from buyers on buybodycamcheats.org.',
   },
   'esp-include': {
     title: 'Forum: What Lite ESP Includes',
     description:
-      'Boxes, species tags, distance & world ESP—what Lite shows in Evrima grows and which modules need Pro checkout.',
+      'Boxes, team indicators and distance labels—what Bodycam Lite lists and which modules require Pro.',
   },
   'esp-setup': {
     title: 'Forum: First ESP Overlay Setup',
     description:
-      'Loader order, opacity, distance caps & herd filters—first-time The Isle ESP layout advice before you grow on public servers.',
+      'Loader order, opacity, distance caps & squad filters—first-time bodycam ESP layout advice before you grow on public servers.',
   },
   'fov-settings': {
-    title: 'Forum: Bite Assist FOV That Feels Natural',
+    title: 'Forum: Aim Assist FOV That Feels Natural',
     description:
-      'Soft bite cones & FOV limits that avoid snaps—pair search radius with in-game sensitivity for believable The Isle grow fights.',
+      'Soft bite cones & FOV limits that avoid snaps—pair search radius with in-game sensitivity for believable bodycam grow fights.',
   },
   'aim-smooth': {
-    title: 'Forum: Bite Assist Smoothing Explained',
+    title: 'Forum: Aim Assist Smoothing Explained',
     description:
-      'What smoothing sliders do for The Isle bite assist—delay, humanization & report hygiene when testing private loaders.',
+      'What smoothing sliders do for bodycam aim assist—delay, humanization & report hygiene when testing private loaders.',
   },
   'shot-timing-drill': {
     title: 'Forum: Melee Timing Drills in PvP',
     description:
-      'Practice bite timing without rage toggles—forum notes on keeping The Isle cheats believable in public Evrima queues.',
+      'Practice bite timing without rage toggles—forum notes on keeping bodycam cheats believable in public bodycam queues.',
   },
   'elite-tools': {
     title: 'Forum: Lite vs Pro Upgrades',
     description:
-      'World ESP, grow helpers & skin tools vs full Pro bite assist—community picks for daily The Isle subscriptions in 2026.',
+      'Player ESP, radar and skin tools vs Pro aim assist—community picks for Bodycam subscriptions.',
   },
   'lite-pro': {
     title: 'Forum: Lite vs Pro in Plain English',
     description:
-      'ESP-only vs bite assist pricing—who should buy HWID spoofer utilities instead of upgrading combat tiers on cheats-isle.net.',
+      'ESP-only vs aim assist pricing—who should buy HWID spoofer utilities instead of upgrading combat tiers on buybodycamcheats.org.',
   },
   'skin-info': {
     title: 'Forum: Skin Changer Expectations',
     description:
-      'Client preview vs online cosmetics—how Isle skin changer checkout works & what streams still show on recordings.',
+      'Client preview vs online cosmetics—how bodycam skin changer checkout works & what streams still show on recordings.',
   },
-  'eac-init': {
-    title: 'Forum: EAC Init Failed on The Isle?',
+  'anti-cheat-init': {
+    title: 'Forum: anti-cheat Init Failed on bodycam?',
     description:
-      'EAC startup errors—repair steps before assuming HWID ban or buying spoofer tools you may not need on Steam PC.',
+      'anti-cheat startup errors—repair steps before assuming HWID ban or buying spoofer tools you may not need on PC.',
   },
   'ext-loader': {
-    title: 'Forum: External The Isle Loader FAQ',
+    title: 'Forum: External bodycam Loader FAQ',
     description:
       'External loader basics—overlay process, portal updates after patches & why official delivery beats random forum links.',
   },
   'stream-check': {
     title: 'Forum: Hide ESP from OBS',
     description:
-      'Stream proof tests for The Isle ESP—OBS, Discord share & capture cards before you go live with overlays enabled.',
+      'Stream proof tests for bodycam ESP—OBS, Discord share & capture cards before you go live with overlays enabled.',
   },
   'hwid-check': {
     title: 'Forum: HWID Ban — Spoofer or New PC?',
     description:
-      'Hardware flag symptoms, spoofer setup order & when to open HWID tickets after EAC bans on The Isle.',
+      'Hardware flag symptoms, spoofer setup order & when to open HWID tickets after anti-cheat bans on bodycam.',
   },
   'pre-install': {
     title: 'Forum: Read This Before Installing',
     description:
-      'Pre-install checklist—loader status, tier pick, EAC acceptance & avoiding leaked loader downloads before first inject.',
+      'Pre-install checklist—loader status, tier pick, anti-cheat acceptance & avoiding leaked loader downloads before first inject.',
   },
   'choose-tier': {
-    title: 'Forum: Which The Isle Tier to Buy?',
+    title: 'Forum: Which bodycam Tier to Buy?',
     description:
-      'Community tier advice for buy intent—Lite dino ESP vs Pro bite assist plus links to live loader status on cheats-isle.net.',
+      'Community tier advice for buy intent—Lite operator ESP vs Pro aim assist plus links to live loader status on buybodycamcheats.org.',
   },
 };
 

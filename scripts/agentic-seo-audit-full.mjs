@@ -82,23 +82,23 @@ types.includes('WebSite') && types.includes('Organization')
   ? pass('robots-ai', 'robots.txt AI + /go/ rules')
   : fail('robots-ai', 'robots.txt AI + /go/ rules');
 
-llms.includes('cheats-isle.net') && !/che-ts-isle\.(net|org)/.test(llms)
+llms.includes('buybodycamcheats.org') && !/(?:cheats-bodycam\.net|buybodycamcheats\.(?:net|com))/.test(llms)
   ? pass('llms', 'llms.txt canonical domain')
   : fail('llms', 'llms.txt canonical domain');
 
-home.includes('rel="preload" as="image"') && home.includes('isle-hero')
+/<link[^>]+rel="preload"[^>]+as="image"[^>]+fetchpriority="high"/i.test(home)
   ? pass('lcp-preload', 'Hero image preload in HTML')
   : fail('lcp-preload', 'Hero image preload in HTML');
 
 !home.includes('name="keywords"') ? pass('no-kw', 'No meta keywords') : fail('no-kw', 'Meta keywords present');
 
 // Product sample schema
-const lite = readHtml('products/the-isle-cheats/lite/index.html');
+const lite = readHtml('products/bodycam-cheats/lite/index.html');
 jsonLdTypes(lite).some((t) => t === 'Product' || t === 'SoftwareApplication')
   ? pass('schema-product', 'Product schema on Lite page')
   : fail('schema-product', 'Product schema on Lite page', jsonLdTypes(lite).join(', '));
 
-const blog = readHtml('blog/combat assist/index.html');
+const blog = readHtml('blog/aimbot/index.html');
 jsonLdTypes(blog).includes('BlogPosting')
   ? pass('schema-blog', 'BlogPosting on guide')
   : fail('schema-blog', 'BlogPosting on guide');
@@ -131,7 +131,7 @@ const fullReport = [
   '',
   `## SEO Health Score: **${healthScore}/100** (automated subset)`,
   '',
-  'Business type detected: **E-commerce / software utilities** (The Isle cheats SaaS-style catalog).',
+  'Business type detected: **E-commerce / software utilities** (bodycam cheats SaaS-style catalog).',
   '',
   '### Issue register',
   '',

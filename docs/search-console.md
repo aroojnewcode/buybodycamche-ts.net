@@ -1,16 +1,16 @@
-# Search Console workflow (cheats-isle.net)
+# Search Console workflow (buybodycamcheats.org)
 
-1. Add the **domain** property for `cheats-isle.net` in [Google Search Console](https://search.google.com/search-console).
-2. Under **Sitemaps**, submit: `https://cheats-isle.net/sitemap-index.xml`
+1. Add the **domain** property for `buybodycamcheats.org` in [Google Search Console](https://search.google.com/search-console).
+2. Under **Sitemaps**, submit: `https://buybodycamcheats.org/sitemap-index.xml`
 3. After deploy, use **URL inspection** on:
 
 | Intent | URL |
 |--------|-----|
 | Home / buy | `/` |
-| Products hub | `/products/the-isle-cheats/` |
+| Products hub | `/products/bodycam-cheats/` |
 | Loader status | `/status/` |
-| Safety guide | `/blog/are-the-isle-cheats-safe/` |
+| Safety guide | `/blog/are-bodycam-cheats-safe/` |
 | ESP guide | `/blog/esp/` |
-| HWID spoofer | `/products/the-isle-cheats/hwid-spoofer/` |
+| HWID spoofer | `/products/bodycam-cheats/hwid-spoofer/` |
 
-Legacy BF6-era URLs 301 to Isle routes via `public/_redirects`; no Marathon product URLs are published.
+Legacy BF6-era URLs 301 to bodycam routes via `public/_redirects`; no Marathon product URLs are published.

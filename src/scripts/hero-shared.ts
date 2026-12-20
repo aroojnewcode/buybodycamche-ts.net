@@ -1,4 +1,4 @@
-/** Drag guard shared by mobile scroll + desktop Embla dino carousels. */
+/** Drag guard shared by mobile scroll + desktop Embla operator carousels. */
 export function preventHeroImageDrag(root: ParentNode = document) {
   root.querySelectorAll<HTMLElement>('[data-hero-embla-wrap]').forEach((wrapper) => {
     if (wrapper.dataset.heroDragGuard === 'true') return;

@@ -61,22 +61,22 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "isle-anti-cheat-undetected",
+    "bodycam-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/the-isle-cheats/";
+const productBase = "/products/bodycam-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on cheats-isle.net and Discord #status before purchase, especially after a The Isle patch or client update.",
+    desc: "Check the status line on buybodycamcheats.org and Discord #status before purchase, especially after a Bodycam patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro The Isle cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro Bodycam cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
@@ -86,22 +86,22 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "04",
     title: "Follow guided setup",
-    desc: "Use only the operator portal, patch loader, and setup guide. Test in community servers or a private session, load presets, then play matches, official servers or PvP.",
+    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each Bodycam update before using third-party software.",
   },
 ];
 function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "The Isle and EAC receive frequent updates, especially on major The Isle patch days. Confirm module availability on the live status panel at cheats-isle.net before you purchase or launch. Overlay behavior may differ between matches, official servers, PvP and community servers after patches.";
+  "Bodycam and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
 const sharedLimitations =
-  "Third-party software in The Isle can violate Steam on Windows PC and The Isle Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, EAC, or Windows updates without notice.";
+  "Third-party software can violate Steam and Bodycam rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "The Isle on Steam on Windows PC with latest patches applied." },
+  { icon: "reqSteam", text: "Bodycam on Steam for Windows PC with current updates installed." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,7 +112,7 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets The Isle published hardware requirements.",
+    text: "A system that meets Bodycam published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
@@ -206,35 +206,35 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "isle";
+  return segment || "bodycam";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "Isle Lite is built for players who want information first. On The Isle, knowing where opponents, flank lurkers and open space are before you commit wins more fights than raw aim, Lite gives you that edge without bite assist automation.",
+      text: "Bodycam Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
       type: "p",
-      text: "Lite skips bite assist and automation modules entirely. Your gameplay looks natural while player ESP, radar overlay and FOV changer keep you informed. Stream-proof mode hides overlays from OBS capture for content creators.",
+      text: "Lite is listed as an awareness tier without aim assist. Check which radar, FOV and capture options are available in the current build, and test any recording setup before relying on it.",
     },
   ],
   pro: [
     {
       type: "p",
-      text: "Isle Pro is the sweet spot for players who compete often. Soft aim, aim assist and strike timing helpers help you win attacking fights without obvious snap patterns, when you tune smoothing and FOV using our portal presets.",
+      text: "Bodycam Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
       type: "p",
-      text: "Pro inherits every Lite module and adds bite assist, target selector, shot timing and position-aware profiles. You read the play before it develops and finish with settings that stay human at default values.",
+      text: "The Pro feature list includes aim assist, target selection and saved settings. Availability can change after a game update; no default profile guarantees compatibility or account safety.",
     },
   ],
   elite: [
     {
       type: "p",
-      text: "Isle Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "bodycam Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
@@ -248,24 +248,24 @@ const tierBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Included modules" },
     {
       type: "p",
-      text: "Player ESP with distance and name tags, opponent positioning and stamina markers, AI and pressing-trigger highlights, radar overlay, FOV changer, and stream-safe overlay hiding. Config presets for matches, official servers, PvP and community servers ship in the portal, load before you queue.",
+      text: "The Lite listing covers player ESP, distance labels, team indicators and radar-style awareness. Ask support which optional markers and capture settings are included in the current build.",
     },
     { type: "h2", text: "Upgrade path" },
     {
       type: "p",
-      text: "Lite license holders can upgrade to Pro through the portal without losing config backups. Compare tiers on the main product page before checkout via our checkout.",
+      text: "Compare the current Lite and Pro terms, including any upgrade option, with support before checkout. Save a copy of your settings before changing plans.",
     },
   ],
   pro: [
     { type: "h2", text: "Soft aim and aim assist" },
     {
       type: "p",
-      text: "Soft aim, aim assist and shot prediction with curve and power helpers, target selector and per-weapon profiles for rifle, mid-tier dino, carnivore bite and pistol. Smoothing and FOV limits keep shots natural in matches and team fights. Start with portal presets, not max sliders.",
+      text: "Pro is listed with aim assist, target selection, FOV and smoothing controls. Ask support which features and weapon profiles are currently available, then change one setting at a time during setup.",
     },
     { type: "h2", text: "Recommended pairing" },
     {
       type: "p",
-      text: "Pro is the most popular tier at cheats-isle.net, enough combat assist for busy matches and team fights queues. Pair with our bite assist guide in the blog before your first session.",
+      text: "Read the aim assist guide to understand the controls, and confirm the current Pro module list, compatibility and license terms before purchase.",
     },
   ],
   elite: [
@@ -286,7 +286,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/the-isle-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/bodycam-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -303,7 +303,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for The Isle team review. Pair with [HWID Spoofer](/products/the-isle-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Bodycam team review. Pair with [HWID Spoofer](/products/bodycam-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -337,26 +337,26 @@ const productContent: Record<
     limitations: sharedLimitations,
     systemRequirements: wtSystemRequirements,
     fullFeatures: [
-      "Player ESP & role outline boxes",
-      "Auto-spot & flank player tags",
-      "Player, enemy & map markers",
-      "Held-position & skill labels",
-      "Radar overlay overlay",
+      "Player ESP boxes",
+      "Player name and distance tags",
+      "Team and opponent markers",
+      "Adjustable marker visibility",
+      "Radar overlay",
       "Streamproof overlay mode",
       "Distance readouts",
       "Team color filter",
-      "Opponent pressure alerts",
+      "Map awareness settings",
       "FOV changer",
-      "Community servers / Competitive preset config",
-      "PvP / community servers preset config",
+      "Saved awareness configuration",
+      "Display and control preferences",
       "Cloud config backup",
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear The Isle awareness workflow",
+      title: "Built around a clear Bodycam awareness workflow",
       paragraphs: [
-        "Isle Lite focuses on player ESP, player & bot outlines, map markers, radar overlay and FOV changer, everything you need to read the match and find space without bite assist automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.",
-        "Lite is the entry path for matches, official servers and community servers players who want awareness with minimal report risk. No bite assist, no automation helpers, just readable overlays maintained every patch at cheats-isle.net.",
+        "Bodycam Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
+        "Use the product details and support channel to check current compatibility, delivery and settings. No overlay eliminates account or detection risk.",
       ],
     },
   },
@@ -369,24 +369,24 @@ const productContent: Record<
       "All Lite ESP & radar overlay modules",
       "Soft aim with smoothing",
       "Aim assist & curve helper",
-      "Shot prediction & timing assist",
+      "Aim control settings",
       "Target selector",
       "Position-specific profiles",
-      "Strike timing control assist helper",
+      "Target selection options",
       "FOV circle drawing",
       "Smoothing & delay tuning",
       "Silent-safe default presets",
-      "Opponent press alerts",
-      "community servers test profile",
+      "Visibility settings",
+      "Saved test profile",
       "Cloud config backup",
       "Patch auto-updater",
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear The Isle match workflow",
+      title: "Built around a clear Bodycam match workflow",
       paragraphs: [
-        "Isle Pro adds bite assist, aim assist, strike timing helpers and weapon profiles on top of every Lite module. Per-role profiles, smoothing and activation keys live in one match tab, tuned for matches and team fights when you start with portal presets, not max sliders.",
-        "Pro is the most popular tier: enough assist for busy matches and team fights queues. Target selector and aim assist keep you clinical in the box while settings stay human at default values.",
+        "Bodycam Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
+        "Save a baseline configuration and verify compatibility after updates. The availability of any module can change, and no setting removes account risk.",
       ],
     },
   },
@@ -420,17 +420,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full The Isle operator workflow",
+      title: "Built around a full Bodycam operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on cheats-isle.net before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on buybodycamcheats.org before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
     images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching The Isle.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Bodycam.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +444,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching The Isle after spoofing.",
+        text: "Follow the portal setup guide before launching Bodycam after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,8 +466,8 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This Isle HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from cheats-isle.net before joining a match.",
+        "This bodycam HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buybodycamcheats.org before joining a match.",
       ],
     },
   },
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on cheats-isle.net.",
+        text: "Order email used at checkout on buybodycamcheats.org.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,7 +505,7 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our The Isle account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our Bodycam account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
@@ -531,7 +531,7 @@ const productContent: Record<
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in The Isle, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Bodycam, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
       ],
     },
@@ -552,7 +552,7 @@ const productContent: Record<
     overview: {
       title: 'DMA path for advanced setups',
       paragraphs: [
-        'Cloud DMA targets buyers who already run a two-PC cheat stack for The Isle. It is sold separately from external Lite and Pro loaders on cheats-isle.net.',
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for Bodycam. It is sold separately from external Lite and Pro loaders on buybodycamcheats.org.',
         'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },
@@ -563,7 +563,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "Isle Lite" : "Isle Pro";
+      cheat.name === "Lite" ? "bodycam Lite" : "bodycam Pro";
     return {
       slug,
       kind: "tier",
@@ -654,7 +654,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("bodycam"),
     buyLabel: "Get access",
   },
   {
@@ -663,7 +663,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("bodycam"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -673,7 +673,7 @@ export const shopCards: ShopCard[] = [
     title: "Skin Changer",
     desc: "Preview skins, accessories and loadouts locally on your client.",
     href: skinHref,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("skinChanger"),
     buyLabel: "Get Skin Changer",
     accent: "utility",
   },
@@ -683,7 +683,7 @@ export const shopCards: ShopCard[] = [
     title: "Spoofer",
     desc: "Rotate hardware IDs after an EAC flag.",
     href: `${productBase}hwid-spoofer/`,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("hwidSpoofer"),
     buyLabel: "Get Spoofer",
     accent: "utility",
   },
@@ -693,7 +693,7 @@ export const shopCards: ShopCard[] = [
     title: "UGC",
     desc: "Structured appeals for Steam on Windows PC holds and account bans.",
     href: `${productBase}ugc/`,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("ugc"),
     buyLabel: "Get UGC",
     accent: "utility",
   },
@@ -701,9 +701,9 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with The Isle tools.",
+    desc: "Cloud DMA add-on for players who want external hardware routing with Bodycam tools.",
     href: `${productBase}utilities/`,
-    buyUrl: checkoutPath("isle"),
+    buyUrl: checkoutPath("cloudDma"),
     buyLabel: "Get Cloud DMA",
     accent: "utility",
   },
@@ -742,6 +742,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Buy The Isle cheats on Steam PC: Lite ESP-style ESP and loot radar, Pro bite assist and trigger-style assist, plus skin preview, HWID spoofer, UGC, and Cloud DMA. Pick a tier, then check loader status before checkout.",
-  buyUrl: checkoutPath("isle"),
+    "Compare Bodycam Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
+  buyUrl: checkoutPath("bodycam"),
 };

@@ -1,6 +1,6 @@
 import { heroMediaLibrary } from './mediaLibrary';
 
-/** Homepage dino — Supabase The Isle gameplay + skin changer captures. */
+/** Homepage operator — Supabase bodycam gameplay + skin changer captures. */
 export const heroGameplayImages = heroMediaLibrary.map((img) => ({
   src: img.src,
   alt: img.alt,

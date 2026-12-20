@@ -1,5 +1,5 @@
 /**
- * Dino mark → navbar/footer logos and all favicon sizes (transparent background).
+ * operator mark → navbar/footer logos and all favicon sizes (transparent background).
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,7 +9,7 @@ import sharp from 'sharp';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const assets = path.join(root, 'assets');
 const pub = path.join(root, 'public');
-const dinoSrc = path.join(assets, 'isle-dino-logo.png');
+const dinoSrc = path.join(assets, 'bodycam-operator-logo.png');
 
 function isBlackBg(r, g, b) {
   return r <= 48 && g <= 48 && b <= 48;
@@ -65,7 +65,7 @@ async function processDinoMark() {
   const imagesDir = path.join(pub, 'images');
   fs.mkdirSync(imagesDir, { recursive: true });
 
-  const markPath = path.join(imagesDir, 'isle-mark-transparent.png');
+  const markPath = path.join(imagesDir, 'bodycam-mark-transparent.png');
   await writePngFromRgba(rgba, markPath, { w: 256, h: 256 });
 
   const navBuf = await sharp(rgba.data, {
@@ -74,7 +74,7 @@ async function processDinoMark() {
     .resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
     .webp({ quality: 90, alphaQuality: 100 })
     .toBuffer();
-  fs.writeFileSync(path.join(imagesDir, 'nav-isle-brand.webp'), navBuf);
+  fs.writeFileSync(path.join(imagesDir, 'nav-bodycam-brand.webp'), navBuf);
 
   await writePngFromRgba(rgba, path.join(pub, 'logo.png'), { w: 512, h: 512 });
   await writePngFromRgba(rgba, path.join(pub, 'forum-logo.png'), { w: 256, h: 256 });
@@ -82,7 +82,7 @@ async function processDinoMark() {
     .webp({ quality: 90, alphaQuality: 100 })
     .toFile(path.join(pub, 'forum-logo.webp'));
 
-  const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="The Isle Cheats">
+  const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="bodycam Cheats">
   <image href="/logo.png" width="512" height="512"/>
 </svg>`;
   fs.writeFileSync(path.join(pub, 'logo.svg'), logoSvg);
@@ -119,12 +119,12 @@ async function processDinoMark() {
   const b64 = tab32.toString('base64');
   fs.writeFileSync(
     path.join(pub, 'favicon.svg'),
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="The Isle Cheats">
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="bodycam Cheats">
   <image href="data:image/png;base64,${b64}" width="32" height="32"/>
 </svg>`,
   );
 
-  console.log('Dino mark → navbar, footer, logo.png/svg, forum-logo.*, favicons.');
+  console.log('operator mark → navbar, footer, logo.png/svg, forum-logo.*, favicons.');
 }
 
 if (!fs.existsSync(dinoSrc)) {

@@ -10,33 +10,20 @@ export interface ProductModuleFeatureCard {
   title: string;
   icon: IconName;
   features: ProductModuleFeature[];
-  /** First card gets accent top edge like reference */
   highlight?: boolean;
 }
 
 export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
   {
     id: 'combat',
-    title: 'Combat & bite',
+    title: 'Combat & Aim',
     icon: 'stepCrosshair',
     highlight: true,
     features: [
-      {
-        title: 'Humanized soft bite',
-        desc: 'Light pull on carnivore bites and ambush commits so motion stays believable on Evrima.',
-      },
-      {
-        title: 'Trigger discipline',
-        desc: 'Commits only when range and angle are valid—fewer empty bites in dense bush fights.',
-      },
-      {
-        title: 'Stamina & timing',
-        desc: 'Helpers for stamina reads and finish windows so you do not overextend mid-chase.',
-      },
-      {
-        title: 'Silent vs commit modes',
-        desc: 'Keep motion soft for long sessions or tighten response when you need a fast takedown.',
-      },
+      { title: 'Recoil Control', desc: 'Improve weapon handling with steadier recoil patterns and more consistent aim.' },
+      { title: 'Aim Assistance', desc: 'Support smoother target tracking and better aiming consistency during firefights.' },
+      { title: 'Weapon Handling', desc: 'Improve responsiveness when switching weapons, aiming, and engaging opponents.' },
+      { title: 'Movement & Timing', desc: 'Keep movement responsive while maintaining control during close-range encounters.' },
     ],
   },
   {
@@ -44,114 +31,54 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     title: 'Vision & ESP',
     icon: 'eye',
     features: [
-      {
-        title: 'Player & dino ESP',
-        desc: 'Threat, prey, and pack tags with distance through foliage, fog, and night maps.',
-      },
-      {
-        title: 'Growth & herd radar',
-        desc: 'See juveniles, sub-adults, and stacked groups before you walk into a deathball.',
-      },
-      {
-        title: 'Water & carcass timers',
-        desc: 'Pond and feed markers with refresh cues so thirst and hunger do not surprise you.',
-      },
-      {
-        title: 'Nest pressure alerts',
-        desc: 'Heads-up when traffic spikes near contested grow zones or choke paths.',
-      },
+      { title: 'Player Awareness', desc: 'Clear player indicators with distance information for better battlefield awareness.' },
+      { title: 'Team Identification', desc: 'Distinguish teammates from opponents to reduce confusion during intense matches.' },
+      { title: 'Distance Indicators', desc: 'Quickly understand engagement distances across different combat areas.' },
+      { title: 'Visual Clarity', desc: 'Maintain clear battlefield visibility in dark interiors, outdoor areas, and low-light environments.' },
     ],
   },
   {
     id: 'intel',
-    title: 'Grow & territory intel',
+    title: 'Tactical & Map Intel',
     icon: 'mapOverlay',
     features: [
-      {
-        title: 'Nest & zone progress',
-        desc: 'Territory and high-traffic grow areas without staring at the map every minute.',
-      },
-      {
-        title: 'Trade & killfeed hints',
-        desc: 'Optional on-screen cues when fights or retreats swing near your position.',
-      },
-      {
-        title: 'Spawn & path overlay',
-        desc: 'Light lines for flanks, water runs, and safe exits on unfamiliar servers.',
-      },
-      {
-        title: 'Apex pressure warnings',
-        desc: 'Highlights when a fresh apex or pack stack is likely to cross your lane.',
-      },
+      { title: 'Map Awareness', desc: 'Understand key locations, routes, and important areas across each map.' },
+      { title: 'Enemy Activity', desc: 'Stay informed about nearby combat activity and changing battlefield situations.' },
+      { title: 'Positioning Insights', desc: 'Identify useful cover positions, sightlines, and tactical routes.' },
+      { title: 'Threat Awareness', desc: 'Recognize high-risk areas and adjust your approach during matches.' },
     ],
   },
   {
-    id: 'spoofer',
-    title: 'Spoofers & recovery',
+    id: 'performance',
+    title: 'Performance & Recovery',
     icon: 'toolkitSpoofers',
     features: [
-      {
-        title: 'HWID spoofer',
-        desc: 'One-click hardware refresh when you need a clean footprint after a ban wave.',
-      },
-      {
-        title: 'UGC appeals',
-        desc: 'Guides and utilities bundled for appeal workflows—know what to run before you ticket.',
-      },
-      {
-        title: 'Cloud DMA path',
-        desc: 'Optional external path for buyers who want hardware isolation off the game PC.',
-      },
-      {
-        title: 'Status-first buying',
-        desc: 'Loader and EAC notes on the hub so you know what is live before checkout.',
-      },
+      { title: 'Game Stability', desc: 'Keep gameplay smooth and reduce unnecessary interruptions.' },
+      { title: 'Settings Optimization', desc: 'Find suitable graphics and performance settings for your PC.' },
+      { title: 'Crash Recovery', desc: 'Troubleshooting guidance for common launch errors and unexpected crashes.' },
+      { title: 'Update Compatibility', desc: 'Keep track of game updates and compatibility information.' },
     ],
   },
   {
     id: 'configs',
-    title: 'Configs & loader',
+    title: 'Configs & Launcher',
     icon: 'settings',
     features: [
-      {
-        title: 'Cloud configs',
-        desc: 'Save layouts once and pull them on whichever PC you play on tonight.',
-      },
-      {
-        title: 'Dino-specific presets',
-        desc: 'Starter ESP and assist bundles tuned for carnivore, herbivore, and hybrid play.',
-      },
-      {
-        title: 'Loader & portal updates',
-        desc: 'Builds refresh after Evrima patches and EAC bumps—less downtime post-update.',
-      },
-      {
-        title: 'Session fingerprint limits',
-        desc: 'Plain-language guidance on HWID moves and seat limits so keys stay valid.',
-      },
+      { title: 'Cloud Configs', desc: 'Save your preferred settings and access them across supported devices.' },
+      { title: 'Graphics Presets', desc: 'Use balanced settings for visual clarity and smooth performance.' },
+      { title: 'Control Profiles', desc: 'Organize sensitivity, keybinds, and control preferences.' },
+      { title: 'Launcher Updates', desc: 'Keep launcher information and compatibility details up to date.' },
     ],
   },
   {
     id: 'qol',
-    title: 'Quality of life',
+    title: 'Quality of Life',
     icon: 'toolkitQol',
     features: [
-      {
-        title: 'Skin preview',
-        desc: 'Check cosmetics locally before you lock a look in-game or on stream.',
-      },
-      {
-        title: 'Warmup drills',
-        desc: 'Short overlay routines to wake up tracking before you spawn on a fresh dino.',
-      },
-      {
-        title: 'Alt-tab & session stability',
-        desc: 'Multi-monitor hops between Discord, guides, and The Isle without fragile focus.',
-      },
-      {
-        title: 'Low-UI clutter mode',
-        desc: 'Trim ESP noise when you want awareness without a crowded HUD.',
-      },
+      { title: 'Visual Settings', desc: 'Adjust graphics and display options for a clearer gameplay experience.' },
+      { title: 'Warmup Practice', desc: 'Use short aim and movement drills before entering a match.' },
+      { title: 'Alt-Tab Stability', desc: 'Improve your setup for switching between Bodycam, Discord, and other apps.' },
+      { title: 'Clean HUD Setup', desc: 'Organize display settings for a less cluttered gameplay experience.' },
     ],
   },
 ];

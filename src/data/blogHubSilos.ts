@@ -12,7 +12,7 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/buy-guide/', label: 'Subscription worth it?' },
       { href: '/blog/lite-vs-pro/', label: 'Lite vs Pro' },
-      { href: '/products/the-isle-cheats/', label: 'Products hub' },
+      { href: '/products/bodycam-cheats/', label: 'Products hub' },
       { href: '/status/', label: 'Loader status' },
       { href: '/blog/use-codes/', label: 'After checkout setup' },
     ],
@@ -23,18 +23,18 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/esp/', label: 'ESP guide' },
       { href: '/blog/aimbot/', label: 'Soft aim' },
-      { href: '/blog/isle-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
+      { href: '/blog/bodycam-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
       { href: '/blog/map-overlay/', label: 'Map overlay' },
-      { href: '/products/the-isle-cheats/lite/', label: 'Buy Lite ESP' },
-      { href: '/products/the-isle-cheats/pro/', label: 'Buy Pro' },
+      { href: '/products/bodycam-cheats/lite/', label: 'Buy Lite ESP' },
+      { href: '/products/bodycam-cheats/pro/', label: 'Buy Pro' },
     ],
   },
   {
     id: 'safety',
     title: 'Safety & anti-cheat',
     links: [
-      { href: '/blog/are-the-isle-cheats-safe/', label: 'Ban risk before buy' },
-      { href: '/status/', label: 'Live status' },
+      { href: '/blog/are-bodycam-cheats-safe/', label: 'Ban risk before buy' },
+      { href: '/status/', label: 'status page' },
       { href: '/blog/patch-day/', label: 'Patch day' },
       { href: '/blog/eac-error/', label: 'anti-cheat errors' },
     ],
@@ -44,9 +44,9 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'HWID & accounts',
     links: [
       { href: '/blog/hwid/', label: 'HWID guide' },
-      { href: '/products/the-isle-cheats/hwid-spoofer/', label: 'HWID spoofer' },
-      { href: '/products/the-isle-cheats/ugc/', label: 'UGC appeals' },
-      { href: '/blog/isle-accounts/', label: 'Accounts after ban' },
+      { href: '/products/bodycam-cheats/hwid-spoofer/', label: 'HWID spoofer' },
+      { href: '/products/bodycam-cheats/ugc/', label: 'UGC appeals' },
+      { href: '/blog/bodycam-accounts/', label: 'Accounts after ban' },
     ],
   },
 ];

@@ -11,7 +11,7 @@ Write like a knowledgeable player explaining the product, not like SEO filler.
 ## Game accuracy (RDR / PC)
 
 - Modes: Story, Competitive (Ranked), free roam, PvP shootouts. Do not use other games’ mode names.
-- Anti-cheat: refer to DICE’s PC protections; do not claim “unbannable” or invent detection stats.
+- anti-cheat: refer to DICE’s PC protections; do not claim “unbannable” or invent detection stats.
 - Weapons: revolvers, repeaters, rifles, shotguns, bows. Do not use hero-shooter terms (ult, lane, rotate, SMG unless referring to a real in-game weapon).
 - Cheats here = ESP, soft aim, loot/animal markers, stream-proof overlay, loader/portal. Do not invent modules we do not ship.
 

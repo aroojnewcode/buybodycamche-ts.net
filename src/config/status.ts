@@ -1,6 +1,5 @@
 /**
- * Live product status — operators flip levels after loader checks.
- * Build date refreshes on each deploy; the status page also shows client "checked just now".
+ * Product availability is maintained manually. Do not imply a live check.
  */
 
 export type StatusLevel = 'online' | 'updating' | 'offline';
@@ -15,70 +14,57 @@ export interface StatusProductLine {
 
 export const STATUS_LABEL: Record<StatusLevel, string> = {
   online: 'Online',
-  updating: 'Updating',
+  updating: 'Check with support',
   offline: 'Offline',
 };
 
-/** Overall store health shown on /status/ and the dino pill when online. */
-export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
+/** Overall store health shown on /status/ and the operator pill when online. */
+export const LIVE_STATUS_OVERALL: StatusLevel = 'updating';
 
 export const LIVE_STATUS_HEADLINE =
-  'Loader and portal are online for the current Steam on Windows PC The Isle build.';
+  'Confirm current Bodycam compatibility and availability with support before purchase.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'Isle Lite',
-    status: 'online',
+    name: 'bodycam Lite',
+    status: 'updating',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/the-isle-cheats/lite/',
+    href: '/products/bodycam-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'Isle Pro',
-    status: 'online',
+    name: 'bodycam Pro',
+    status: 'updating',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/the-isle-cheats/pro/',
+    href: '/products/bodycam-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
-    status: 'online',
+    status: 'updating',
     detail: 'Local cosmetic preview',
-    href: '/products/the-isle-cheats/unlock-all/',
+    href: '/products/bodycam-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
-    status: 'online',
+    status: 'updating',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/the-isle-cheats/hwid-spoofer/',
+    href: '/products/bodycam-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
-    status: 'online',
+    status: 'updating',
     detail: 'Appeal workspace tools',
-    href: '/products/the-isle-cheats/ugc/',
+    href: '/products/bodycam-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
-    status: 'online',
+    status: 'updating',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/the-isle-cheats/utilities/',
+    href: '/products/bodycam-cheats/utilities/',
   },
 ];
-
-/** Blog editorial freshness — bump when guides are re-checked. */
-export const STATUS_VERIFIED_ISO = '2026-12-13';
-
-/** Shown as “published” stamp on the status page (updates each build). */
-export function getStatusBuildStamp(): string {
-  const now = new Date();
-  return now.toLocaleDateString('en-US', {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-  });
-}

@@ -1,5 +1,5 @@
 export declare const CHECKOUT_URLS: {
-  readonly isle: string;
+  readonly bodycam: string;
   readonly cloudDma: string;
   readonly skinChanger: string;
   readonly hwidSpoofer: string;
