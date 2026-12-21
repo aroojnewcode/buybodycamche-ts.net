@@ -6,9 +6,21 @@ Production serves the Astro static build from `dist/` via `src/worker.ts`.
 
 ```bash
 npm ci
-npm run build
-npx wrangler deploy
+npm run deploy
 ```
+
+`npm run deploy` runs the Astro build then `wrangler deploy`. Wrangler also runs `npm run build` from `wrangler.toml` `[build]` when you use `npx wrangler deploy` alone.
+
+### Cloudflare Workers (Git connected)
+
+In **Workers Builds** settings:
+
+| Field | Value |
+|-------|--------|
+| **Build command** | `npm run build` *(optional if deploy uses wrangler `[build]`)* |
+| **Deploy command** | `npx wrangler deploy` or `npm run deploy` |
+
+Do **not** deploy with `npx wrangler deploy` unless `[build] command` is set in `wrangler.toml` (this repo sets it to `npm run build`).
 
 ## Worker settings
 

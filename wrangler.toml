@@ -11,7 +11,10 @@ compatibility_date = "2026-10-26"
 [vars]
 INDEXNOW_HOST = "buybodycamcheats.net"
 
-# Build is run in CI before `wrangler deploy` — avoid double-build here (faster, clearer logs).
+# Runs before `wrangler deploy` / `wrangler dev` (Cloudflare Git deploy, local, CI).
+[build]
+command = "npm run build"
+watch_dir = ["src", "public", "scripts"]
 
 [assets]
 directory = "./dist"

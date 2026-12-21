@@ -21,6 +21,8 @@ Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `INDEXNOW_K
 
 ## Verify after deploy
 
+Cloudflare **Deploy command** must produce `dist/` first: use `npm run deploy`, or `npx wrangler deploy` with `[build]` in `wrangler.toml` (included in this repo).
+
 ```bash
 npm run verify:live
 # or: node scripts/verify-live.mjs https://buybodycamcheats.net
