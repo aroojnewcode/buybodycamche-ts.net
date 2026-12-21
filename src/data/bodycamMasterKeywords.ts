@@ -129,7 +129,7 @@ export const BODYCAM_MASTER_KEYWORDS = [
   'Easy Anti-Cheat Bodycam',
   'Bodycam EAC cheat',
   // ESP — player, operator, world
-  'Bodycam operator ESP',
+  'Bodycam player ESP',
   'Bodycam objective ESP',
   'Bodycam player ESP',
   'Bodycam player ESP',

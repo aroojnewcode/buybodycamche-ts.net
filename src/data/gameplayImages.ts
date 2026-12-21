@@ -18,7 +18,7 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase bodycam shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — on-domain bodycam shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
   espMapOverlay: fromMedia(blogMediaById('bodycam-shot-5')),
   vehicleEsp: fromMedia(blogMediaById('bodycam-shot-4')),

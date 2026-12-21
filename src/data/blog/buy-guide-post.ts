@@ -7,7 +7,7 @@ export const buyGuidePost: BlogPostFull = {
   seoTitle: 'Is a Bodycam Cheat Subscription Worth It? | Buyer Guide',
   image: '/images/blog/bodycam-shot-4.webp',
   imageAlt: 'Bodycam match with player ESP markers on PC',
-  desc: 'When a rolling license on buybodycamcheats.org makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
+  desc: 'When a rolling license on buybodycamcheats.net makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
   date: 'Dec 12, 2026',
   readTime: '6 min read',
   author: 'Editorial team',

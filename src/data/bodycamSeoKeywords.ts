@@ -66,7 +66,7 @@ const BODYCAM_SEO_KEYWORDS = [
   'Bodycam container esp',
   'Bodycam payload esp',
   'Bodycam enemy esp',
-  'Bodycam operator esp',
+  'Bodycam player esp',
   'Bodycam pack ESP',
   'Bodycam Arcade',
   'Bodycam skin changer',

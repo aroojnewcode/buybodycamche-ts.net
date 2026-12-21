@@ -1,4 +1,4 @@
-/**
+﻿/**
  * operator mark → navbar/footer logos and all favicon sizes (transparent background).
  */
 import fs from 'node:fs';

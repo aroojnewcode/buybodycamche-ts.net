@@ -1,4 +1,4 @@
-export const SITE_DOMAIN = 'buybodycamcheats.org';
+export const SITE_DOMAIN = 'buybodycamcheats.net';
 /** Canonical HTTPS origin for sitemaps, IndexNow, and Search Console */
 export const SITE_URL = `https://${SITE_DOMAIN}`;
 export const CANONICAL_SITE_ORIGIN = SITE_URL;

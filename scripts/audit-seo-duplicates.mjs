@@ -14,7 +14,7 @@ import {
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const failures = [];
-const ORIGIN = 'https://buybodycamcheats.org';
+const ORIGIN = 'https://buybodycamcheats.net';
 
 function walkHtml(dir, out = []) {
   if (!fs.existsSync(dir)) return out;

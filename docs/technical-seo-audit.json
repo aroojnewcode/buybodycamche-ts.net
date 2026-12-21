@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T12:59:30.604Z",
-  "origin": "https://buybodycamcheats.org",
+  "generatedAt": "2026-12-21T17:30:21.642Z",
+  "origin": "https://buybodycamcheats.net",
   "htmlFiles": 82,
   "sitemapPathCount": 56,
   "indexableCount": 53,
@@ -8,7 +8,7 @@
   "checks": [
     {
       "id": "robots",
-      "label": "Sitemap directive (HTTPS .org)",
+      "label": "Sitemap directive (HTTPS .net)",
       "ok": true,
       "detail": ""
     },

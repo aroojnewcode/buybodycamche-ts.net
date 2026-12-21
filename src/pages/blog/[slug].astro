@@ -75,7 +75,7 @@ function linkify(text: string): string {
     .replace(/(https:\/\/(?:buybodycamcheats\.net|www\.buybodycamcheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
       const path = url.replace(/^https:\/\/(?:www\.)?buybodycamcheats\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://buybodycamcheats.org${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://buybodycamcheats.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -158,7 +158,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `bodycam cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at buybodycamcheats.org.`}
+              {post.imageAlt ?? `bodycam cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at buybodycamcheats.net.`}
             </figcaption>
           </figure>
 

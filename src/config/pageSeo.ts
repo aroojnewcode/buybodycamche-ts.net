@@ -10,9 +10,11 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Bodycam Cheats for PC | ESP & Tactical Tools',
-    description: 'Explore Bodycam cheats for PC, including ESP, aim features and utilities. Compare options, check loader status and review setup guides.',
-    h1: 'Bodycam Cheats for PC', h2: 'Tactical Tools & Features',
+    title: 'Bodycam Cheats | ESP, Aim Assist & Utilities',
+    description:
+      'Reissad added Easy Anti-Cheat in Bodycam v0.9 multiplayer. Compare ESP and aim tools, check loader status after patches, then buy Lite or Pro.',
+    h1: 'Bodycam Cheats',
+    h2: 'EAC multiplayer-aware modules',
   },
   '/products/bodycam-cheats/': {
     title: 'Buy Bodycam Cheats | ESP, Aim & Utilities',
@@ -45,8 +47,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     h1: 'Bodycam Ban Appeal & Account Recovery',
   },
   '/products/bodycam-cheats/utilities/': {
-    title: 'Bodycam Cheat Utilities | Spoofer & UGC',
-    description: 'Compare Bodycam HWID, UGC and DMA utilities. Match the product to your hardware, account or setup needs before checkout.',
+    title: 'Bodycam Utilities | 1PC Software vs Cloud DMA',
+    description:
+      'Compare Bodycam HWID spoofer, UGC appeals, and Cloud DMA. Decide 1PC vs second-PC setup, check EAC status, then checkout the utility you need.',
     h1: 'Bodycam Cheat Utilities: Spoofer & Recovery',
   },
   '/products/bodycam-cheats/details/': {
@@ -80,7 +83,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     h1: 'Bodycam Cheats Terms of Sale',
   },
   '/about/': {
-    title: 'About BuyBodycamCheats.org | Bodycam PC',
+    title: 'About buybodycamcheats.net | Bodycam Cheats',
     description: 'Learn about BuyBodycamCheats.org, our Bodycam product guides, status updates, support channels and editorial approach.',
     h1: 'About Buy Bodycam Cheats',
   },

@@ -35,7 +35,7 @@ export function buildRssFeed(): string {
   <channel>
     <title>bodycam Cheats Blog</title>
     <link>${SITE_ORIGIN}/blog/</link>
-    <description>bodycam cheat guides, patch notes, and setup walkthroughs from buybodycamcheats.org.</description>
+    <description>bodycam cheat guides, patch notes, and setup walkthroughs from buybodycamcheats.net.</description>
     <language>en-us</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />

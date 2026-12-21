@@ -1,5 +1,5 @@
 /**
- * Hero carousel vs blog/product imagery (Supabase seo-media-library/bodycam).
+ * Hero carousel vs blog/product imagery (on-domain WebP under /images/blog/).
  */
 import { BODYCAM_IMAGE_URLS } from './bodycamImageUrls';
 
@@ -46,7 +46,7 @@ export const heroMediaLibrary = [
   },
 ] as const;
 
-/** Blog / product galleries — five bodycam Supabase masters */
+/** Blog / product galleries — local bodycam masters */
 export const blogMediaLibrary = [
   {
     id: 'bodycam-shot-1',

@@ -8,7 +8,7 @@ export const areBodycamCheatsSafePost: BlogPostFull = {
   seoTitle: 'Are Bodycam Cheats Safe? | Ban Risk and Responsible Use',
   image: '/images/blog/bodycam-shot-2.webp',
   imageAlt: 'Bodycam hunt with ESP overlays on PC',
-  desc: 'What safe means on buybodycamcheats.org: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
+  desc: 'What safe means on buybodycamcheats.net: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
   date: 'Dec 12, 2026',
   readTime: '7 min read',
   author: 'Editorial team',
@@ -41,7 +41,7 @@ export const areBodycamCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Safety on buybodycamcheats.org is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after Bodycam Steam updates. It is not a promise that anti-cheat will never react.',
+      text: 'Safety on buybodycamcheats.net is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after Bodycam Steam updates. It is not a promise that anti-cheat will never react.',
     },
     {
       type: 'ul',
@@ -62,7 +62,7 @@ export const areBodycamCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most match-awareness and positioning questions. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
+      text: 'Buy for the job, not the longest feature list. Player ESP plus map overlay cover most match-awareness and positioning questions. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
     },
     {
       type: 'p',

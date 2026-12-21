@@ -91,7 +91,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqStatus",
     q: "Where do I check if bodycam cheats are online?",
     a: a(
-      "The status line is on buybodycamcheats.org and in the Discord #status channel. Always check it after a bodycam update, a major patch, or a anti-cheat update.",
+      "The status line is on buybodycamcheats.net and in the Discord #status channel. Always check it after a bodycam update, a major patch, or a anti-cheat update.",
     ),
   },
   {
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate bodycam cheats from buybodycamcheats.org tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate bodycam cheats from buybodycamcheats.net tiers, and carries ban risk.",
       ),
     },
     {

@@ -51,7 +51,7 @@ export const BLOG_POST_META: Record<string, BlogPostMeta> = {
   features: {
     title: 'bodycam Cheat Features | Lite vs Pro Modules',
     description:
-      'Full module list for bodycam cheats—operator ESP, aim assist, stream proof & utilities mapped to Lite, Pro & add-ons before you checkout.',
+      'Full module list for bodycam cheats—player ESP, aim assist, stream proof & utilities mapped to Lite, Pro & add-ons before you checkout.',
   },
   'console-cmds': {
     title: 'bodycam Admin Commands vs Paid Cheats',
@@ -61,12 +61,12 @@ export const BLOG_POST_META: Record<string, BlogPostMeta> = {
   'lite-vs-pro': {
     title: 'bodycam Lite vs Pro | ESP or Aim Assist?',
     description:
-      'Lite operator ESP vs Pro aim assist—who should buy which tier, upgrade path & status page checks on buybodycamcheats.org before checkout.',
+      'Lite player ESP vs Pro aim assist—who should buy which tier, upgrade path & status page checks on buybodycamcheats.net before checkout.',
   },
   elite: {
     title: 'bodycam Elite Tier Retired | Lite vs Pro Now',
     description:
-      'Legacy Elite bookmarks now map to Lite ESP & Pro aim assist. Compare tiers & checkout when loader support confirms availability on buybodycamcheats.org.',
+      'Legacy Elite bookmarks now map to Lite ESP & Pro aim assist. Compare tiers & checkout when loader support confirms availability on buybodycamcheats.net.',
   },
   aimbot: {
     title: 'bodycam Aim Assist Setup | FOV & Smoothing',
@@ -74,9 +74,9 @@ export const BLOG_POST_META: Record<string, BlogPostMeta> = {
       'Learn how activation keys, target selection, FOV and smoothing affect Bodycam aim settings. Check current compatibility before use.',
   },
   esp: {
-    title: 'bodycam ESP Guide | operator & World Markers',
+    title: 'bodycam ESP Guide | Player & Drone Markers',
     description:
-      'Set up Bodycam player ESP with boxes, names, distance limits and optional radar markers while keeping the overlay readable.',
+      'Set up Bodycam player ESP with boxes, names, distance limits and optional radar or drone markers while keeping the overlay readable.',
   },
   fov: {
     title: 'bodycam Aim Assist FOV | Natural Circles',
@@ -161,12 +161,12 @@ export const BLOG_POST_META: Record<string, BlogPostMeta> = {
   dupe: {
     title: 'bodycam Dupe Scams vs Real Cheats',
     description:
-      'Dupe exploit rumors vs server-side checks—why bodycam account scams fail & buyers stick to maintained private loaders on buybodycamcheats.org.',
+      'Dupe exploit rumors vs server-side checks—why bodycam account scams fail & buyers stick to maintained private loaders on buybodycamcheats.net.',
   },
   free: {
     title: 'Free bodycam Cheats? Mod Menu Risks',
     description:
-      'Free mod menus & scam loaders—malware, stale offsets & anti-cheat bans. Use official checkout & live loader status on buybodycamcheats.org instead.',
+      'Free mod menus & scam loaders—malware, stale offsets & anti-cheat bans. Use official checkout & live loader status on buybodycamcheats.net instead.',
   },
   Windows: {
     title: 'bodycam Cheats on PC',

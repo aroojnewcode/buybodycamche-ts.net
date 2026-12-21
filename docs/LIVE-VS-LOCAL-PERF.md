@@ -7,7 +7,7 @@
 
 | Check | Result |
 |-------|--------|
-| DNS / fetch `buymarathoncheats.com` | **Unreachable** from build agent (DNS resolution failed) |
+| DNS / fetch `buybodycamcheats.net` | **Unreachable** from build agent (DNS resolution failed) |
 | PageSpeed Insights API | **HTTP 429** without `PAGESPEED_API_KEY` |
 
 Run on your machine after deploy:

@@ -82,7 +82,7 @@ types.includes('WebSite') && types.includes('Organization')
   ? pass('robots-ai', 'robots.txt AI + /go/ rules')
   : fail('robots-ai', 'robots.txt AI + /go/ rules');
 
-llms.includes('buybodycamcheats.org') && !/(?:cheats-bodycam\.net|buybodycamcheats\.(?:net|com))/.test(llms)
+llms.includes('buybodycamcheats.net') && !/buybodycamcheats\.org/.test(llms) && !/cheats-bodycam\.net/.test(llms)
   ? pass('llms', 'llms.txt canonical domain')
   : fail('llms', 'llms.txt canonical domain');
 

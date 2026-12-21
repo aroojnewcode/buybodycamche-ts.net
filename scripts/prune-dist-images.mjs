@@ -6,7 +6,7 @@ const distImages = path.resolve('dist/images');
 
 /** Brand/UI PNGs linked from HTML, manifest, or favicon.svg — never prune. */
 const KEEP_PNG = new Set([
-  'bodycam-gun-logo.png',
+  'bodycam-akm-navbar.png',
   'bodycam-logo-transparent.png',
   'bodycam-mark-transparent.png',
   'bodycam-logo.png',

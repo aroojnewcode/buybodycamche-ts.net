@@ -28,7 +28,7 @@ export function websiteSchema() {
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Shop Bodycam cheats for Windows—player ESP, radar overlay, aim assist, aim assist and stream-proof overlays. Always check the status page banner after Bodycam patches at buybodycamcheats.org.',
+      'Shop Bodycam cheats for Windows—player ESP, radar overlay, aim assist, aim assist and stream-proof overlays. Always check the status page banner after Bodycam patches at buybodycamcheats.net.',
   };
 }
 
@@ -162,7 +162,7 @@ export function discussionForumPostingSchema(input: {
 
 /** Offer landing URL — prefer on-domain product paths for Product rich results. */
 function offerUrl(path: string): string {
-  if (path.startsWith('https://buybodycamcheats.org/') || path.startsWith('/')) {
+  if (path.startsWith('https://buybodycamcheats.net/') || path.startsWith('/')) {
     return path.startsWith('http') ? path : canonicalUrl(path);
   }
   // Never emit off-domain checkout hosts inside Product.offers.url

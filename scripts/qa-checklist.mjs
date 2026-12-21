@@ -75,33 +75,33 @@ if (!fs.existsSync(robotsPath)) {
 } else {
   const robots = read(robotsPath);
   if (!/sitemap:/i.test(robots)) fail('sitemap.xml and robots.txt', 'robots.txt has no Sitemap: line');
-  else if (!/Sitemap:\s*https:\/\/cheats-bodycam\.net\/sitemap-index\.xml/i.test(robots)) {
-    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://buybodycamcheats.org/sitemap-index.xml');
-  } else ok('robots.txt live with Sitemap pointing at buybodycamcheats.org');
+  else if (!/Sitemap:\s*https:\/\/buybodycamcheats\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://buybodycamcheats.net/sitemap-index.xml');
+  } else ok('robots.txt live with Sitemap pointing at buybodycamcheats.net');
 }
 const sitemapIndexPath = path.join(dist, 'sitemap-index.xml');
 const sitemapPagesPath = path.join(dist, 'sitemap-pages.xml');
 const sitemapBlogPath = path.join(dist, 'sitemap-blog.xml');
 const sitemap0Path = path.join(dist, 'sitemap-0.xml');
 const requiredSitemapUrls = [
-  'https://buybodycamcheats.org/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/lite/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/pro/',
-  'https://buybodycamcheats.org/blog/',
-  'https://buybodycamcheats.org/status/',
-  'https://buybodycamcheats.org/faq/',
-  'https://buybodycamcheats.org/support/',
-  'https://buybodycamcheats.org/reviews/',
+  'https://buybodycamcheats.net/',
+  'https://buybodycamcheats.net/products/bodycam-cheats/',
+  'https://buybodycamcheats.net/products/bodycam-cheats/lite/',
+  'https://buybodycamcheats.net/products/bodycam-cheats/pro/',
+  'https://buybodycamcheats.net/blog/',
+  'https://buybodycamcheats.net/status/',
+  'https://buybodycamcheats.net/faq/',
+  'https://buybodycamcheats.net/support/',
+  'https://buybodycamcheats.net/reviews/',
 ];
 if (!fs.existsSync(sitemapIndexPath)) {
   fail('sitemap.xml and robots.txt', 'sitemap-index.xml missing in dist');
 } else {
   const indexSm = read(sitemapIndexPath);
   const missingChildren = [];
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
+  if (!indexSm.includes('https://buybodycamcheats.net/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
+  if (!indexSm.includes('https://buybodycamcheats.net/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
+  if (!indexSm.includes('https://buybodycamcheats.net/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
   if (!fs.existsSync(sitemapPagesPath)) missingChildren.push('sitemap-pages.xml file');
   if (!fs.existsSync(sitemapBlogPath)) missingChildren.push('sitemap-blog.xml file');
   if (!fs.existsSync(path.join(dist, 'sitemap-forum.xml'))) missingChildren.push('sitemap-forum.xml file');
@@ -124,12 +124,12 @@ if (!fs.existsSync(sitemapIndexPath)) {
 const checkoutFile = path.join(src, 'config/checkout-redirects.mjs');
 const redirectsFile = path.join(root, 'public/_redirects');
 const expectedCheckout =
-  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbodycam-novaxware&sf=zadeyo';
+  'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fbodycam&sf=zadeyo';
 if (fs.existsSync(checkoutFile)) {
   const c = read(checkoutFile);
-  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'bodycam novaxware checkout URL wrong');
+  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'bodycam checkout URL wrong');
   else if (!c.includes("'/go/bodycam/'")) fail('Store/affiliate links', 'missing /go/bodycam/ checkout');
-  else ok('Checkout redirect config targets bodycam-novaxware');
+  else ok('Checkout redirect config targets bodycam on Zadeyo');
 } else {
   fail('Store/affiliate links', 'checkout-redirects.mjs missing');
 }
@@ -140,8 +140,8 @@ if (fs.existsSync(redirectsFile)) {
     fail('Store/affiliate links', '_redirects must not use absolute source URLs (CF Workers)');
   } else if (ruleLines.length > 100) {
     fail('Store/affiliate links', `_redirects has ${ruleLines.length} rules (CF max 100)`);
-  } else if (!r.includes('%2Fproducts%2Fbodycam-novaxware')) {
-    fail('Store/affiliate links', '_redirects missing bodycam-novaxware checkout');
+  } else if (!r.includes('%2Fproducts%2Fbodycam')) {
+    fail('Store/affiliate links', '_redirects missing bodycam checkout');
   }
   else if (!r.includes('/cheats/lite/ /products/bodycam-cheats/lite/ 301')) {
     fail('Store/affiliate links', '_redirects lite must 301 to Lite product page');
@@ -157,8 +157,8 @@ if (!fs.existsSync(goBridge)) {
 } else {
   const stub = path.join(goBridge, 'bodycam', 'index.html');
   const html = fs.existsSync(stub) ? read(stub) : '';
-  if (!html.includes('zadeyo.com/go/RIJA') || !html.includes('%2Fproducts%2Fbodycam-novaxware')) {
-    fail('Store/affiliate links', 'dist/go/bodycam/ must redirect to RIJA bodycam-novaxware');
+  if (!html.includes('zadeyo.com/go/UROOJ') || !html.includes('%2Fproducts%2Fbodycam')) {
+    fail('Store/affiliate links', 'dist/go/bodycam/ must redirect to UROOJ bodycam');
   } else ok('/go redirect stubs present (preview + Worker/_redirects 302)');
 }
 
@@ -376,10 +376,10 @@ else if (!/run_worker_first\s*=\s*true/.test(read(wranglerFile))) {
   fail('Host 301 worker', 'wrangler.toml must set assets.run_worker_first = true');
 } else ok('Cloudflare Worker host redirect entry wired');
 if (fs.existsSync(path.join(dist, 'blog', 'patch-day', 'index.html')) &&
-    fs.existsSync(path.join(dist, 'blog', 'anti-cheat-error', 'index.html'))) {
-  ok('patch-day and anti-cheat-error blog pages built');
+    fs.existsSync(path.join(dist, 'blog', 'eac-error', 'index.html'))) {
+  ok('patch-day and eac-error blog pages built');
 } else {
-  fail('Slug rename', 'patch-day / anti-cheat-error pages missing from dist');
+  fail('Slug rename', 'patch-day / eac-error pages missing from dist');
 }
 
 // 8a) No legacy Rob Run / rebrand gameplay filenames in HTML

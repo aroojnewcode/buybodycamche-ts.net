@@ -1,7 +1,7 @@
-# Search Console workflow (buybodycamcheats.org)
+# Search Console workflow (buybodycamcheats.net)
 
-1. Add the **domain** property for `buybodycamcheats.org` in [Google Search Console](https://search.google.com/search-console).
-2. Under **Sitemaps**, submit: `https://buybodycamcheats.org/sitemap-index.xml`
+1. Add the **domain** property for `buybodycamcheats.net` in [Google Search Console](https://search.google.com/search-console).
+2. Under **Sitemaps**, submit: `https://buybodycamcheats.net/sitemap-index.xml`
 3. After deploy, use **URL inspection** on:
 
 | Intent | URL |

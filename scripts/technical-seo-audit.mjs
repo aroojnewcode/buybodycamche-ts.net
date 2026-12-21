@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const ORIGIN = 'https://buybodycamcheats.org';
+const ORIGIN = 'https://buybodycamcheats.net';
 
 const checks = [];
 
@@ -56,7 +56,7 @@ function loadSitemapPageUrls() {
     for (const m of raw.matchAll(/<loc>([^<]+)<\/loc>/g)) {
       try {
         const u = new URL(m[1]);
-        if (u.hostname === 'buybodycamcheats.org') urls.add(u.pathname);
+        if (u.hostname === 'buybodycamcheats.net') urls.add(u.pathname);
       } catch {
         /* skip */
       }
@@ -80,9 +80,9 @@ const robotsPath = path.join(dist, 'robots.txt');
 if (!fs.existsSync(robotsPath)) fail('robots', 'robots.txt published');
 else {
   const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (!/Sitemap:\s*https:\/\/buybodycamcheats\.org\/sitemap-index\.xml/i.test(robots)) {
-    fail('robots', 'Sitemap URL uses https://buybodycamcheats.org', 'Wrong or missing Sitemap line');
-  } else pass('robots', 'Sitemap directive (HTTPS .org)');
+  if (!/Sitemap:\s*https:\/\/buybodycamcheats\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('robots', 'Sitemap URL uses https://buybodycamcheats.net', 'Wrong or missing Sitemap line');
+  } else pass('robots', 'Sitemap directive (HTTPS .net)');
   if (!/Disallow:\s*\/go\//i.test(robots)) fail('robots', 'Disallow /go/ for checkout hops');
   else pass('robots', 'Checkout /go/ disallowed');
   const defaultAgent = robots.split(/User-agent:\s*/i)[1]?.split(/User-agent:/i)[0] ?? '';
@@ -128,9 +128,9 @@ for (const file of htmlFiles) {
       html.match(/href=["']([^"']+)["'][^>]+hreflang=["']x-default["']/i))?.[1] ?? '';
 
   if (canonical.startsWith('http://')) httpCanonical.push(pathname);
-  if (canonical.includes('buybodycamcheats.org') && canonical.startsWith('https://')) {
+  if (canonical.includes('buybodycamcheats.net') && canonical.startsWith('https://')) {
     /* ok */
-  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://buybodycamcheats.org')) {
+  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://buybodycamcheats.net')) {
     if (isGo) {
       /* external checkout canonical expected */
     } else if (noindex && pathname === '/blog/elite/') {

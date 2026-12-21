@@ -1,8 +1,8 @@
-# buybodycamcheats.org — bodycam Cheats
+# buybodycamcheats.net — bodycam Cheats
 
 Storefront for **Bodycam** on Windows PC: player ESP, aim settings, utilities, guides, and product availability information.
 
-- **Domain:** [buybodycamcheats.org](https://buybodycamcheats.org)
+- **Domain:** [buybodycamcheats.net](https://buybodycamcheats.net)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` → static output in `dist/`
 - **QA:** `npm run qa:full` (build + SEO/indexing checks)

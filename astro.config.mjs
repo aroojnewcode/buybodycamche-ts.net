@@ -18,7 +18,7 @@ const checkoutRedirects = Object.fromEntries(
 // trailingSlash is ignored so middleware can 301 unsashed legacy URLs
 // instead of Astro hard-404ing them under trailingSlash:'always'.
 export default defineConfig({
-  site: 'https://buybodycamcheats.org',
+  site: 'https://buybodycamcheats.net',
   server: {
     host: true,
     port: 4321,

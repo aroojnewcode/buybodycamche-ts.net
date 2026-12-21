@@ -10,7 +10,7 @@ export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'admin-official': {
     title: 'Forum: Admin Commands on Official bodycam?',
     description:
-      'Do admin commands work on official bodycam servers? Thread links to external loader & ESP setup guides on buybodycamcheats.org instead of console myths.',
+      'Do admin commands work on official bodycam servers? Thread links to external loader & ESP setup guides on buybodycamcheats.net instead of console myths.',
   },
   'practice-console': {
     title: 'Forum: Practice Mode vs Live Cheats',
@@ -25,7 +25,7 @@ export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'after-patch': {
     title: 'Forum: After a bodycam Patch',
     description:
-      'Post-update ritual—loader status, portal version, anti-cheat errors & when to pause cheats until buybodycamcheats.org shows Online again.',
+      'Post-update ritual—loader status, portal version, anti-cheat errors & when to pause cheats until buybodycamcheats.net shows Online again.',
   },
   'lite-or-pro': {
     title: 'Forum: First Buy — Lite or Pro?',
@@ -35,7 +35,7 @@ export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'aim-drill-host': {
     title: 'Forum: Private Bite-Assist Drills',
     description:
-      'Low-pressure grow drills before enabling Pro aim assist on public bodycam servers—hosting tips from buyers on buybodycamcheats.org.',
+      'Low-pressure grow drills before enabling Pro aim assist on public bodycam servers—hosting tips from buyers on buybodycamcheats.net.',
   },
   'esp-include': {
     title: 'Forum: What Lite ESP Includes',
@@ -70,7 +70,7 @@ export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'lite-pro': {
     title: 'Forum: Lite vs Pro in Plain English',
     description:
-      'ESP-only vs aim assist pricing—who should buy HWID spoofer utilities instead of upgrading combat tiers on buybodycamcheats.org.',
+      'ESP-only vs aim assist pricing—who should buy HWID spoofer utilities instead of upgrading combat tiers on buybodycamcheats.net.',
   },
   'skin-info': {
     title: 'Forum: Skin Changer Expectations',
@@ -105,7 +105,7 @@ export const FORUM_POST_META: Record<string, ForumPostMeta> = {
   'choose-tier': {
     title: 'Forum: Which bodycam Tier to Buy?',
     description:
-      'Community tier advice for buy intent—Lite operator ESP vs Pro aim assist plus links to live loader status on buybodycamcheats.org.',
+      'Community tier advice for buy intent—Lite player ESP vs Pro aim assist plus links to live loader status on buybodycamcheats.net.',
   },
 };
 

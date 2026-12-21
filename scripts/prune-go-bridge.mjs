@@ -18,7 +18,7 @@ const stubs = fs
   .map((d) => path.join(goDir, d.name, 'index.html'))
   .filter((f) => fs.existsSync(f));
 
-const bad = stubs.filter((f) => !/zadeyo\.com\/go\/RIJA/.test(fs.readFileSync(f, 'utf8')));
+const bad = stubs.filter((f) => !/zadeyo\.com\/go\/UROOJ/.test(fs.readFileSync(f, 'utf8')));
 if (bad.length) {
   console.error('Invalid /go redirect stub(s):', bad);
   process.exit(1);

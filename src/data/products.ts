@@ -71,7 +71,7 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on buybodycamcheats.org and Discord #status before purchase, especially after a Bodycam patch or client update.",
+    desc: "Check the status line on buybodycamcheats.net and Discord #status before purchase, especially after a Bodycam patch or client update.",
   },
   {
     num: "02",
@@ -423,7 +423,7 @@ const productContent: Record<
       title: "Built around a full Bodycam operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on buybodycamcheats.org before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on buybodycamcheats.net before purchase.",
       ],
     },
   },
@@ -467,7 +467,7 @@ const productContent: Record<
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
         "This bodycam HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buybodycamcheats.org before joining a match.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buybodycamcheats.net before joining a match.",
       ],
     },
   },
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on buybodycamcheats.org.",
+        text: "Order email used at checkout on buybodycamcheats.net.",
       },
       {
         icon: "reqShieldAccount",
@@ -552,7 +552,7 @@ const productContent: Record<
     overview: {
       title: 'DMA path for advanced setups',
       paragraphs: [
-        'Cloud DMA targets buyers who already run a two-PC cheat stack for Bodycam. It is sold separately from external Lite and Pro loaders on buybodycamcheats.org.',
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for Bodycam. It is sold separately from external Lite and Pro loaders on buybodycamcheats.net.',
         'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },

@@ -1,6 +1,6 @@
-# Agentic SEO Audit — buybodycamcheats.org
+# Agentic SEO Audit — buybodycamcheats.net
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 
 Framework: [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) (Node-aligned baseline).
 

@@ -303,7 +303,7 @@ html.dark #why-us .why-compare-other-card :hover .icon-app {
 
 .nav-brand__icon {
   display: inline-flex;
-  width: 2.75rem;
+  width: 4.75rem;
   height: 2.75rem;
   flex-shrink: 0;
   align-items: center;
@@ -319,11 +319,6 @@ html.dark #why-us .why-compare-other-card :hover .icon-app {
   transform: rotate(-6deg) translateY(-1px);
 }
 
-.nav-brand__mark--rifle {
-  width: 3.25rem;
-  height: 2rem;
-}
-
 .nav-brand__mark {
   width: 2.5rem;
   height: 2.5rem;
@@ -334,6 +329,13 @@ html.dark #why-us .why-compare-other-card :hover .icon-app {
   background: transparent;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
   transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+/* After .nav-brand__mark so rifle AKM logo is not capped at 2.5rem */
+.nav-brand__mark.nav-brand__mark--rifle {
+  width: 4.5rem;
+  height: 2.5rem;
+  max-width: none;
 }
 
 .nav-brand__mark--heroes {

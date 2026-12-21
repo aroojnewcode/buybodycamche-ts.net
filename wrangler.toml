@@ -1,6 +1,6 @@
 # Static Astro site → Cloudflare Worker + assets.
-# Dashboard (buybodycamcheats.org): Speed → Optimization — enable Brotli, Auto Minify (JS/CSS/HTML), and Polish.
-# Worker 301s legacy/www/http to https://buybodycamcheats.org; assets serve dist/.
+# Dashboard (buybodycamcheats.net): Speed → Optimization — enable Brotli, Auto Minify (JS/CSS/HTML), and Polish.
+# Worker 301s legacy/www/http to https://buybodycamcheats.net; assets serve dist/.
 # run_worker_first is required so host redirects run before index.html is served.
 name = "buybodycamcheats"
 main = "src/worker.ts"
@@ -9,7 +9,7 @@ compatibility_date = "2026-10-26"
 # Build-time (Cloudflare dashboard or GitHub Actions): set secret INDEXNOW_KEY so
 # `npm run build` publishes /{key}.txt and runs IndexNow. See docs/DEPLOY.md.
 [vars]
-INDEXNOW_HOST = "buybodycamcheats.org"
+INDEXNOW_HOST = "buybodycamcheats.net"
 
 # Build is run in CI before `wrangler deploy` — avoid double-build here (faster, clearer logs).
 

@@ -7,7 +7,7 @@ const productBase = PRODUCT_BASE;
 export const en: Translations = {
   site: {
     name: 'Bodycam cheats',
-    domain: 'buybodycamcheats.org',
+    domain: 'buybodycamcheats.net',
     title: 'Bodycam cheats | ESP, aim assist & spoofer',
     description:
     'operator and player ESP, optional aim assist, and utilities for bodycam on PC. Check status after anti-cheat patches, then grab Lite or Pro when we are online.',
@@ -24,9 +24,9 @@ export const en: Translations = {
   hero: {
     status: 'Check current availability',
     eyebrow: '',
-    title: 'Bodycam cheats for PC: ESP, Aim Settings & Updates',
+    title: 'Bodycam Cheats',
     subtitle:
-      'Compare Bodycam ESP, aim controls and separate utilities for Windows PC. Check the current feature list, compatibility and purchase terms with support after game updates.',
+      'Bodycam’s v0.9 multiplayer ships with kernel-level Easy Anti-Cheat, with more security layered in recent patches—so loader timing matters after each update. Compare player ESP, aim assist, and utilities here, hit our status page before you queue, then checkout Lite or Pro when we show online.',
     ctaPrimary: 'Get access',
     ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
     ctaDiscord: 'Shop products',
@@ -145,7 +145,7 @@ export const en: Translations = {
   },
   whyUs: {
     eyebrow: 'Why us',
-    title: 'Why buyers stick with buybodycamcheats.org',
+    title: 'Why buyers stick with buybodycamcheats.net',
     subtitle:
       'Dead loaders and maxed sliders get people banned. We post status when patches land, ship calm defaults, and reply to tickets with steps that work.',
     usLabel: 'Bodycam cheats',
@@ -190,7 +190,7 @@ export const en: Translations = {
       {
         value: '300+',
         title: 'Active users',
-        desc: 'bodycam PC players running ESP, aim assist and utilities from buybodycamcheats.org.',
+        desc: 'bodycam PC players running ESP, aim assist and utilities from buybodycamcheats.net.',
       },
     ],
   },
@@ -226,7 +226,7 @@ export const en: Translations = {
     eyebrow: 'Platform support',
     title: 'Runs on your rig.',
     subtitle: 'Check the status page banner before launching bodycam after updates.',
-    items: ['Windows 10 & 11', 'bodycam', 'anti-cheat (anti-cheat) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
+    items: ['Windows 10 & 11', 'bodycam', 'Easy Anti-Cheat (EAC) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
   },
   cheats: {
     eyebrow: 'Combat access',
@@ -271,7 +271,7 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'System utility',
-        title: 'bodycam HWID Spoofer — Reset Hardware After anti-cheat (anti-cheat) Ban',
+        title: 'bodycam HWID Spoofer — Reset Hardware After Easy Anti-Cheat (EAC) Ban',
         subtitle: 'HWID spoofer for PC after a anti-cheat hardware flag',
         desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the bodycam.',
         features: [
@@ -454,7 +454,7 @@ export const en: Translations = {
         title: 'Buy bodycam HWID Spoofer after a ban',
         slug: 'hwid',
         image: '/images/blog/hwid.png',
-        desc: 'Hardware flagged after a anti-cheat ban? Buy bodycam HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buybodycamcheats.org.',
+        desc: 'Hardware flagged after a anti-cheat ban? Buy bodycam HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buybodycamcheats.net.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -578,7 +578,7 @@ export const en: Translations = {
         num: '01',
         phase: 'Before purchase',
         title: 'Check anti-cheat status',
-        desc: 'Read the live banner on buybodycamcheats.org before you buy or launch.',
+        desc: 'Read the live banner on buybodycamcheats.net before you buy or launch.',
       },
       {
         num: '02',
@@ -749,7 +749,7 @@ export const en: Translations = {
       {
         num: '01',
         q: 'Where do I check if Bodycam cheats are online?',
-        a: 'The status page banner is on buybodycamcheats.org and in the status channel. Always check after a season patch, patch or anti-cheat update.',
+        a: 'The status page banner is on buybodycamcheats.net and in the status channel. Always check after a season patch, patch or anti-cheat update.',
       },
       {
         num: '02',
@@ -759,7 +759,7 @@ export const en: Translations = {
       {
         num: '03',
         q: 'Can I get banned using third-party Bodycam cheats?',
-        a: 'Yes—any modification carries risk. anti-cheat (anti-cheat), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
+        a: 'Yes—any modification carries risk. Easy Anti-Cheat (EAC), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
       },
       {
         num: '04',
@@ -774,12 +774,12 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at buybodycamcheats.org/products/bodycam-cheats with feature lists and checkout via our partner.',
+        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at buybodycamcheats.net/products/bodycam-cheats with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'Bodycam cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at buybodycamcheats.org',
+    tagline: 'Bodycam cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at buybodycamcheats.net',
     explore: 'Shop',
     exploreLinks: [
       { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
@@ -799,12 +799,12 @@ export const en: Translations = {
     about: {
       title: 'About Our Cheats Store',
       description:
-        'Meet the team behind buybodycamcheats.org: bodycam Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
+        'Meet the team behind buybodycamcheats.net: bodycam Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
       sections: [
         {
           heading: 'ESP, maps & aim assist',
           paragraphs: [
-            'Bodycam cheats (buybodycamcheats.org) is a buyer-focused storefront for bodycam tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'Bodycam cheats (buybodycamcheats.net) is a buyer-focused storefront for bodycam tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
             'We are not affiliated with the bodycam developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
           ],
         },
@@ -850,7 +850,7 @@ export const en: Translations = {
         {
           heading: 'Checkout partner & independence',
           paragraphs: [
-            'Payments and card processing run on our checkout partner’s domain—you leave buybodycamcheats.org during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'Payments and card processing run on our checkout partner’s domain—you leave buybodycamcheats.net during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
             'Bodycam cheats is not affiliated with bodycam developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
           ],
         },
@@ -859,12 +859,12 @@ export const en: Translations = {
     brand: {
       title: 'Brand kit & link to us',
       description:
-        'Official buybodycamcheats.org name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+        'Official buybodycamcheats.net name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
       sections: [
         {
           heading: 'Site identity',
           paragraphs: [
-            'Brand name: Bodycam cheats (storefront on buybodycamcheats.org). Canonical URL: https://buybodycamcheats.org/ — always use HTTPS and the pack host (no www).',
+            'Brand name: Bodycam cheats (storefront on buybodycamcheats.net). Canonical URL: https://buybodycamcheats.net/ — always use HTTPS and the pack host (no www).',
             'One-line description: bodycam PC cheats with Lite ESP/radar and Pro script modules, status page after patches, and setup guides before checkout.',
             'Primary pillar guides to cite: /blog/compare-bodycam-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (anti-cheat risk), /faq/ (pre-purchase answers).',
           ],
@@ -872,7 +872,7 @@ export const en: Translations = {
         {
           heading: 'Preferred anchor text',
           paragraphs: [
-            'Use natural anchors: “Bodycam cheats”, “buybodycamcheats.org”, “bodycam Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official bodycam” or “undetected forever”.',
+            'Use natural anchors: “Bodycam cheats”, “buybodycamcheats.net”, “bodycam Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official bodycam” or “undetected forever”.',
             'When linking to a product, point to /products/bodycam-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
           ],
         },
@@ -880,7 +880,7 @@ export const en: Translations = {
           heading: 'Logo assets',
           paragraphs: [
             'SVG mark: /logo.svg · PNG icons: /favicon-192.png, /apple-touch-icon.png. Hotlinking is allowed; do not modify colors or stretch aspect ratio.',
-            'For dark backgrounds, use the default logo. Attribute as “Bodycam cheats (buybodycamcheats.org)” when the logo appears in a review, comparison table, or partner page.',
+            'For dark backgrounds, use the default logo. Attribute as “Bodycam cheats (buybodycamcheats.net)” when the logo appears in a review, comparison table, or partner page.',
           ],
         },
         {
@@ -893,7 +893,7 @@ export const en: Translations = {
         {
           heading: 'Partnership contact',
           paragraphs: [
-            'Review copies, comparison listings, and affiliate requests: email support@buybodycamcheats.org with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'Review copies, comparison listings, and affiliate requests: email support@buybodycamcheats.net with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
             'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
           ],
         },
@@ -902,12 +902,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for buybodycamcheats.org: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for buybodycamcheats.net: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers buybodycamcheats.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers buybodycamcheats.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -916,7 +916,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your bodycam account password on buybodycamcheats.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your bodycam account password on buybodycamcheats.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -937,7 +937,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on buybodycamcheats.org for retargeting across unrelated websites.',
+            'We do not use advertising cookies on buybodycamcheats.net for retargeting across unrelated websites.',
           ],
         },
         {
@@ -950,7 +950,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'buybodycamcheats.org is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+            'buybodycamcheats.net is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -964,13 +964,13 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about buybodycamcheats.org or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about buybodycamcheats.net or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'buybodycamcheats.org is not directed at children under 13, and we do not knowingly collect personal information from children. bodycam is rated for mature audiences; purchasers must comply with bodycam account and local age rules.',
+            'buybodycamcheats.net is not directed at children under 13, and we do not knowingly collect personal information from children. bodycam is rated for mature audiences; purchasers must comply with bodycam account and local age rules.',
           ],
         },
       ],
@@ -978,12 +978,12 @@ export const en: Translations = {
     terms: {
       title: 'Bodycam cheats Terms of Sale',
       description:
-        'Rules for purchasing bodycam cheat licenses on buybodycamcheats.org—delivery, personal use, refunds, ban risk and acceptable product use.',
+        'Rules for purchasing bodycam cheat licenses on buybodycamcheats.net—delivery, personal use, refunds, ban risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using buybodycamcheats.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using buybodycamcheats.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
@@ -996,7 +996,7 @@ export const en: Translations = {
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. buybodycamcheats.org does not process or store payment card numbers.',
+            'Payment and license delivery run on external checkout pages. buybodycamcheats.net does not process or store payment card numbers.',
             'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching bodycam.',
           ],
         },
@@ -1038,7 +1038,7 @@ export const en: Translations = {
     support: {
       title: 'Bodycam cheats live support',
       description:
-        'Get live support for bodycam loader errors, HWID Spoofer setup and checkout questions at buybodycamcheats.org.',
+        'Get live support for bodycam loader errors, HWID Spoofer setup and checkout questions at buybodycamcheats.net.',
       sections: [
         {
           heading: 'Before you open a ticket',
@@ -1052,7 +1052,7 @@ export const en: Translations = {
           heading: 'Loader and in-game issues',
           paragraphs: [
             'Start the loader before bodycam, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
-            'If anti-cheat (anti-cheat) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
+            'If Easy Anti-Cheat (EAC) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
             'For aim or ESP questions, tell support your Bodycam version, Windows setup and the mode you play. No setting guarantees account safety.',
           ],
         },
@@ -1060,7 +1060,7 @@ export const en: Translations = {
           heading: 'HWID Spoofer and utilities',
           paragraphs: [
             'HWID tickets: note whether you are on a fresh bodycam account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching bodycam.',
-            'UGC tickets: describe ban type (bodycam account, anti-cheat (anti-cheat), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
+            'UGC tickets: describe ban type (bodycam account, Easy Anti-Cheat (EAC), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
             'Loadout preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
           ],
         },
@@ -1083,7 +1083,7 @@ export const en: Translations = {
           heading: 'What to expect from support',
           paragraphs: [
             'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
-            'We do not provide ban guarantees, server unbans, or instructions to evade bodycam rules. We help with loader delivery, setup, and product behavior described on buybodycamcheats.org.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade bodycam rules. We help with loader delivery, setup, and product behavior described on buybodycamcheats.net.',
           ],
         },
       ],

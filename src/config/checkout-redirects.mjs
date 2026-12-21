@@ -1,9 +1,9 @@
 /** Checkout destinations keyed by internal product id (affiliate go links). */
-const bodycamCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbodycam&sf=zadeyo';
-const ugcCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo';
-const cloudDmaCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
-const skinChangerCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
-const hwidSpooferCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
+const bodycamCheckout = 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fbodycam&sf=zadeyo';
+const ugcCheckout = 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fugc&sf=zadeyo';
+const cloudDmaCheckout = 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
+const skinChangerCheckout = 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
+const hwidSpooferCheckout = 'https://zadeyo.com/go/UROOJ?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
 
 export const CHECKOUT_URLS = {
   bodycam: bodycamCheckout,

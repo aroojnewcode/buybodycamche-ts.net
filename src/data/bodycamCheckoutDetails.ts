@@ -37,12 +37,12 @@ export const bodycamCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
     title: 'status page + Discord support',
     description:
-      'Check buybodycamcheats.org/status before you inject. Staff answer loader, portal, and preset tickets with order ID and Windows build.',
+      'Check buybodycamcheats.net/status before you inject. Staff answer loader, portal, and preset tickets with order ID and Windows build.',
   },
 ];
 
 export const bodycamCheckoutDeliverySteps = [
   'Confirm current loader status on the status page page.',
   'Start the loader only when your tier shows Online—not Updating or Offline.',
-  'Checkout on buybodycamcheats.org for instant portal delivery worldwide (digital license, no physical shipment).',
+  'Checkout on buybodycamcheats.net for instant portal delivery worldwide (digital license, no physical shipment).',
 ];

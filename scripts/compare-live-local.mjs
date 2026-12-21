@@ -9,7 +9,7 @@ import { execSync } from 'node:child_process';
 
 const root = path.dirname(fileURLToPath(import.meta.url)) + '/..';
 const dist = path.join(root, 'dist');
-const liveUrl = (process.argv[2] ?? 'https://buybodycamcheats.org/').replace(/\/?$/, '/');
+const liveUrl = (process.argv[2] ?? 'https://buybodycamcheats.net/').replace(/\/?$/, '/');
 const docs = path.join(root, 'docs');
 
 const MOBILE_UA =

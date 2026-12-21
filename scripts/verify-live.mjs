@@ -2,7 +2,7 @@
  * Smoke-test production URLs (HTTP status + redirect loop guard).
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
-const base = (process.argv[2] ?? 'https://buybodycamcheats.org').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://buybodycamcheats.net').replace(/\/$/, '');
 const paths = ['/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/bodycam-cheats/'];
 const fetchOpts = {
   redirect: 'follow',

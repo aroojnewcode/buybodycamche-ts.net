@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const source = process.argv[2] ?? 'https://buybodycamcheats.org/about/';
+const source = process.argv[2] ?? 'https://buybodycamcheats.net/about/';
 let html;
 
 if (fs.existsSync(source)) {

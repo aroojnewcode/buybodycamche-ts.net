@@ -12,14 +12,14 @@ export const BODYCAM_SEO_INTENTS = [
   {
     id: 'lite-esp',
     terms:
-      'Bodycam ESP, player ESP, operator ESP, objective ESP, player ESP, skeleton ESP, player ESP, distance ESP, weapon ESP, drone ESP, bomb ESP, player ESP, bleed ESP, stamina ESP, box ESP, streamproof ESP',
+      'Bodycam ESP, player ESP, skeleton ESP, distance ESP, weapon ESP, drone ESP, bomb ESP, objective ESP, bot ESP, box ESP, streamproof ESP',
     path: '/products/bodycam-cheats/lite/',
     note: 'Awareness tier; no aim assist.',
   },
   {
     id: 'pro-aim',
     terms:
-      'Bodycam aimbot, soft aim, smoothing aimbot, FOV aimbot, prediction aimbot, humanized aimbot, melee aimbot, operator aimbot, aim assist, triggerbot, smoothing combat assist, stream proof cheat',
+      'Bodycam aimbot, soft aim, smoothing aimbot, FOV aimbot, prediction aimbot, humanized aimbot, aim assist, triggerbot, recoil control, combat assist, stream proof cheat',
     path: '/products/bodycam-cheats/pro/',
     note: 'Soft aim and assist on top of Lite ESP.',
   },
@@ -55,7 +55,7 @@ export const BODYCAM_SEO_INTENTS = [
     terms:
       'Bodycam PC cheat, Bodycam Horde cheat, Bodycam hacks, player ESP, drone awareness, aim assist, recoil control',
     path: '/products/bodycam-cheats/',
-    note: 'Same hub as buy; melee/operator vocabulary in copy.',
+    note: 'Same hub as buy; Zombies and PvP mode vocabulary in copy.',
   },
   {
     id: 'external',
@@ -93,7 +93,7 @@ export const BODYCAM_SEO_INTENTS = [
   {
     id: 'blog-esp',
     terms:
-      'Bodycam ESP, player ESP, operator ESP, objective ESP, player ESP, skeleton ESP, player ESP, dropped equipment water herb player ESP',
+      'Bodycam ESP, player ESP, skeleton ESP, weapon ESP, drone ESP, dropped equipment, objective markers',
     path: '/blog/esp/',
     note: 'Educational; links to Lite.',
   },
@@ -175,7 +175,7 @@ export const PAGE_META_KEYWORDS: Record<string, readonly string[]> = {
   ],
   '/products/bodycam-cheats/lite/': [
     'Bodycam ESP',
-    'Bodycam operator ESP',
+    'Bodycam drone ESP',
     'Bodycam player ESP',
     'Bodycam objective ESP',
     'Bodycam player ESP',
@@ -308,7 +308,7 @@ export const BLOG_META_KEYWORDS: Record<string, readonly string[]> = {
   ],
   esp: [
     'Bodycam ESP',
-    'Bodycam operator ESP',
+    'Bodycam drone ESP',
     'player ESP',
     'objective ESP',
     'player ESP',

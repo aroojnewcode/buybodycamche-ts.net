@@ -24,7 +24,7 @@
     "audit:security": "node scripts/audit-security-headers.mjs",
     "audit:deploy": "node scripts/verify-deploy-fingerprint.mjs",
     "audit:eeat": "node scripts/eeat-signals.mjs",
-    "audit:psi": "node scripts/run-pagespeed.mjs https://buybodycamcheats.org/ mobile",
+    "audit:psi": "node scripts/run-pagespeed.mjs https://buybodycamcheats.net/ mobile",
     "audit:post-deploy": "node scripts/audit-post-deploy.mjs",
     "audit:indexation": "node scripts/audit-indexation.mjs",
     "submission:check": "node scripts/submission-size.mjs"
