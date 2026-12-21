@@ -18,9 +18,12 @@ In **Workers Builds** settings:
 | Field | Value |
 |-------|--------|
 | **Build command** | `npm run build` *(optional if deploy uses wrangler `[build]`)* |
-| **Deploy command** | `npx wrangler deploy` or `npm run deploy` |
+| **Deploy command** | `npm run deploy` (recommended) or `npx wrangler deploy` |
+| **Node.js version** | **22.19.0+** (`.nvmrc` in repo; or set env `NODE_VERSION=22.19.0` in Builds) |
 
-Do **not** deploy with `npx wrangler deploy` unless `[build] command` is set in `wrangler.toml` (this repo sets it to `npm run build`).
+Wrangler 4.176+ requires Node ≥22.19.0. This repo pins **wrangler@4.172.1** for compatibility; prefer upgrading the build image to 22.19+ via `.nvmrc`.
+
+`wrangler.toml` `[build]` runs `npm run build` before deploy so `dist/` exists.
 
 ## Worker settings
 

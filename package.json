@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.1",
   "engines": {
-    "node": "22.x"
+    "node": ">=22.19.0"
   },
   "scripts": {
     "dev": "node scripts/local-dev.mjs",
@@ -13,7 +13,7 @@
     "preview": "astro preview --host 0.0.0.0",
     "start": "node scripts/serve.mjs",
     "deploy": "npm run build && wrangler deploy",
-    "cf:deploy": "wrangler deploy",
+    "cf:deploy": "npm run build && wrangler deploy",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
     "brand:logos": "node scripts/apply-bodycam-user-brand.mjs",
@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "typescript": "^5.9.2",
-    "wrangler": "^4.176.1"
+    "wrangler": "4.172.1"
   },
   "allowScripts": {
     "sharp@0.34.5": true
